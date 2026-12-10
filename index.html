@@ -339,9 +339,12 @@
                         src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/social-max.webp"
                         alt="" aria-hidden="true"> </a> </div>
                 </nav>
-                <nav class="side-nav" aria-label="Разделы"> <a class="active" href="#hero"></a> <a
-                    href="#about"></a> <a href="#process"></a> <a href="#reviews"></a> <a
-                    href="#exams"></a> <a href="#faq"></a> </nav>
+                <nav class="side-nav" aria-label="Разделы"> <a class="active" href="#hero"
+                    aria-label="Главная" title="Главная"></a> <a href="#about" aria-label="О преподавателе"
+                    title="О преподавателе"></a> <a href="#process" aria-label="Как проходят занятия"
+                    title="Как проходят занятия"></a> <a href="#reviews" aria-label="Отзывы"
+                    title="Отзывы"></a> <a href="#exams" aria-label="Цены и запись" title="Цены и запись"></a> <a
+                    href="#faq" aria-label="Частые вопросы" title="Частые вопросы"></a> </nav>
                 <main>
                   <section id="hero" class="hero shell rings-left">
                     <div class="hero-copy">
@@ -688,9 +691,12 @@
                         src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/social-max.webp"
                         alt="" aria-hidden="true"> </a> </div>
                 </nav>
-                <nav class="side-nav" aria-label="Разделы"><a class="active" href="#hero"></a><a
-                    href="#about"></a><a href="#process"></a><a href="#reviews"></a><a
-                    href="#exams"></a><a href="#faq"></a></nav>
+                <nav class="side-nav" aria-label="Разделы"><a class="active" href="#hero"
+                    aria-label="Главная" title="Главная"></a><a href="#about" aria-label="О преподавателе"
+                    title="О преподавателе"></a><a href="#process" aria-label="Как проходят занятия"
+                    title="Как проходят занятия"></a><a href="#reviews" aria-label="Отзывы"
+                    title="Отзывы"></a><a href="#exams" aria-label="Цены и запись" title="Цены и запись"></a><a
+                    href="#faq" aria-label="Частые вопросы" title="Частые вопросы"></a></nav>
                 <main>
                   <section id="hero" class="hero shell rings-left">
                     <div class="hero-copy">
@@ -1019,6 +1025,33 @@
                         "chemistry"));
                     root.querySelector(".exam-mode-trigger")?.addEventListener("click", () => root
                       .querySelector(".exam-mode-menu")?.toggleAttribute("hidden"));
+                    setupSideNav();
+                  }
+
+                  function setupSideNav() {
+                    const nav = root.querySelector(".side-nav");
+                    if (!nav) return;
+                    const links = Array.from(nav.querySelectorAll("a[href^='#']"));
+                    const sections = links.map(link => document.getElementById(link.hash.slice(1)))
+                      .filter(Boolean);
+                    if (!sections.length) return;
+                    let frame = 0;
+                    const updateActive = () => {
+                      frame = 0;
+                      const marker = window.innerHeight * 0.38;
+                      let current = sections[0];
+                      sections.forEach(section => {
+                        const rect = section.getBoundingClientRect();
+                        if (rect.top <= marker) current = section;
+                      });
+                      links.forEach(link => link.classList.toggle("active", link.hash === `#${current.id}`));
+                    };
+                    const onScroll = () => {
+                      if (!frame) frame = requestAnimationFrame(updateActive);
+                    };
+                    window.addEventListener("scroll", onScroll, { passive: true });
+                    links.forEach(link => link.addEventListener("click", () => requestAnimationFrame(updateActive)));
+                    updateActive();
                   }
 
                   function mount(subject) {

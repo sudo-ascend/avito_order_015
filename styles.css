@@ -139,12 +139,14 @@ h2 {
   gap: 12px;
 }
 .side-nav a {
+  display: block;
   width: 9px;
   height: 9px;
   border: 2px solid var(--pink);
   border-radius: 50%;
   background: #fff;
   transition: 0.2s;
+  cursor: pointer;
 }
 .side-nav .active {
   background: var(--pink);
