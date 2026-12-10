@@ -7,7 +7,6 @@
   padding-right: 0;
 }
 
-
 .russian-page .pricing-card h3,
 .russian-page .pricing-actions .outline-pay {
   color: #fff !important;
@@ -22,7 +21,7 @@
 
 .russian-page .pricing-actions .outline-pay {
   border-color: #151515;
-  transition: background-color .2s ease, color .2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .russian-page .pricing-actions .outline-pay:hover,
@@ -85,63 +84,69 @@
 }
 /* Russian-language loader uses the red accent from its logo. */
 .russian-page .site-loader:before,
-.russian-page .site-loader:after{
-  border-color:#c71925;
+.russian-page .site-loader:after {
+  border-color: #c71925;
 }
 
-.russian-page .site-loader:before{
-  box-shadow:0 0 0 50px #fff,0 0 0 51px #c71925,0 0 0 100px #fff,0 0 0 101px #c71925;
+.russian-page .site-loader:before {
+  box-shadow: 0 0 0 50px #fff, 0 0 0 51px #c71925, 0 0 0 100px #fff, 0 0 0 101px #c71925;
 }
 
-.russian-page .site-loader__halo{
-  background:radial-gradient(circle,rgba(199,25,37,.16) 0,rgba(199,25,37,.07) 42%,rgba(199,25,37,0) 72%);
+.russian-page .site-loader__halo {
+  background: radial-gradient(
+    circle,
+    rgba(199, 25, 37, 0.16) 0,
+    rgba(199, 25, 37, 0.07) 42%,
+    rgba(199, 25, 37, 0) 72%
+  );
 }
 
-.russian-page .exam-mode-menu{
-  border-color:#e2dce1;
-  box-shadow:0 12px 24px rgba(36,36,41,.14);
+.russian-page .exam-mode-menu {
+  border-color: #e2dce1;
+  box-shadow: 0 12px 24px rgba(36, 36, 41, 0.14);
 }
 
 .russian-page .exam-mode-menu button:hover,
-.russian-page .exam-mode-menu button:focus-visible{
-  color:#d71920;
-  background:#fff1f1;
+.russian-page .exam-mode-menu button:focus-visible {
+  color: #d71920;
+  background: #fff1f1;
 }
 
-.russian-page .exam-mode-menu button[data-mode$="-chemistry"]:hover,
-.russian-page .exam-mode-menu button[data-mode$="-chemistry"]:focus-visible{
-  color:#9c247f;
-  background:#fff;
-  box-shadow:0 0 0 2px #fff,0 0 0 4px #9c247f;
+.russian-page .exam-mode-menu button[data-mode$='-chemistry']:hover,
+.russian-page .exam-mode-menu button[data-mode$='-chemistry']:focus-visible {
+  color: #9c247f;
+  background: #fff;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #9c247f;
 }
 
-.russian-page .exam-mode-menu button[data-mode$="-russian"]:hover,
-.russian-page .exam-mode-menu button[data-mode$="-russian"]:focus-visible{
-  color:#d71920;
-  background:#fff;
-  box-shadow:0 0 0 2px #fff,0 0 0 4px #d71920;
+.russian-page .exam-mode-menu button[data-mode$='-russian']:hover,
+.russian-page .exam-mode-menu button[data-mode$='-russian']:focus-visible {
+  color: #d71920;
+  background: #fff;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #d71920;
 }
 
 /* The Russian page has a single EGE version. */
 .russian-page .logo .russian-logo--ege,
-.russian-page .site-loader .russian-logo--ege{display:block}
-
-/* Reserve header space for the text mark introduced for Alice's page. */
-.russian-page .logo:has(.russian-wordmark){
-  width:175px;
-  flex:0 0 175px;
+.russian-page .site-loader .russian-logo--ege {
+  display: block;
 }
 
-@media (max-width:800px){
-  .russian-page .logo:has(.russian-wordmark){
-    width:112px;
-    flex-basis:112px;
+/* Reserve header space for the text mark introduced for Alice's page. */
+.russian-page .logo:has(.russian-wordmark) {
+  width: 175px;
+  flex: 0 0 175px;
+}
+
+@media (max-width: 800px) {
+  .russian-page .logo:has(.russian-wordmark) {
+    width: 112px;
+    flex-basis: 112px;
   }
 }
 
 /* Match the compact tablet scale from the shared stylesheet. */
 @media (min-width: 801px) and (max-width: 1099px) {
-
   .russian-page .hero-person {
     width: 340px;
     height: 425px;
