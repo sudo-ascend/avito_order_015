@@ -122,15 +122,22 @@
   box-shadow:0 0 0 2px #fff,0 0 0 4px #d71920;
 }
 
-/* EGE and OGE use separate Russian-language marks in the header and loader. */
-.russian-page .logo .russian-logo--ege{display:none}
-.russian-page .logo .russian-logo--oge{display:block}
-.russian-page .site-loader .russian-logo--ege{display:none}
-.russian-page .site-loader .russian-logo--oge{display:block}
-html[data-russian-exam="ege"] .russian-page .logo .russian-logo--ege,
-html[data-russian-exam="ege"] .russian-page .site-loader .russian-logo--ege{display:block}
-html[data-russian-exam="ege"] .russian-page .logo .russian-logo--oge,
-html[data-russian-exam="ege"] .russian-page .site-loader .russian-logo--oge{display:none}
+/* The Russian page has a single EGE version. */
+.russian-page .logo .russian-logo--ege,
+.russian-page .site-loader .russian-logo--ege{display:block}
+
+/* Reserve header space for the text mark introduced for Alice's page. */
+.russian-page .logo:has(.russian-wordmark){
+  width:175px;
+  flex:0 0 175px;
+}
+
+@media (max-width:800px){
+  .russian-page .logo:has(.russian-wordmark){
+    width:112px;
+    flex-basis:112px;
+  }
+}
 
 /* Match the compact tablet scale from the shared stylesheet. */
 @media (min-width: 801px) and (max-width: 1099px) {
