@@ -71,7 +71,6 @@
       <change beforePath="$PROJECT_DIR$/assets/teacher-peace.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/assets/teacher.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/assets/telegram.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/russian-overrides.css" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/russian.css" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/styles.css" beforeDir="false" />
@@ -80,6 +79,13 @@
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -96,6 +102,65 @@
     &quot;accountId&quot;: &quot;3eb926b3-d8cb-4eb4-813c-87a8b2ac9afb&quot;
   }
 }</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.2740793287743137" />
+      <entry key="MS500" value="2.6171797341851972" />
+      <entry key="S2" value="4.804510797036507" />
+      <entry key="S5" value="5.936720124703964" />
+      <entry key="S10" value="6.430614736992611" />
+      <entry key="S30" value="6.810066919560193" />
+      <entry key="S60" value="7.0638148122931845" />
+      <entry key="M2" value="7.651809210257783" />
+      <entry key="M5" value="8.658147987629054" />
+      <entry key="M10" value="9.233797069192114" />
+      <entry key="M15" value="9.4652337731566" />
+      <entry key="M30" value="9.71984958636569" />
+      <entry key="H1" value="9.856576671882214" />
+      <entry key="H2" value="9.927430931250079" />
+      <entry key="H4" value="9.963498513404309" />
+      <entry key="D1" value="9.993886063310159" />
+      <entry key="W1" value="9.999125834140893" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.254289227541681" />
+      <entry key="MS500" value="2.5791036795101583" />
+      <entry key="S2" value="4.775120654081642" />
+      <entry key="S5" value="5.921290270748424" />
+      <entry key="S10" value="6.422128694681746" />
+      <entry key="S30" value="6.807044832089102" />
+      <entry key="S60" value="7.062245749926116" />
+      <entry key="M2" value="7.6509606319729855" />
+      <entry key="M5" value="8.657764918228697" />
+      <entry key="M10" value="9.233593048286734" />
+      <entry key="M15" value="9.465094411157644" />
+      <entry key="M30" value="9.719778063208082" />
+      <entry key="H1" value="9.856540415589771" />
+      <entry key="H2" value="9.927412674905854" />
+      <entry key="H4" value="9.963489352601538" />
+      <entry key="D1" value="9.993884531927563" />
+      <entry key="W1" value="9.999125615259077" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 3
 }</component>
@@ -106,6 +171,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
@@ -168,7 +234,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796922334166</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="PRAVKI 5 cash fix commit">
+      <option name="closed" value="true" />
+      <created>1796982373302</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796982373302</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -190,6 +264,7 @@
     <MESSAGE value="PRAVKI 1 commit" />
     <MESSAGE value="PRAVKI 2 commit" />
     <MESSAGE value="PRAVKI 3 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="PRAVKI 3 commit" />
+    <MESSAGE value="PRAVKI 5 cash fix commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="PRAVKI 5 cash fix commit" />
   </component>
 </project>
