@@ -6,74 +6,8 @@
   <component name="ChangeListManager">
     <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="PRAVKI 5 cash fix commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/benefit-chemistry.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/benefit-homework.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/benefit-online.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-benefit-chemistry.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-benefit-homework.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-benefit-online.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-hero-flask.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-hero-vials.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-logo.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-process-atom.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-artem.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-kirill.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-liya.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-sofiya.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-taisiya.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-yana.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-about.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-consultation.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-hero.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/favicon.ico" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/flask.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/footer-plane.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/header-logo.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/hero-vials.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/icon-telegram.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/icon-tiktok.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/icon-youtube.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/plane.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-atom.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-feather.svg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-homework.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-homework.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-video.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-video.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-workbook.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/process-workbook.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/review-artem.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/review-kirill.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/review-liya.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/review-sofiya.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/review-taisiya.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/review-yana.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-hero-feather.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-logo-ege.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-logo-oge.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-aleksey.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-alisa.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-arina.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-arseniy.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-bahrom.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-georgiy.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-kirill.jpg" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-nastya.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-review-vera.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-alice-about.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-alice-hero.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-victoria-about.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-victoria-hero.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-victoria-hero.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/site-favicon.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/social-max.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/social-telegram.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/teacher-peace.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/teacher.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/assets/telegram.webp" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian-overrides.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian.css" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-overrides-v2.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-overrides-v2.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -169,25 +103,25 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "DefaultHtmlFileTemplate": "HTML File",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+        <option value="bundled-python-sdk-14705d77f0bb-aa17d162503b-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-243.25659.43" />
       </set>
     </attachedChunks>
   </component>
