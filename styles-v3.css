@@ -1639,7 +1639,6 @@ body {
     place-items: center;
     width: 40px;
     height: 40px;
-    background: #24252b;
     border-radius: 10px;
     color: #fff;
     text-decoration: none;
@@ -3570,7 +3569,6 @@ body.mode-transition-in > main > :nth-child(even) {
   place-items: center;
   width: 44px;
   height: 44px;
-  background: #24202f;
   border-radius: 11px;
   color: #fff !important;
   font-size: 22px !important;

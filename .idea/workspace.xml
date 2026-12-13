@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="PRAVKI 5 cash fix commit">
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="DOCS 1 (slabovidyshie) commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian-overrides-v2.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-overrides-v2.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles-v2.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles-v2.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -176,7 +176,23 @@
       <option name="project" value="LOCAL" />
       <updated>1796982373302</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="PRAVKI 6 href+logo fix commit">
+      <option name="closed" value="true" />
+      <created>1797084695746</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1797084695746</updated>
+    </task>
+    <task id="LOCAL-00007" summary="DOCS 1 (slabovidyshie) commit">
+      <option name="closed" value="true" />
+      <created>1797198839069</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1797198839069</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -199,6 +215,8 @@
     <MESSAGE value="PRAVKI 2 commit" />
     <MESSAGE value="PRAVKI 3 commit" />
     <MESSAGE value="PRAVKI 5 cash fix commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="PRAVKI 5 cash fix commit" />
+    <MESSAGE value="PRAVKI 6 href+logo fix commit" />
+    <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="DOCS 1 (slabovidyshie) commit" />
   </component>
 </project>
