@@ -94,6 +94,151 @@
     })();
 
   </script>
+  <style id="accessibility-mode-styles">
+    /* Панель доступности намеренно находится в основном документе: вложенный шаблон
+       пересоздаётся при смене предмета, а настройки не должны исчезать. */
+    .a11y-panel {
+      font-family: Arial, sans-serif;
+      position: fixed;
+      z-index: 2147483647;
+    }
+    .a11y-toggle {
+      position: relative;
+      display: grid;
+      flex: 0 0 37px;
+      width: 37px;
+      height: 37px;
+      padding: 0;
+      place-items: center;
+      border: 1px solid #071675;
+      border-radius: 10px;
+      color: #071675;
+      background: #fff;
+      cursor: pointer;
+    }
+    .exam-display + .a11y-toggle { margin-left: 8px; }
+    .a11y-toggle svg { display: block; width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2; }
+    .a11y-toggle[aria-pressed="true"] { color: #fff; background: #071675; }
+    /* Бургер и меню доступны на любой ширине экрана. */
+    .header-inner .hamburger {
+      display: grid !important;
+      position: relative;
+      z-index: 26;
+      order: 99;
+      flex: 0 0 auto;
+      margin-left: 10px;
+    }
+    .mobile-menu-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 22, 117, .16);
+      backdrop-filter: blur(2px);
+      z-index: 24;
+    }
+    .mobile-menu {
+      position: fixed;
+      top: 108px;
+      right: 18px;
+      width: min(390px, calc(100vw - 36px));
+      padding: 26px 24px 22px;
+      display: grid;
+      gap: 14px;
+      border-radius: 24px;
+      background: #2c2d33;
+      box-shadow: 0 28px 72px rgba(0, 0, 0, .24);
+      z-index: 25;
+    }
+    .mobile-menu[hidden],
+    .mobile-menu-backdrop[hidden] { display: none !important; }
+    /* В базовом файле меню скрывается на ширине от 801px через !important.
+       Это правило возвращает его при открытии бургера на планшете и десктопе. */
+    .mobile-menu:not([hidden]) {
+      display: grid !important;
+      opacity: 1 !important;
+      pointer-events: auto !important;
+      transform: none !important;
+    }
+    .mobile-menu-backdrop:not([hidden]) {
+      display: block !important;
+      opacity: 1 !important;
+      pointer-events: auto !important;
+    }
+    .mobile-menu a { color: #fff; text-decoration: none; font: 600 18px/1.25 Manrope, Arial, sans-serif; }
+    @media (min-width: 801px) and (max-width: 1100px) {
+      .contacts, .outline-link, .header-line { display: none; }
+      .header-inner { gap: 14px; }
+      .social-links { margin-left: auto; }
+    }
+    /* В исходном Telegram-файле белые углы: обрезаем квадрат по круглому значку. */
+    a.telegram img { border-radius: 50% !important; clip-path: circle(50%); }
+    .a11y-panel {
+      top: 0;
+      left: 0;
+      width: min(330px, calc(100vw - 32px));
+      padding: 18px;
+      border: 2px solid #071675;
+      border-radius: 14px;
+      color: #161616;
+      background: #fff;
+      box-shadow: 0 8px 26px rgba(0, 0, 0, .24);
+    }
+    .a11y-panel[hidden] { display: none; }
+    .a11y-panel__title { margin: 0 0 14px; font-size: 18px; font-weight: 700; }
+    .a11y-panel__group { margin: 14px 0 0; }
+    .a11y-panel__label { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 700; }
+    .a11y-panel__buttons { display: flex; flex-wrap: wrap; gap: 7px; }
+    .a11y-panel button {
+      min-height: 38px;
+      padding: 7px 10px;
+      border: 2px solid #071675;
+      border-radius: 6px;
+      color: #071675;
+      background: #fff;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .a11y-panel button[aria-pressed="true"] { color: #fff; background: #071675; }
+    .a11y-panel__apply { width: 100%; margin-top: 18px; }
+    .a11y-panel label { display: flex; align-items: center; gap: 9px; font-size: 14px; cursor: pointer; }
+    .a11y-panel input { width: 18px; height: 18px; accent-color: #071675; }
+    .a11y-panel button:focus-visible,
+    .a11y-toggle:focus-visible,
+    .a11y-panel input:focus-visible { outline: 3px solid #e500a4; outline-offset: 3px; }
+
+    /* Контрастные режимы распространяются только на содержимое курса, а не на панель. */
+    html.a11y-active[data-a11y-scheme="dark"] #course-app-fallback,
+    html.a11y-active[data-a11y-scheme="dark"] #course-app-fallback * {
+      color: #fff !important; background-color: #000 !important; border-color: #fff !important;
+      box-shadow: none !important; text-shadow: none !important;
+    }
+    html.a11y-active[data-a11y-scheme="dark"] #course-app-fallback :is(a, button, summary) {
+      color: #ffff00 !important; border-color: #ffff00 !important; text-decoration: underline;
+    }
+    html.a11y-active[data-a11y-scheme="yellow"] #course-app-fallback,
+    html.a11y-active[data-a11y-scheme="yellow"] #course-app-fallback * {
+      color: #000 !important; background-color: #ffff00 !important; border-color: #000 !important;
+      box-shadow: none !important; text-shadow: none !important;
+    }
+    html.a11y-active[data-a11y-scheme="yellow"] #course-app-fallback :is(a, button, summary) {
+      color: #000 !important; border-color: #000 !important; text-decoration: underline;
+    }
+    html.a11y-active[data-a11y-scheme="blue"] #course-app-fallback,
+    html.a11y-active[data-a11y-scheme="blue"] #course-app-fallback * {
+      color: #fff !important; background-color: #001b44 !important; border-color: #fff !important;
+      box-shadow: none !important; text-shadow: none !important;
+    }
+    html.a11y-active[data-a11y-scheme="blue"] #course-app-fallback :is(a, button, summary) {
+      color: #ffff00 !important; border-color: #ffff00 !important; text-decoration: underline;
+    }
+    html.a11y-active #course-app-fallback *:focus-visible { outline: 4px solid #ffff00 !important; outline-offset: 3px; }
+    body.a11y-no-images #course-app-fallback img { display: none !important; }
+    body.a11y-no-images #course-app-fallback .site-loader { display: none !important; }
+    @media (max-width: 560px) {
+      .a11y-toggle { flex-basis: 31px; width: 31px; height: 31px; border-radius: 8px; }
+      .a11y-toggle svg { width: 18px; height: 18px; }
+    }
+  </style>
 </head>
 
 <body class="t-body" style="margin:0;"> <!--allrecords-->
@@ -321,23 +466,16 @@
                         title="MAX: 8 980 490 58 72"> <img
                           src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/social-max-v2.webp"
                           alt="" aria-hidden="true"> </a> </div>
+                    <button class="hamburger" type="button" aria-label="Открыть меню"
+                      aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span><span></span></button>
                   </div>
                 </header>
                 <div class="mobile-menu-backdrop" hidden></div>
                 <nav id="mobile-menu" class="mobile-menu" aria-label="Мобильное меню" hidden> <a
-                    href="#hero">Главная</a> <a href="#format">Формат</a> <a
-                    href="#about">Преподаватель</a> <a href="#process">Цикл</a> <a
-                    href="#reviews">Отзывы</a> <a href="#exams">Записаться</a> <a
-                    href="#faq">FAQ</a> <a href="#footer">Контакты</a>
-                  <div class="mobile-menu-socials"> <a class="telegram"
-                      href="https://t.me/AlexanderMendeleev" target="_blank"
-                      rel="noopener noreferrer" aria-label="Telegram"> <img
-                        src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/telegram-v2.webp"
-                        alt=""> </a> <a class="max" href="https://max.ru/u/f9LHodD0cOJkazLAnXOJ2z7JCbpvesNYrZ-Y7yCOvlRbAA2iDroYPGmcjF0" target="_blank"
-                      rel="noopener noreferrer" aria-label="MAX: 8 980 490 58 72"
-                      title="MAX: 8 980 490 58 72"> <img
-                        src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/social-max-v2.webp"
-                        alt="" aria-hidden="true"> </a> </div>
+                    href="#hero">Главная</a> <a href="#format">Формат обучения</a> <a
+                    href="#about">Преподаватель</a> <a href="#process">Структура урока</a> <a
+                    href="#reviews">Отзывы</a> <a href="#exams">Стоимость</a> <a
+                    href="#faq">Вопросы</a> <a href="/sveden">Сведения об образовательной организации</a>
                 </nav>
                 <nav class="side-nav" aria-label="Разделы"> <a class="active" href="#hero"
                     aria-label="Главная" title="Главная"></a> <a href="#about" aria-label="О преподавателе"
@@ -364,6 +502,7 @@
                                 aria-pressed="false">Русский</button></div>
                           </div>
                         </div>
+                        <div class="exam-guide-tooltip" role="status" hidden>Выберите предмет<br>ползунком</div>
                       </div>
                       <h1>Подготовка к <span data-hero-exam>ЕГЭ</span><br>по химии 2027</h1>
                       <p>С полного нуля выстроим сильную<br>логическую базу по химии</p> <a
@@ -616,7 +755,7 @@
                         href="mailto:cationschool@gmail.com">cationschool@gmail.com</a>
                       <h3 class="footer-menu-title">Меню:</h3> <a href="#hero">Главная</a> <a
                         href="#about">Автор</a> <a href="#process">Этапы</a> <a
-                        href="#reviews">Отзывы</a> <a href="#faq">FAQ</a>
+                        href="#reviews">Отзывы</a> <a href="#faq">FAQ</a> <a href="/sveden">Сведения об образовательной организации</a>
                     </div>
                     <div class="footer-social">
                       <h3>Напишите мне:</h3>
@@ -648,6 +787,7 @@
                     src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/russian-logo-oge-v2.webp"
                     alt="">
                 </div>
+                <div class="exam-guide-overlay" aria-hidden="true" hidden></div>
                 <header class="header">
                   <div class="shell header-inner"> <a class="logo" href="?subject=russian"
                       aria-label="Подготовка к русскому языку"><img class="russian-logo--ege"
@@ -673,23 +813,16 @@
                         title="MAX: 8 930 301 85 00"> <img
                           src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/social-max-v2.webp"
                           alt="" aria-hidden="true"> </a> </div>
+                    <button class="hamburger" type="button" aria-label="Открыть меню"
+                      aria-controls="mobile-menu" aria-expanded="false"><span></span><span></span><span></span></button>
                   </div>
                 </header>
                 <div class="mobile-menu-backdrop" hidden></div>
                 <nav id="mobile-menu" class="mobile-menu" aria-label="Мобильное меню" hidden> <a
-                    href="#hero">Главная</a> <a href="#format">Формат</a> <a
-                    href="#about">Преподаватель</a> <a href="#process">Цикл</a> <a
-                    href="#reviews">Отзывы</a> <a href="#exams">Цены</a> <a href="#faq">FAQ</a> <a
-                    href="#footer">Контакты</a>
-                  <div class="mobile-menu-socials"> <a class="telegram"
-                      href="https://t.me/AlisaProstoTeacher" target="_blank"
-                      rel="noopener noreferrer" aria-label="Telegram"> <img
-                        src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/telegram-v2.webp"
-                        alt=""> </a> <a class="max" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank"
-                      rel="noopener noreferrer" aria-label="MAX: 8 930 301 85 00"
-                      title="MAX: 8 930 301 85 00"> <img
-                        src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/master/assets/social-max-v2.webp"
-                        alt="" aria-hidden="true"> </a> </div>
+                    href="#hero">Главная</a> <a href="#format">Формат обучения</a> <a
+                    href="#about">Преподаватель</a> <a href="#process">Структура урока</a> <a
+                    href="#reviews">Отзывы</a> <a href="#exams">Стоимость</a> <a
+                    href="#faq">Вопросы</a> <a href="/sveden">Сведения об образовательной организации</a>
                 </nav>
                 <nav class="side-nav" aria-label="Разделы"><a class="active" href="#hero"
                     aria-label="Главная" title="Главная"></a><a href="#about" aria-label="О преподавателе"
@@ -716,6 +849,7 @@
                                 aria-pressed="true">Русский</button></div>
                           </div>
                         </div>
+                        <div class="exam-guide-tooltip" role="status" hidden>Выберите предмет<br>ползунком</div>
                       </div>
                       <h1>Подготовка к <span data-hero-exam>ЕГЭ</span><br>по русскому 2027</h1>
                       <p data-russian-hero-description>С нуля выстроим сильную<br>базу по русскому
@@ -971,7 +1105,7 @@
                         href="mailto:cationschool@gmail.com">cationschool@gmail.com</a>
                       <h3 class="footer-menu-title">Меню:</h3><a href="#hero">Главная</a><a
                         href="#about">Преподаватель</a><a href="#process">Цикл</a><a
-                        href="#reviews">Отзывы</a><a href="#faq">FAQ</a>
+                        href="#reviews">Отзывы</a><a href="#faq">FAQ</a><a href="/sveden">Сведения об образовательной организации</a>
                     </div>
                     <div class="footer-social">
                       <h3>Напишите мне:</h3>
@@ -1006,7 +1140,9 @@
                       }
                       if (switching) return;
                       switching = true;
-                      history.pushState(null, "", `?subject=${subject}`);
+                      const query = new URLSearchParams(location.search);
+                      query.set('subject', subject);
+                      history.pushState(null, "", `?${query.toString()}`);
                       root.classList.remove("subject-transition-in");
                       root.classList.add("subject-transition-out");
                       setTimeout(() => {
@@ -1025,7 +1161,42 @@
                         "chemistry"));
                     root.querySelector(".exam-mode-trigger")?.addEventListener("click", () => root
                       .querySelector(".exam-mode-menu")?.toggleAttribute("hidden"));
+                    setupMobileMenu();
                     setupSideNav();
+                  }
+
+                  function setupMobileMenu() {
+                    const trigger = root.querySelector('.hamburger');
+                    const menu = root.querySelector('.mobile-menu');
+                    const backdrop = root.querySelector('.mobile-menu-backdrop');
+                    if (!trigger || !menu || !backdrop) return;
+
+                    const close = () => {
+                      menu.hidden = true;
+                      backdrop.hidden = true;
+                      menu.classList.remove('is-open');
+                      backdrop.classList.remove('is-open');
+                      trigger.classList.remove('is-active');
+                      trigger.setAttribute('aria-expanded', 'false');
+                      trigger.setAttribute('aria-label', 'Открыть меню');
+                      document.body.classList.remove('menu-open');
+                    };
+                    const open = () => {
+                      menu.hidden = false;
+                      backdrop.hidden = false;
+                      menu.classList.add('is-open');
+                      backdrop.classList.add('is-open');
+                      trigger.classList.add('is-active');
+                      trigger.setAttribute('aria-expanded', 'true');
+                      trigger.setAttribute('aria-label', 'Закрыть меню');
+                      document.body.classList.add('menu-open');
+                    };
+                    trigger.addEventListener('click', () => menu.hidden ? open() : close());
+                    backdrop.addEventListener('click', close);
+                    menu.querySelectorAll('a').forEach(link => link.addEventListener('click', close));
+                    document.addEventListener('keydown', event => {
+                      if (event.key === 'Escape' && !menu.hidden) close();
+                    });
                   }
 
                   function setupSideNav() {
@@ -1064,6 +1235,9 @@
                     root.replaceChildren(template.content.cloneNode(true));
                     document.body.classList.add(`${key}-page`);
                     setup();
+                    window.dispatchEvent(new CustomEvent('course:mounted', {
+                      detail: { subject: key, firstMount: firstMount }
+                    }));
                     if (firstMount) {
                       window.setTimeout(() => document.body.classList.add("site-ready"), 900)
                     } else {
@@ -1085,4 +1259,179 @@
         </div>
       </div>
     </div>
+  <script>
+    (function () {
+      'use strict';
+      const storageKey = 'mendeleev-accessibility-settings';
+      const defaults = { enabled: false, fontScale: 1, scheme: 'standard', noImages: false };
+      let settings = { ...defaults };
+      let draftSettings = { ...defaults };
+      let toggleControl = null;
+      let panelControl = null;
+
+      try {
+        settings = { ...defaults, ...JSON.parse(localStorage.getItem(storageKey) || '{}') };
+      } catch (error) { /* Недоступное хранилище не мешает работе переключателя. */ }
+      const settingsQuery = new URLSearchParams(location.search);
+      if (settingsQuery.has('a11y')) settings.enabled = settingsQuery.get('a11y') === '1';
+      if (settingsQuery.has('a11y_font')) {
+        const fontScale = Number(settingsQuery.get('a11y_font'));
+        if ([0.9, 1, 1.25].includes(fontScale)) settings.fontScale = fontScale;
+      }
+      if (settingsQuery.has('a11y_scheme')) {
+        const scheme = settingsQuery.get('a11y_scheme');
+        if (['standard', 'dark', 'yellow', 'blue'].includes(scheme)) settings.scheme = scheme;
+      }
+      if (settingsQuery.has('a11y_images')) settings.noImages = settingsQuery.get('a11y_images') === 'off';
+      draftSettings = { ...settings };
+
+      function saveToQuery() {
+        const query = new URLSearchParams(location.search);
+        query.set('a11y', settings.enabled ? '1' : '0');
+        query.set('a11y_font', String(settings.fontScale));
+        query.set('a11y_scheme', settings.scheme);
+        query.set('a11y_images', settings.noImages ? 'off' : 'on');
+        history.replaceState(null, '', `${location.pathname}?${query.toString()}${location.hash}`);
+      }
+
+      function save() {
+        try { localStorage.setItem(storageKey, JSON.stringify(settings)); } catch (error) {}
+        saveToQuery();
+        console.info('[A11Y] Settings saved', { ...settings });
+      }
+
+      function setFontScale() {
+        const scope = document.getElementById('course-app-fallback');
+        if (!scope) return;
+        const elements = scope.querySelectorAll('h1,h2,h3,h4,h5,h6,p,a,button,input,textarea,select,li,dt,dd,small,strong,b,span,label,summary,blockquote');
+        if (!settings.enabled) {
+          elements.forEach(function (element) {
+            element.style.removeProperty('font-size');
+            delete element.dataset.a11yBaseFont;
+          });
+          return;
+        }
+        scope.querySelectorAll('h1,h2,h3,h4,h5,h6,p,a,button,input,textarea,select,li,dt,dd,small,strong,b,span,label,summary,blockquote').forEach(function (element) {
+          if (!element.dataset.a11yBaseFont) {
+            element.dataset.a11yBaseFont = String(parseFloat(getComputedStyle(element).fontSize));
+          }
+          const baseSize = Number(element.dataset.a11yBaseFont);
+          // В футере и ряде адаптивных правил шрифт задан с !important.
+          // Такой же приоритет нужен, чтобы настройка работала во всех блоках.
+          if (Number.isFinite(baseSize)) {
+            element.style.setProperty('font-size', (baseSize * settings.fontScale) + 'px', 'important');
+          }
+        });
+      }
+
+      function updateControls() {
+        const toggle = toggleControl || document.querySelector('.a11y-toggle');
+        const panel = panelControl || document.querySelector('.a11y-panel');
+        const root = document.documentElement;
+        root.classList.toggle('a11y-active', settings.enabled);
+        root.dataset.a11yScheme = settings.enabled ? settings.scheme : 'standard';
+        document.body.classList.toggle('a11y-no-images', settings.enabled && settings.noImages);
+        if (toggle) {
+          const subjectControl = document.querySelector('#course-app-fallback .exam-display');
+          if (subjectControl && subjectControl.nextElementSibling !== toggle) {
+            subjectControl.insertAdjacentElement('afterend', toggle);
+          }
+          toggle.setAttribute('aria-pressed', String(settings.enabled));
+          toggle.setAttribute('aria-expanded', String(settings.enabled));
+        }
+        if (panel) {
+          panel.hidden = !settings.enabled;
+          panel.querySelectorAll('[data-a11y-font]').forEach(function (button) {
+            button.setAttribute('aria-pressed', String(Number(button.dataset.a11yFont) === draftSettings.fontScale));
+          });
+          panel.querySelectorAll('[data-a11y-scheme]').forEach(function (button) {
+            button.setAttribute('aria-pressed', String(button.dataset.a11yScheme === draftSettings.scheme));
+          });
+          const images = panel.querySelector('#a11y-images');
+          if (images) images.checked = draftSettings.noImages;
+          if (settings.enabled && toggle) {
+            const toggleRect = toggle.getBoundingClientRect();
+            const maxTop = window.innerHeight - panel.offsetHeight - 12;
+            panel.style.top = Math.max(12, Math.min(maxTop, toggleRect.bottom + 8)) + 'px';
+            panel.style.left = Math.max(12, toggleRect.right - panel.offsetWidth) + 'px';
+          }
+        }
+        setFontScale();
+        console.info('[A11Y] Mode applied', {
+          enabled: settings.enabled,
+          fontScale: settings.fontScale,
+          scheme: settings.scheme,
+          noImages: settings.noImages
+        });
+      }
+
+      function createPanel() {
+        if (toggleControl) return;
+        const toggle = document.createElement('button');
+        toggle.className = 'a11y-toggle';
+        toggle.type = 'button';
+        toggle.setAttribute('aria-controls', 'a11y-panel');
+        toggle.setAttribute('aria-label', 'Версия для слабовидящих');
+        toggle.title = 'Версия для слабовидящих';
+        toggle.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>';
+
+        const panel = document.createElement('section');
+        panel.className = 'a11y-panel';
+        panel.id = 'a11y-panel';
+        panel.setAttribute('aria-label', 'Настройки версии для слабовидящих');
+        panel.innerHTML =
+          '<p class="a11y-panel__title">Настройки отображения</p>' +
+          '<div class="a11y-panel__group"><span class="a11y-panel__label">Размер текста</span>' +
+          '<div class="a11y-panel__buttons"><button type="button" data-a11y-font="0.9">A−</button><button type="button" data-a11y-font="1">A</button><button type="button" data-a11y-font="1.25">A+</button></div></div>' +
+          '<div class="a11y-panel__group"><span class="a11y-panel__label">Контрастная схема</span>' +
+          '<div class="a11y-panel__buttons"><button type="button" data-a11y-scheme="standard">Стандартная</button><button type="button" data-a11y-scheme="dark">Белое на чёрном</button><button type="button" data-a11y-scheme="yellow">Чёрное на жёлтом</button><button type="button" data-a11y-scheme="blue">Синяя</button></div></div>' +
+          '<div class="a11y-panel__group"><label><input id="a11y-images" type="checkbox"> Отключить изображения</label></div>' +
+          '<button class="a11y-panel__apply" type="button" data-a11y-apply>Применить</button>';
+
+        toggleControl = toggle;
+        panelControl = panel;
+
+        toggle.addEventListener('click', function () {
+          settings.enabled = !settings.enabled;
+          draftSettings = { ...settings };
+          save();
+          updateControls();
+        });
+        panel.addEventListener('click', function (event) {
+          const button = event.target.closest('button');
+          if (!button) return;
+          if (button.hasAttribute('data-a11y-apply')) {
+            settings = { ...settings, ...draftSettings };
+            save();
+          } else {
+            if (button.dataset.a11yFont) draftSettings.fontScale = Number(button.dataset.a11yFont);
+            if (button.dataset.a11yScheme) draftSettings.scheme = button.dataset.a11yScheme;
+          }
+          updateControls();
+        });
+        panel.querySelector('#a11y-images').addEventListener('change', function (event) {
+          draftSettings.noImages = event.target.checked;
+          updateControls();
+        });
+        document.body.append(toggle, panel);
+        updateControls();
+        window.addEventListener('resize', function () {
+          if (settings.enabled) updateControls();
+        });
+      }
+
+      function start() {
+        createPanel();
+        window.addEventListener('course:mounted', function (event) {
+          console.info('[A11Y] Course page mounted; reapplying settings', event.detail);
+          const subjectControl = document.querySelector('#course-app-fallback .exam-display');
+          subjectControl?.insertAdjacentElement('afterend', toggleControl);
+          updateControls();
+        });
+        console.info('[A11Y] Accessibility controls initialized', { ...settings });
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+      else start();
+    }());
+  </script>
   </div>
