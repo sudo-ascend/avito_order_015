@@ -1,0 +1,240 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1c1c1c;
+  background: #fff;
+}
+
+/* Версия для слабовидящих */
+.sveden-accessibility-toggle {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.sveden-accessibility-panel {
+  display: none;
+  gap: 16px;
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid currentColor;
+}
+
+.sveden-accessibility-panel.is-open {
+  display: grid;
+}
+
+.sveden-accessibility-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.sveden-accessibility-group > span {
+  font-weight: 700;
+}
+
+.sveden-accessibility-button {
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.sveden-accessibility-button:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.sveden-accessibility-button[aria-pressed="true"] {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+.sveden-accessibility-size {
+  min-width: 4em;
+  text-align: center;
+  font-weight: 700;
+}
+
+html.sveden-accessibility-enabled {
+  color: #000;
+  background: #fff;
+}
+
+html.sveden-accessibility-enabled body {
+  background: inherit;
+}
+
+html.sveden-accessibility-enabled a {
+  color: #0000ee;
+}
+
+html.sveden-contrast-dark {
+  color: #fff;
+  background: #000;
+}
+
+html.sveden-contrast-dark a {
+  color: #ffff00;
+}
+
+html.sveden-contrast-dark .sveden-accessibility-panel {
+  background-color: #000;
+  color: #fff;
+}
+
+html.sveden-contrast-blue {
+  color: #fff;
+  background: #003c78;
+}
+
+html.sveden-contrast-blue a {
+  color: #000;
+}
+
+html.sveden-contrast-blue .sveden-accessibility-panel {
+  background-color: #003c78;
+  color: #fff;
+}
+
+html.sveden-images-hidden img,
+html.sveden-images-hidden picture,
+html.sveden-images-hidden svg {
+  display: none !important;
+}
+
+@media (max-width: 640px) {
+  .sveden-accessibility-panel {
+    gap: 12px;
+    padding: 12px;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.sveden-shell {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.sveden-site-header,
+.sveden-site-footer {
+  padding: 20px 0;
+  border-color: #e2e2e2;
+  border-style: solid;
+  border-width: 0;
+}
+
+.sveden-site-header { border-bottom-width: 1px; }
+.sveden-site-footer { border-top-width: 1px; margin-top: 48px; }
+
+.sveden-header-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sveden-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.sveden-home-link img {
+  display: block;
+  width: 32px;
+  height: 32px;
+}
+
+.sveden-home-link-arrow {
+  font-size: 1.25em;
+  line-height: 1;
+}
+
+.sveden-header-inner .sveden-accessibility-toggle {
+  margin: 0 0 0 auto;
+}
+
+.sveden-header-inner .sveden-accessibility-panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: min(560px, calc(100vw - 32px));
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+  z-index: 2147483647 !important;
+  background-color: #fff;
+  color: #1c1c1c;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .3);
+}
+
+.sveden-site-header a,
+.sveden-site-footer a { color: inherit; }
+
+.sveden-site-header p,
+.sveden-site-footer p { margin: 6px 0 0; }
+
+.sveden-page {
+  padding-top: 40px;
+}
+
+.sveden-page h1 {
+  margin: 0;
+}
+
+.sveden-page > h2 {
+  margin: 8px 0 28px;
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+
+.sveden-catalog {
+  margin: 0 0 20px;
+  font-size: .875rem;
+  line-height: 1.35;
+}
+
+.sveden-catalog ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.sveden-catalog li {
+  margin: 2px 0;
+}
+
+.sveden-content {
+  margin: 0 auto;
+}
+
+@media (max-width: 640px) {
+  .sveden-page { padding-top: 24px; }
+  .sveden-site-footer { margin-top: 32px; }
+  .sveden-header-inner { align-items: flex-start; }
+  .sveden-home-link span { font-size: .875em; }
+  .sveden-header-inner .sveden-accessibility-panel {
+    top: calc(100% + 8px);
+    right: 0;
+    width: calc(100vw - 16px);
+    max-height: calc(100vh - 48px);
+  }
+}
