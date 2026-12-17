@@ -1,4 +1,6 @@
-:root {
+﻿:root {
+  --font-sans: Manrope, Arial, sans-serif;
+  --font-display: Unbounded, Manrope, Arial, sans-serif;
   --blue: #071675;
   --pink: #e500a4;
   --ink: #242429;
@@ -13,7 +15,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  font-family: Manrope, Arial, sans-serif;
+  font-family: var(--font-sans);
   background: #fff;
 }
 .shell {
@@ -22,7 +24,7 @@ body {
 }
 h1,
 h2 {
-  font-family: Unbounded, Manrope, sans-serif;
+  font-family: var(--font-display);
   letter-spacing: -1.6px;
   margin: 0;
 }
