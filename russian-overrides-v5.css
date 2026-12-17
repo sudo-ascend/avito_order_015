@@ -1,4 +1,4 @@
-﻿.russian-page .ticker {
+.russian-page .ticker {
   color: #555;
   border-color: #eee;
 }
@@ -20,7 +20,9 @@
 }
 
 .russian-page .pricing-actions .outline-pay {
+  background: #151515;
   border-color: #151515;
+  color: #fff !important;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 

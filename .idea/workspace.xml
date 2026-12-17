@@ -4,10 +4,29 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="DOCS 1 (slabovidyshie) commit">
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="PRAVKI 7 commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index-old.html" beforeDir="false" afterPath="$PROJECT_DIR$/index-old.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles-v2.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles-v2.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-overrides-v4.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-overrides-v4.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-v4.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-v4.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles-v4.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles-v4.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/accessibility.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/budget.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/catering.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/common.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/document.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/eduStandarts.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/education.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/employees.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/grants.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/inter.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/managers.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/objects.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/paid_edu.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/struct.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/sveden.css" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/sveden.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/sveden/vacant.html" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -192,7 +211,23 @@
       <option name="project" value="LOCAL" />
       <updated>1797198839069</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="DOCS 2 commit">
+      <option name="closed" value="true" />
+      <created>1797200210989</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1797200210989</updated>
+    </task>
+    <task id="LOCAL-00009" summary="DOCS 3 commit">
+      <option name="closed" value="true" />
+      <created>1797281673719</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1797281673719</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -203,7 +238,19 @@
       <map>
         <entry key="MAIN">
           <value>
-            <State />
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="v4-local" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
           </value>
         </entry>
       </map>
@@ -217,6 +264,8 @@
     <MESSAGE value="PRAVKI 5 cash fix commit" />
     <MESSAGE value="PRAVKI 6 href+logo fix commit" />
     <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="DOCS 1 (slabovidyshie) commit" />
+    <MESSAGE value="DOCS 2 commit" />
+    <MESSAGE value="DOCS 3 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="DOCS 3 commit" />
   </component>
 </project>

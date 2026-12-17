@@ -1,10 +1,125 @@
-﻿:root {
-  --font-sans: Manrope, Arial, sans-serif;
-  --font-display: Unbounded, Manrope, Arial, sans-serif;
-  --blue: #071675;
-  --pink: #e500a4;
-  --ink: #242429;
-  --line: #f2a1d6;
+:root {
+  /* Central color palette: use these tokens instead of literal colors. */
+  --color-black: #000;
+  --color-accessibility-link: #0000ee;
+  --color-black-40: #0006;
+  --color-chemistry-note-shadow: #00106918;
+  --color-navy-accessibility: #003c78;
+  --color-social-tiktok: #06115f;
+  --color-chemistry-blue: #071675;
+  --color-chemistry-blue-47: #07167577;
+  --color-ink-deep: #111;
+  --color-chemistry-blue-dark: #142376;
+  --color-russian-dark: #151515;
+  --color-russian-footer: #151719;
+  --color-chemistry-outline: #162270;
+  --color-russian-ink: #171717;
+  --color-chemistry-navy: #17174d;
+  --color-sveden-ink: #1c1c1c;
+  --color-menu-icon: #222;
+  --color-footer-dark: #24202f;
+  --color-chemistry-ink: #242429;
+  --color-social-youtube: #252525;
+  --color-ink-muted-dark: #25252b;
+  --color-menu-surface: #2c2d33;
+  --color-text-strong: #333;
+  --color-russian-review-surface: #333333;
+  --color-chemistry-border-strong: #5061ac;
+  --color-text-muted: #555;
+  --color-chemistry-border: #5664ac;
+  --color-russian-copy: #575757;
+  --color-text-secondary: #666;
+  --color-chemistry-purple: #7113ae;
+  --color-text-tertiary: #777;
+  --color-text-disabled: #8b8b8b;
+  --color-russian-dark-accent: #8f1118;
+  --color-text-light: #999;
+  --color-chemistry-purple-dark: #9c247f;
+  --color-line-muted: #aaa;
+  --color-chemistry-magenta-dark: #c13a9d;
+  --color-border-blue-muted: #c5c8d9;
+  --color-russian-loader: #c71925;
+  --color-russian-primary: #d71920;
+  --color-russian-primary-9: #d7192018;
+  --color-russian-primary-15: #d7192026;
+  --color-chemistry-border-pink: #d85bb6;
+  --color-chemistry-text-soft: #d9dced;
+  --color-border-light: #ddd;
+  --color-border-menu: #e2dce1;
+  --color-border-sveden: #e2e2e2;
+  --color-chemistry-primary: #e500a4;
+  --color-chemistry-primary-15: #e500a426;
+  --color-chemistry-primary-20: #e500a433;
+  --color-chemistry-border-soft: #edacd7;
+  --color-russian-border-soft: #edb5b7;
+  --color-border-subtle: #eee;
+  --color-chemistry-line-soft: #efa5d5;
+  --color-russian-line-soft: #efafb1;
+  --color-chemistry-surface-muted: #eff0f4;
+  --color-russian-line: #f0b6b6;
+  --color-russian-border-faint: #f0d5d5;
+  --color-chemistry-decor: #f24bb54a;
+  --color-chemistry-line: #f2a1d6;
+  --color-russian-border-pale: #f3dddd;
+  --color-chemistry-brand: #ff4fa6;
+  --color-chemistry-decor-24: #ff71d83d;
+  --color-chemistry-decor-bright: #ff78d3;
+  --color-chemistry-decor-20: #ff7bd433;
+  --color-chemistry-decor-dot: #ff82da66;
+  --color-chemistry-decor-light: #ff86dc25;
+  --color-chemistry-decor-soft: #ffb0e77a;
+  --color-white: #fff;
+  --color-transparent: transparent;
+  --color-white-transparent: #fff0;
+  --color-chemistry-surface-tint: #fff0fa;
+  --color-white-7: #fff1;
+  --color-russian-surface-tint: #fff1f1;
+  --color-chemistry-surface-glow: #fff1fb;
+  --color-white-13: #fff2;
+  --color-chemistry-surface-glow-strong: #fff2fa;
+  --color-chemistry-surface-glow-soft: #fff4fc;
+  --color-accessibility-highlight: #ffff00;
+  --color-white-full: #ffffff;
+  --color-black-16: rgba(0, 0, 0, 0.16);
+  --color-black-20: rgba(0, 0, 0, 0.2);
+  --color-black-24: rgba(0, 0, 0, 0.24);
+  --color-black-30: rgba(0, 0, 0, .3);
+  --color-chemistry-purple-22: rgba(113, 19, 174, 0.22);
+  --color-chemistry-magenta-8: rgba(193, 58, 157, 0.08);
+  --color-russian-loader-transparent: rgba(199, 25, 37, 0);
+  --color-russian-loader-7: rgba(199, 25, 37, 0.07);
+  --color-russian-loader-16: rgba(199, 25, 37, 0.16);
+  --color-overlay-transparent: rgba(20, 20, 30, 0);
+  --color-overlay: rgba(20, 20, 30, 0.2);
+  --color-shadow-soft: rgba(20, 20, 35, 0.08);
+  --color-russian-primary-transparent: rgba(215, 25, 32, 0);
+  --color-russian-primary-5: rgba(215, 25, 32, 0.05);
+  --color-russian-primary-11: rgba(215, 25, 32, 0.11);
+  --color-russian-primary-18: rgba(215, 25, 32, 0.18);
+  --color-chemistry-background-transparent: rgba(220, 6, 154, 0);
+  --color-chemistry-background-5: rgba(220, 6, 154, 0.05);
+  --color-chemistry-background-11: rgba(220, 6, 154, 0.11);
+  --color-chemistry-background-18: rgba(220, 6, 154, 0.18);
+  --color-chemistry-primary-transparent: rgba(229, 0, 164, 0);
+  --color-chemistry-primary-7: rgba(229, 0, 164, 0.07);
+  --color-chemistry-primary-rgba-16: rgba(229, 0, 164, 0.16);
+  --color-white-14: rgba(255, 255, 255, 0.14);
+  --color-white-96: rgba(255, 255, 255, 0.96);
+  --color-ink-shadow: rgba(36, 36, 41, 0.14);
+  --color-chemistry-shadow-12: rgba(48, 23, 57, 0.12);
+  --color-chemistry-shadow-16: rgba(48, 23, 57, 0.16);
+  --color-chemistry-shadow-18: rgba(48, 23, 57, 0.18);
+  --color-russian-shadow: rgba(69, 17, 17, 0.16);
+  --color-chemistry-blue-rgba-16: rgba(7, 22, 117, .16);
+  --color-chemistry-blue-16: rgba(7, 22, 117, 0.16);
+  --color-chemistry-blue-12: rgba(7, 22, 117, 0.12);
+  --color-chemistry-blue-18: rgba(7, 22, 117, 0.18);
+
+  /* Default chemistry theme aliases. */
+  --blue: var(--color-chemistry-blue);
+  --pink: var(--color-chemistry-primary);
+  --ink: var(--color-chemistry-ink);
+  --line: var(--color-chemistry-line);
 }
 * {
   box-sizing: border-box;
@@ -15,7 +130,7 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  font-family: var(--font-sans);
+  font-family: Manrope, Arial, sans-serif;
   background: #fff;
 }
 .shell {
@@ -24,7 +139,7 @@ body {
 }
 h1,
 h2 {
-  font-family: var(--font-display);
+  font-family: Unbounded, Manrope, sans-serif;
   letter-spacing: -1.6px;
   margin: 0;
 }
@@ -58,6 +173,8 @@ h2 {
 .contacts {
   display: flex;
   flex-direction: column;
+  justify-content: center;
+  min-height: 37px;
   text-decoration: none;
   color: #333;
   font-size: 11px;
@@ -67,6 +184,10 @@ h2 {
   font-size: 10px;
 }
 .outline-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 37px;
   border: 1px solid #162270;
   border-radius: 7px;
   padding: 9px 14px;
@@ -84,8 +205,22 @@ h2 {
 }
 .social-links {
   display: flex;
+  align-items: flex-end;
   gap: 10px;
   margin-left: auto;
+}
+.social-links::before {
+  content: 'Напишите мне:';
+  align-self: flex-end;
+  margin-bottom: 2px;
+  color: var(--color-text-muted);
+  font: 600 14px/1 Manrope, Arial, sans-serif;
+  white-space: nowrap;
+}
+@media (max-width: 384px) {
+  .social-links::before {
+    display: none;
+  }
 }
 .social-links a {
   height: 37px;
@@ -258,7 +393,7 @@ h2 {
   border: 1px solid #5664ac;
   border-radius: 14px;
   padding: 24px 27px;
-  box-shadow: 0 10px 16px #00106918;
+  box-shadow: 0 10px 16px var(--color-chemistry-note-shadow);
   font-size: 10px;
 }
 .hero-note b {
@@ -778,6 +913,10 @@ form .pink-btn {
   .exams > div {
     gap: 24px;
   }
+}
+
+#footer .footer-menu-title {
+  margin-top: 26px !important;
 }
 .ticker {
   display: block;
@@ -1569,7 +1708,7 @@ body {
     max-width: 760px;
     grid-template-columns: 1fr;
     gap: 14px;
-    margin-top: 24px;
+    margin-top: 0;
   }
   .faq details {
     font-size: 10px;
@@ -3970,6 +4109,17 @@ body.mode-transition-in > main > :nth-child(even) {
   gap: 15px;
 }
 
+.pricing-four-lessons {
+  line-height: 1.35;
+}
+
+.pricing-four-lessons small {
+  display: block;
+  margin-top: 5px;
+  font: 600 9px/1.35 Manrope, Arial, sans-serif;
+  text-transform: none;
+}
+
 .pricing-actions a {
   display: block;
   padding: 19px;
@@ -4011,6 +4161,33 @@ body.mode-transition-in > main > :nth-child(even) {
   width: 24px;
   height: 24px;
   object-fit: contain;
+}
+
+/* Social icons must not inherit the absolute portrait positioning from .consultation img. */
+.consultation .footer-socials {
+  position: relative;
+  z-index: 6 !important;
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.consultation .footer-socials a {
+  position: relative;
+  z-index: 1;
+  display: grid !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+.consultation .footer-socials img {
+  position: static !important;
+  z-index: auto !important;
+  display: block;
+  width: 24px !important;
+  height: 24px !important;
+  max-width: none;
+  object-fit: contain !important;
 }
 
 @media (min-width: 801px) and (max-width: 1099px) {
@@ -4094,15 +4271,17 @@ body.mode-transition-in > main > :nth-child(even) {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  min-width: 178px;
-  min-height: 54px;
-  padding: 0 20px;
+  min-width: 0;
+  height: 37px;
+  min-height: 37px;
+  padding: 9px 14px;
   border: 1px solid #c13a9d;
-  border-radius: 999px;
+  border-radius: 7px;
   color: #9c247f;
   background: #fff;
-  box-shadow: 0 4px 12px rgba(193, 58, 157, 0.08);
-  font: 700 15px/1 Manrope, Arial, sans-serif;
+  box-shadow: none;
+  font: 700 16px/1 Manrope, Arial, sans-serif;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 
@@ -4116,6 +4295,7 @@ body.mode-transition-in > main > :nth-child(even) {
   align-items: center;
   justify-content: center;
   width: 100%;
+  height: 100%;
   border: 0;
   color: inherit;
   background: transparent;
@@ -4215,6 +4395,18 @@ body.mode-transition-in > main > :nth-child(even) {
   color: #d71920;
   background: #fff;
   box-shadow: 0 0 0 2px #fff, 0 0 0 4px #d71920;
+}
+
+/* Keep every textual header control on the same typeface. */
+.header,
+.header a,
+.header button,
+.header span,
+.header b,
+.header small,
+.header i {
+  font-family: Manrope, Arial, sans-serif;
+  font-style: normal;
 }
 
 .hero-select {
@@ -4346,10 +4538,10 @@ body.mode-transition-in > main > :nth-child(even) {
   }
 }
 
-@media (min-width: 1100px) {
+@media (min-width: 1101px) {
   .exam-display {
-    min-width: 190px;
-    min-height: 58px;
+    min-width: 0;
+    min-height: 37px;
     font-size: 16px;
   }
 }
@@ -5184,53 +5376,6 @@ img {
   }
 }
 
-/* Chemistry portrait: leave the head unobstructed and crop only below the circle centre. */
-@media (min-width: 801px) {
-  .hero-portrait {
-    clip-path: circle(240px at 240px 300px);
-  }
-
-  .chemistry-page .hero-portrait {
-    clip-path: none;
-    -webkit-mask-image: linear-gradient(to bottom, #000 0 300px, transparent 300px),
-      radial-gradient(circle 240px at 240px 300px, #000 99.5%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 0 300px, transparent 300px),
-      radial-gradient(circle 240px at 240px 300px, #000 99.5%, transparent 100%);
-    -webkit-mask-composite: source-over;
-    mask-composite: add;
-  }
-
-  .russian-page .hero-portrait {
-    clip-path: inset(-80px -120px 24px);
-  }
-}
-
-/* Set the portrait slightly lower so it naturally disappears below the hero composition. */
-.chemistry-page .hero-portrait img {
-  bottom: -22px;
-  transform: scale(0.94);
-  transform-origin: right bottom;
-}
-
-@media (max-width: 800px) {
-  .russian-page .hero-portrait {
-    clip-path: inset(-40px -120px 16px);
-  }
-
-  .chemistry-page .hero-portrait {
-    -webkit-mask-image: linear-gradient(to bottom, #000 0 62%, transparent 62%),
-      radial-gradient(circle 42% at 50% 62%, #000 99.5%, transparent 100%);
-    mask-image: linear-gradient(to bottom, #000 0 62%, transparent 62%),
-      radial-gradient(circle 42% at 50% 62%, #000 99.5%, transparent 100%);
-    -webkit-mask-composite: source-over;
-    mask-composite: add;
-  }
-
-  .chemistry-page .hero-portrait img {
-    bottom: -8px;
-  }
-}
-
 /* The author portrait is cropped by the same capsule as its pink background. */
 .about-photo > div {
   overflow: hidden;
@@ -5871,3 +6016,292 @@ body main {
     padding-top: 48px;
   }
 }
+
+/* Enlarged social buttons in the footer consultation card. */
+.consultation-social-block {
+  margin-top: 24px;
+  position: relative !important;
+  z-index: 6 !important;
+}
+
+.consultation .consultation-social-block .footer-socials {
+  margin: 0 !important;
+}
+
+.consultation .footer-socials a {
+  width: 52px !important;
+  height: 52px !important;
+}
+
+.consultation .footer-socials img {
+  width: 52px !important;
+  height: 52px !important;
+}
+
+/* Keep the separate contact block above the decorative footer-card layers. */
+#footer .consultation .consultation-social-block {
+  display: block !important;
+  position: relative !important;
+  z-index: 10 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+#footer .consultation .consultation-social-block .footer-socials {
+  display: flex !important;
+  position: relative !important;
+  z-index: 11 !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+#footer .consultation .consultation-social-block .footer-socials a,
+#footer .consultation .consultation-social-block .footer-socials img {
+  display: grid !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+#footer .consultation .consultation-social-block .footer-socials a {
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
+}
+
+#footer .consultation .consultation-social-block .footer-socials .telegram {
+  background-image: none !important;
+  border-radius: 0 !important;
+}
+
+#footer .consultation .consultation-social-block .footer-socials .max {
+  background-image: url("https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v5.webp") !important;
+}
+
+#footer .consultation .consultation-social-block .footer-socials img {
+  display: block !important;
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  z-index: 12 !important;
+  width: 52px !important;
+  height: 52px !important;
+  object-fit: contain !important;
+}
+
+#footer .consultation .consultation-copy {
+  position: relative !important;
+  z-index: 5 !important;
+  transform: translateY(-25px);
+}
+
+#footer .consultation .consultation-copy h2 {
+  margin: 0 0 5px !important;
+  font-size: 28px !important;
+  line-height: 1.1 !important;
+}
+
+#footer .consultation .consultation-copy p {
+  margin: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.35 !important;
+}
+
+#footer .consultation .consultation-social-block {
+  margin-top: 48px !important;
+}
+
+#footer .footer-contacts {
+  display: block;
+}
+
+#footer .footer-contact-column {
+  min-width: 0;
+}
+
+#footer .footer-contact-column a {
+  margin: 0 !important;
+}
+
+/* Final footer layout: contacts and menu share one column; the education link is below. */
+#footer .footer-menu-title {
+  margin-top: 26px !important;
+}
+
+#footer .footer-education-link {
+  display: flex !important;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center;
+}
+
+#footer .footer-education-link a {
+  color: var(--color-text-muted) !important;
+  font-size: 12px !important;
+  line-height: 1.8 !important;
+  text-decoration: none !important;
+}
+
+@media (min-width: 801px) {
+  #footer .footer-inner {
+    grid-template-columns: minmax(240px, 280px) minmax(0, 1fr) !important;
+  }
+}
+
+#footer .footer-social {
+  align-self: start !important;
+  transform: none !important;
+}
+
+@media (min-width: 801px) {
+  #footer .footer-inner {
+    grid-template-columns: minmax(240px, 280px) minmax(180px, 1fr) minmax(180px, 1fr) !important;
+  }
+
+  #footer .footer-social {
+    grid-column: 3 !important;
+    grid-row: 1 !important;
+    justify-self: start;
+    width: auto;
+  }
+}
+
+/* Keep chemistry hero geometry identical to the Russian hero. */
+.chemistry-page .pink-disc {
+  isolation: isolate;
+  overflow: visible;
+}
+
+.chemistry-page .pink-disc .hero-portrait {
+  inset: auto;
+  left: 50%;
+  right: auto;
+  bottom: -50px;
+  width: 350px;
+  height: 545px;
+  transform: translateX(-42%);
+  z-index: 2;
+  clip-path: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0 275px, transparent 275px), radial-gradient(circle 220px at 148px 275px, #000 99.5%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0 275px, transparent 275px), radial-gradient(circle 220px at 148px 275px, #000 99.5%, transparent 100%);
+  -webkit-mask-composite: source-over;
+  mask-composite: add;
+}
+
+/* Keep the circle mask unchanged while the portrait rises above it like on the Russian hero. */
+.chemistry-page .hero-portrait img {
+  display: block;
+  position: absolute;
+  left: auto;
+  right: 4px;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  max-width: 480px;
+  object-fit: contain;
+  object-position: center bottom;
+  transform: scale(1.2);
+  transform-origin: center bottom;
+  filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.16));
+}
+
+@media (min-width: 801px) {
+  .chemistry-page .hero { height: 690px; }
+  .chemistry-page .hero-person {
+    right: 62px;
+    width: 525px;
+    height: 570px;
+  }
+  .chemistry-page .pink-disc { width: 440px; height: 440px; right: 18px; }
+  .chemistry-page .hero-note { left: 435px; bottom: 130px; }
+  .chemistry-page .m-one { right: -37px; top: 114px; }
+  .chemistry-page .m-two { right: -52px; bottom: 80px; }
+}
+
+/* On wide screens the photo keeps its previous visual size, but its frame
+   has extra room so the sides are not clipped. */
+@media (min-width: 1100px) {
+  .chemistry-page .pink-disc .hero-portrait {
+    width: 420px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0 275px, transparent 275px), radial-gradient(circle 220px at 176.4px 275px, #000 99.5%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0 275px, transparent 275px), radial-gradient(circle 220px at 176.4px 275px, #000 99.5%, transparent 100%);
+  }
+
+  .chemistry-page .hero-portrait img {
+    left: 50%;
+    right: auto;
+    width: 83.333333%;
+    max-width: none;
+    transform: translateX(-50%) scale(1.2);
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1099px) {
+  .chemistry-page .hero-person { width: 340px; height: 425px; }
+  .chemistry-page .pink-disc { width: 320px; height: 320px; right: 8px; }
+  .chemistry-page .pink-disc .hero-portrait {
+    width: 300px;
+    height: 400px;
+  }
+  .chemistry-page .hero-note { left: auto; bottom: auto; }
+}
+
+@media (min-width: 900px) and (max-width: 1099px) {
+  .chemistry-page .hero-person { width: 390px; height: 490px; }
+  .chemistry-page .pink-disc { width: 370px; height: 370px; }
+  .chemistry-page .pink-disc .hero-portrait { width: 345px; height: 490px; }
+}
+
+@media (max-width: 800px) {
+  .chemistry-page .hero { height: auto; min-height: 780px; padding-top: 42px; }
+  .chemistry-page .hero-copy > p:not(.eyebrow) { margin-bottom: 28px; }
+  .chemistry-page .hero-person { position: relative; right: auto; margin: 35px auto 0; width: 100%; height: 330px; }
+  .chemistry-page .pink-disc { width: 270px; height: 270px; right: calc(50% - 135px); }
+  .chemistry-page .pink-disc .hero-portrait { left: 50%; bottom: 0; width: 250px; height: 325px; transform: translateX(-50%); -webkit-mask-image: linear-gradient(to bottom, #000 0 190px, transparent 190px), radial-gradient(circle 135px at 125px 190px, #000 99.5%, transparent 100%); mask-image: linear-gradient(to bottom, #000 0 190px, transparent 190px), radial-gradient(circle 135px at 125px 190px, #000 99.5%, transparent 100%); }
+  .chemistry-page .metric { font-size: 9px; }
+  .chemistry-page .m-one { right: 4px; top: 50px; }
+  .chemistry-page .m-two { right: 2px; bottom: 22px; }
+  .chemistry-page .hero-note { position: relative; left: auto; bottom: auto; margin: -5px 0 0; width: 100%; padding: 18px 20px; }
+}
+
+/* Pricing markers scale with viewport width and sit 2px higher. */
+.pricing-card ul li { padding-left: clamp(20px, 1.875vw, 27px); }
+.pricing-card ul li::before {
+  top: calc(0.46em - 2px);
+  width: clamp(8px, 0.85vw, 12px);
+  height: clamp(8px, 0.85vw, 12px);
+  border-width: clamp(2px, 0.28vw, 4px) !important;
+}
+
+/* Footer adjustments agreed in the editing session. */
+#footer .footer-inner {
+  grid-template-columns: minmax(240px, 280px) minmax(0, 1fr) !important;
+}
+
+#footer .footer-menu-title {
+  margin-top: 26px !important;
+}
+
+#footer .footer-education-link {
+  display: flex !important;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center;
+}
+
+#footer .footer-education-link a {
+  color: var(--color-text-muted) !important;
+  font-size: 12px !important;
+  line-height: 1.8 !important;
+  text-decoration: none !important;
+}
+
