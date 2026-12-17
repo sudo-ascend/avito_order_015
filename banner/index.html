@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#970D0D">
+  <title>Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --red: #a20e0e;
+      --ink: #080808;
+      --dark: #333333;
+      --paper: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: #f2f2f2;
+      color: var(--ink);
+      font-family: Manrope, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      overflow: hidden;
+    }
+    .banner-viewport {
+      width: 100%;
+      height: 100vh;
+      height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      padding-inline: clamp(0px, calc(10vw - 40px), 160px);
+      overflow: hidden;
+    }
+    a { color: inherit; }
+    .page {
+      --banner-scale: .64;
+      width: 895px;
+      margin: 0;
+      padding: 48px 64px 90px;
+      background: var(--paper);
+      overflow: hidden;
+      transform: scale(var(--banner-scale));
+      transform-origin: center center;
+    }
+    .headline {
+      margin: 0 0 48px;
+      text-align: center;
+      font-family: Unbounded, Manrope, sans-serif;
+      font-size: clamp(32px, 6.5vw, 58px);
+      line-height: 1.16;
+      letter-spacing: -.055em;
+      font-weight: 800;
+    }
+    .headline span {
+      display: block;
+      color: var(--red);
+      font-size: .72em;
+      letter-spacing: -.045em;
+      margin-top: 7px;
+    }
+    .about-card {
+      min-height: 525px;
+      border: 3px solid #090909;
+      border-radius: 34px;
+      position: relative;
+      overflow: visible;
+      background: #fff;
+      isolation: isolate;
+    }
+    .about-copy {
+      position: relative;
+      z-index: 2;
+      width: 61%;
+      padding: 30px 0 28px 46px;
+    }
+    .teacher-name {
+      margin: 0 0 24px;
+      font-family: Unbounded, Manrope, sans-serif;
+      font-size: clamp(28px, 4.7vw, 44px);
+      line-height: 1.2;
+      letter-spacing: -.045em;
+      font-weight: 800;
+    }
+    .facts {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 30px;
+      max-width: 430px;
+    }
+    .facts li {
+      position: relative;
+      padding-left: 24px;
+      font-size: clamp(15px, 2.15vw, 21px);
+      line-height: 1.36;
+      font-weight: 500;
+    }
+    .facts li::before {
+      content: "";
+      position: absolute;
+      left: 3px;
+      top: .58em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #080808;
+    }
+    .price-photo {
+      position: absolute;
+      z-index: 3;
+      right: -16%;
+      bottom: -3px;
+      width: 70%;
+      aspect-ratio: 853 / 1280;
+      pointer-events: none;
+    }
+    .price-photo img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center bottom;
+    }
+    .decor-star {
+      position: absolute;
+      z-index: 1;
+      right: 8px;
+      top: -4px;
+      width: 44%;
+      height: 200px;
+      object-fit: contain;
+      pointer-events: none;
+    }
+    .price-card {
+      min-height: 195px;
+      margin-top: 28px;
+      border: 3px solid #090909;
+      border-radius: 34px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      padding: 24px 36px;
+      background: #fff;
+      z-index: 1;
+    }
+    .price-copy { position: relative; z-index: 2; }
+    .price-label {
+      font-size: clamp(17px, 2.6vw, 24px);
+      line-height: 1.35;
+      margin-bottom: 2px;
+    }
+    .price-value {
+      color: var(--red);
+      font-family: Unbounded, Manrope, sans-serif;
+      font-size: clamp(36px, 6vw, 54px);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -.055em;
+    }
+    .price-note {
+      margin-top: 8px;
+      font-size: clamp(13px, 2vw, 18px);
+      line-height: 1.35;
+    }
+    .quill {
+      position: absolute;
+      left: 330px;
+      top: 0;
+      width: 112px;
+      height: 125px;
+      object-fit: contain;
+      transform: rotate(4deg);
+      pointer-events: none;
+    }
+    .trial-section {
+      margin-top: 35px;
+      min-height: 395px;
+      padding: 38px 48px 34px;
+      border-radius: 34px;
+      background: var(--dark);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    .trial-section h2 {
+      margin: 0 0 20px;
+      font-family: Unbounded, Manrope, sans-serif;
+      font-size: clamp(25px, 4.5vw, 40px);
+      line-height: 1.25;
+      letter-spacing: -.04em;
+      font-weight: 800;
+      position: relative;
+      z-index: 1;
+    }
+    .trial-section p {
+      max-width: 690px;
+      margin: 0;
+      color: #f1f1f1;
+      font-size: clamp(15px, 2.25vw, 21px);
+      line-height: 1.65;
+      position: relative;
+      z-index: 1;
+    }
+    .primary-cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: min(395px, 72%);
+      min-height: 102px;
+      margin: 35px auto 0;
+      padding: 16px 22px;
+      border-radius: 13px;
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      text-decoration: none;
+      font-size: clamp(18px, 2.8vw, 25px);
+      line-height: 1.3;
+      font-weight: 800;
+      box-shadow: 0 5px 10px rgba(0,0,0,.2);
+      position: relative;
+      z-index: 2;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .primary-cta:hover { background: #b31313; transform: translateY(-2px); }
+    .scribble {
+      position: absolute;
+      width: 170px;
+      height: 100px;
+      object-fit: contain;
+      opacity: .98;
+      pointer-events: none;
+    }
+    .scribble-left {
+      left: 28px;
+      bottom: 20px;
+    }
+    .scribble-right {
+      right: 28px;
+      bottom: 20px;
+      transform: none;
+    }
+    .corner-arrow {
+      position: absolute;
+      width: 145px;
+      height: 170px;
+      object-fit: contain;
+      right: -2px;
+      top: -5px;
+      opacity: .95;
+      pointer-events: none;
+    }
+    .contacts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 38px;
+      margin-top: 32px;
+    }
+    .contact {
+      min-height: 162px;
+      border: 3px solid #090909;
+      border-radius: 22px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 14px 10px;
+      text-align: center;
+      text-decoration: none;
+      background: #fff;
+      font-size: clamp(20px, 3.2vw, 32px);
+      font-weight: 800;
+      transition: transform .18s ease, background .18s ease;
+    }
+    .contact:hover { transform: translateY(-3px); background: #fafafa; }
+    .contact-heading {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    .contact-detail {
+      display: block;
+      width: 100%;
+      font-size: .82em;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
+    .contact img {
+      display: block;
+      flex: 0 0 auto;
+      width: 76px;
+      height: 76px;
+      object-fit: contain;
+    }
+    @media (max-width: 700px) {
+      .page { padding: 28px 7.2vw 42px; }
+      .headline { margin-bottom: 30px; font-size: clamp(29px, 7.3vw, 48px); }
+      .headline span { font-size: .68em; margin-top: 5px; }
+      .about-card {
+        min-height: clamp(400px, 116vw, 505px);
+        border-width: 2px;
+        border-radius: 25px;
+      }
+      .about-copy {
+        width: 66%;
+        padding: 23px 0 20px 24px;
+      }
+      .teacher-name {
+        font-size: clamp(23px, 6vw, 36px);
+        margin-bottom: 20px;
+      }
+      .facts { gap: clamp(16px, 4.5vw, 25px); }
+      .facts li {
+        padding-left: 17px;
+        font-size: clamp(12px, 3.15vw, 16px);
+        line-height: 1.4;
+      }
+      .facts li::before { width: 6px; height: 6px; left: 2px; }
+      .price-photo {
+        width: 100%;
+        right: -16%;
+        bottom: -2px;
+      }
+      .decor-star { width: 44%; height: 145px; right: 4px; top: -2px; }
+      .price-card {
+        min-height: 140px;
+        margin-top: 22px;
+        padding: 17px 24px;
+        border-width: 2px;
+        border-radius: 25px;
+      }
+      .price-value { font-size: clamp(32px, 8vw, 44px); }
+      .price-label { font-size: clamp(15px, 4vw, 20px); }
+      .price-note { font-size: clamp(11px, 3vw, 15px); max-width: 80%; }
+      .quill { width: 76px; height: 88px; left: auto; right: 22%; top: 0; }
+      .trial-section {
+        margin-top: 26px;
+        min-height: 330px;
+        padding: 28px 26px 26px;
+        border-radius: 27px;
+      }
+      .trial-section h2 { font-size: clamp(22px, 5.5vw, 32px); margin-bottom: 15px; }
+      .trial-section p { font-size: clamp(13px, 3.5vw, 17px); line-height: 1.55; }
+      .primary-cta {
+        width: min(340px, 78%);
+        min-height: 78px;
+        margin-top: 28px;
+        font-size: clamp(16px, 4vw, 21px);
+      }
+      .scribble-left, .scribble-right { width: 112px; height: 76px; bottom: 10px; }
+      .scribble-left { left: 5px; }
+      .scribble-right { right: 5px; }
+      .corner-arrow { width: 100px; height: 130px; }
+      .contacts { gap: 16px; margin-top: 22px; }
+      .contact {
+        min-height: 118px;
+        border-width: 2px;
+        border-radius: 17px;
+        gap: 7px;
+        padding: 10px 5px;
+        font-size: clamp(15px, 3.8vw, 20px);
+      }
+      .contact-heading { gap: 8px; }
+      .contact-detail { font-size: .76em; }
+      .contact img { width: clamp(38px, 10vw, 52px); height: clamp(38px, 10vw, 52px); }
+    }
+    @media (max-width: 390px) {
+      .page { padding-left: 18px; padding-right: 18px; }
+      .about-copy { padding-left: 17px; width: 68%; }
+      .facts { gap: 15px; }
+      .facts li { font-size: 11.5px; }
+      .about-card { min-height: 395px; }
+      .price-card { padding-left: 18px; }
+      .quill { right: 16%; }
+      .price-photo { width: 100%; right: -16%; }
+      .trial-section { padding-left: 20px; padding-right: 20px; }
+      .contacts { gap: 10px; }
+      .contact { min-height: 106px; font-size: 13px; }
+      .contact-heading { gap: 6px; }
+      .contact-detail { font-size: .72em; }
+      .contact img { width: 38px; height: 38px; }
+    }
+    /* На очень узких экранах используем всю ширину и укладываем баннер в один экран. */
+    @media (max-width: 400px) {
+      body { background: var(--paper); }
+      .banner-viewport {
+        align-items: stretch;
+        justify-content: stretch;
+        padding-inline: 0;
+      }
+      .page {
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        margin: 0;
+        padding: 2.5vh 5vw;
+        display: grid;
+        grid-template-rows: auto minmax(0, 2.35fr) minmax(0, .9fr) minmax(0, 1.9fr) minmax(0, .8fr);
+        gap: clamp(8px, 1.8vh, 15px);
+        overflow: hidden;
+        transform: none;
+      }
+      .headline {
+        margin: 0;
+        font-size: clamp(23px, 7.2vw, 34px);
+        line-height: 1.1;
+      }
+      .headline span { margin-top: 3px; }
+      .about-card,
+      .price-card,
+      .trial-section,
+      .contacts,
+      .contact {
+        min-height: 0;
+        height: 100%;
+        margin: 0;
+      }
+      .about-card {
+        border-width: 2px;
+        border-radius: 22px;
+        overflow: hidden;
+      }
+      .about-copy {
+        width: 67%;
+        padding: 2.4vh 0 1.5vh 4vw;
+      }
+      .teacher-name {
+        margin-bottom: 1.8vh;
+        font-size: clamp(21px, 6vw, 30px);
+        line-height: 1.08;
+      }
+      .facts { gap: clamp(7px, 1.55vh, 12px); }
+      .facts li {
+        padding-left: 13px;
+        font-size: clamp(9px, 2.75vw, 13px);
+        line-height: 1.25;
+      }
+      .facts li::before { left: 1px; width: 5px; height: 5px; }
+      .decor-star { width: 43%; height: 36%; }
+      .price-card {
+        padding: 1.5vh 4vw;
+        border-width: 2px;
+        border-radius: 22px;
+      }
+      .price-label { font-size: clamp(12px, 3.8vw, 17px); }
+      .price-value { font-size: clamp(26px, 7.5vw, 38px); }
+      .price-note { margin-top: 2px; max-width: 69%; font-size: clamp(9px, 2.65vw, 12px); }
+      .price-photo { width: 73%; right: -18%; }
+      .quill { width: 58px; height: 65px; right: 22%; }
+      .trial-section {
+        padding: 2.5vh 5vw 2vh;
+        border-radius: 23px;
+      }
+      .trial-section h2 {
+        margin-bottom: 1.2vh;
+        font-size: clamp(19px, 5.5vw, 27px);
+        line-height: 1.15;
+      }
+      .trial-section p { font-size: clamp(10px, 2.9vw, 13px); line-height: 1.35; }
+      .primary-cta {
+        width: min(260px, 75%);
+        min-height: 0;
+        height: clamp(39px, 6.5vh, 52px);
+        margin-top: 1.8vh;
+        padding: 7px 12px;
+        font-size: clamp(11px, 3.25vw, 15px);
+      }
+      .corner-arrow { width: 74px; height: 94px; }
+      .scribble { width: 82px; height: 54px; bottom: 2px; }
+      .scribble-left { left: 0; }
+      .scribble-right { right: 0; }
+      .contacts { gap: 10px; }
+      .contact {
+        border-width: 2px;
+        border-radius: 15px;
+        gap: 2px;
+        padding: 6px 2px;
+        font-size: clamp(12px, 3.5vw, 17px);
+      }
+      .contact-heading { gap: 5px; }
+      .contact-detail { font-size: .68em; }
+      .contact img { width: clamp(28px, 8vw, 40px); height: clamp(28px, 8vw, 40px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="banner-viewport">
+  <main class="page">
+    <h1 class="headline">Подготовка к ЕГЭ<span>по русскому языку</span></h1>
+
+    <section class="about-card" aria-label="Информация о преподавателе">
+      <img class="decor-star" src="assets/star.png" alt="" aria-hidden="true">
+      <div class="about-copy">
+        <h2 class="teacher-name">Алиса<br>Дмитриевна</h2>
+        <ul class="facts">
+          <li>Высшее образование по профилю «Журналистика» РАНХиГС при Президенте РФ</li>
+          <li>Сдала ЕГЭ по русскому языку на 100 баллов</li>
+          <li>Более 600 учеников прошли программы подготовки</li>
+          <li>Стаж более 8 лет</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="price-card" aria-label="Стоимость занятий">
+      <div class="price-copy">
+        <div class="price-label">Стоимость занятия</div>
+        <div class="price-value">от 600 ₽</div>
+        <div class="price-note">Подберу формат занятий под любой бюджет</div>
+      </div>
+      <img class="quill" src="assets/feather-inkwell.png" alt="" aria-hidden="true">
+      <div class="price-photo">
+        <img src="assets/teacher-cutout.webp" alt="Алиса Дмитриевна, преподаватель русского языка">
+      </div>
+    </section>
+
+    <section class="trial-section" aria-label="Бесплатный пробный урок">
+      <img class="corner-arrow" src="assets/zigzag-arrow.png" alt="" aria-hidden="true">
+      <h2>Попробуйте бесплатно</h2>
+      <p>Записывайтесь на бесплатный пробный урок! Разберём тему для ЕГЭ, покажу все организационные моменты, после чего вы примете решение о дальнейших занятиях</p>
+      <a class="primary-cta" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">Для записи на пробное<br>напишите мне</a>
+      <img class="scribble scribble-left" src="assets/loop-arrow-left.png" alt="" aria-hidden="true">
+      <img class="scribble scribble-right" src="assets/loop-arrow-right.png" alt="" aria-hidden="true">
+    </section>
+
+    <nav class="contacts" aria-label="Связаться с преподавателем">
+      <a class="contact" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">
+        <span class="contact-heading"><img src="assets/max-icon.png" alt=""><span>MAX</span></span>
+        <span class="contact-detail">+7 980 490-58-72</span>
+      </a>
+      <a class="contact" href="https://t.me/AlisaProstoTeacher" target="_blank" rel="noopener">
+        <span class="contact-heading"><img src="assets/telegram-icon.png" alt=""><span>Telegram</span></span>
+        <span class="contact-detail">@AlisaProstoTeacher</span>
+      </a>
+    </nav>
+  </main>
+  </div>
+  <script>
+    (() => {
+      const viewport = document.querySelector('.banner-viewport');
+      const page = document.querySelector('.page');
+
+      function fitBanner() {
+        const styles = getComputedStyle(viewport);
+        const availableWidth = viewport.clientWidth
+          - parseFloat(styles.paddingLeft)
+          - parseFloat(styles.paddingRight);
+        const scale = Math.min(
+          2 / 3,
+          availableWidth / page.offsetWidth,
+          viewport.clientHeight / page.offsetHeight
+        );
+        page.style.setProperty('--banner-scale', scale);
+      }
+
+      window.addEventListener('resize', fitBanner);
+      window.addEventListener('load', fitBanner);
+      document.fonts?.ready.then(fitBanner);
+      fitBanner();
+    })();
+  </script>
+</body>
+</html>
