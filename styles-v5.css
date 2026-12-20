@@ -5975,9 +5975,9 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
 @media (max-width: 800px) {
   #footer .footer-inner {
     display: flex !important;
-    flex-direction: row !important;
-    flex-wrap: wrap !important;
-    gap: 24px 16px !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    gap: 28px !important;
     align-items: flex-start !important;
   }
 
@@ -5990,7 +5990,8 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   #footer .footer-contacts,
   #footer .footer-social {
     order: 2 !important;
-    flex: 1 1 calc(50% - 8px) !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
     min-width: 0 !important;
   }
 }
