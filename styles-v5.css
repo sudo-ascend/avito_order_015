@@ -211,7 +211,7 @@ h2 {
 }
 .social-links::before {
   content: 'Напишите мне:';
-  align-self: flex-end;
+  align-self: center;
   margin-bottom: 2px;
   color: var(--color-text-muted);
   font: 600 14px/1 Manrope, Arial, sans-serif;
@@ -915,9 +915,6 @@ form .pink-btn {
   }
 }
 
-#footer .footer-menu-title {
-  margin-top: 26px !important;
-}
 .ticker {
   display: block;
   padding: 7px 0;
@@ -5169,10 +5166,6 @@ img {
     line-height: 1.8 !important;
   }
 
-  .footer-menu-title {
-    margin-top: 26px !important;
-  }
-
   .footer-socials a {
     width: 44px !important;
     height: 44px !important;
@@ -5964,6 +5957,93 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
+/* На узких экранах контакты идут отдельным блоком сразу под консультацией. */
+@media (max-width: 600px) and (min-width: 350px) {
+  #footer .footer-inner {
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
+  }
+
+  #footer .consultation,
+  #footer .footer-contacts,
+  #footer .footer-social {
+    grid-column: 1 !important;
+    grid-row: auto !important;
+  }
+}
+
+@media (max-width: 650px) {
+  #footer .footer-inner {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 24px 16px !important;
+    align-items: flex-start !important;
+  }
+
+  #footer .consultation {
+    order: 1 !important;
+    flex: 0 0 100% !important;
+    width: 100% !important;
+  }
+
+  #footer .footer-contacts,
+  #footer .footer-social {
+    order: 2 !important;
+    flex: 1 1 calc(50% - 8px) !important;
+    min-width: 0 !important;
+  }
+}
+
+/* Центрируем подпись в шапке относительно иконок соцсетей. */
+.social-links::before {
+  align-self: center !important;
+}
+
+/* Footer: consultation, menu and contacts are three compact columns. */
+@media (min-width: 651px) {
+  #footer .footer-inner {
+    display: flex !important;
+    gap: 32px !important;
+    align-items: start !important;
+  }
+
+  #footer .consultation {
+    order: 1 !important;
+    flex: 1 1 0 !important;
+    width: auto !important;
+  }
+
+  #footer .footer-contacts {
+    order: 2 !important;
+    flex: 1 1 0 !important;
+    display: block !important;
+  }
+
+  #footer .footer-social {
+    order: 2 !important;
+    flex: 1 1 0 !important;
+    margin-left: 0 !important;
+  }
+
+  #footer .footer-social > a {
+    display: block !important;
+  }
+
+  #footer .footer-contact-column {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0 !important;
+  }
+}
+
+@media (max-width: 600px) {
+  #footer .footer-contacts,
+  #footer .footer-contact-column {
+    display: block !important;
+  }
+}
+
 @media (min-width: 900px) and (max-width: 1099px) {
   .hero {
     grid-template-columns: minmax(0, 1fr) 390px;
@@ -6126,11 +6206,6 @@ body main {
   margin: 0 !important;
 }
 
-/* Final footer layout: contacts and menu share one column; the education link is below. */
-#footer .footer-menu-title {
-  margin-top: 26px !important;
-}
-
 #footer .footer-education-link {
   display: flex !important;
   width: 100%;
@@ -6158,6 +6233,74 @@ body main {
   align-self: start !important;
   transform: none !important;
 }
+
+#footer .footer-contacts a,
+#footer .footer-social > a,
+#footer .footer-socials a,
+#footer .footer-inner a {
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+/* Chemistry footer uses the same visual treatment as the Russian page. */
+.chemistry-page #footer {
+  background: #fff !important;
+  border-top: 1px solid #f3dddd;
+}
+
+.chemistry-page .consultation {
+  background: #151719;
+}
+
+.chemistry-page .consultation .pink-btn {
+  background: #d71920;
+}
+
+.chemistry-page .consultation-photo img {
+  filter: none;
+}
+
+.chemistry-page .footer-social {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.chemistry-page .footer-socials {
+  display: flex;
+  gap: 10px;
+  margin: 0 0 20px;
+}
+
+.chemistry-page .footer-socials .max {
+  background: #151515 !important;
+}
+
+@media (min-width: 651px) {
+  #footer .footer-inner {
+    display: flex !important;
+    align-items: flex-start !important;
+    gap: 30px !important;
+  }
+
+  #footer .consultation {
+    order: 1 !important;
+    flex: 0 0 465px !important;
+  }
+
+  #footer .footer-contacts {
+    order: 2 !important;
+    flex: 0 0 180px !important;
+    display: block !important;
+  }
+
+  #footer .footer-social {
+    order: 3 !important;
+    flex: 0 0 180px !important;
+  }
+}
+
 
 @media (min-width: 801px) {
   #footer .footer-inner {
@@ -6282,10 +6425,6 @@ body main {
 /* Footer adjustments agreed in the editing session. */
 #footer .footer-inner {
   grid-template-columns: minmax(240px, 280px) minmax(0, 1fr) !important;
-}
-
-#footer .footer-menu-title {
-  margin-top: 26px !important;
 }
 
 #footer .footer-education-link {
