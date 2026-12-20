@@ -33,7 +33,7 @@
       align-items: center;
       justify-content: center;
       box-sizing: border-box;
-      padding-inline: clamp(0px, calc(10vw - 40px), 160px);
+      padding-inline: clamp(0px, calc(10vw - 45px), 160px);
       overflow: hidden;
     }
     a { color: inherit; }
@@ -55,6 +55,7 @@
       line-height: 1.16;
       letter-spacing: -.055em;
       font-weight: 800;
+      overflow-wrap: anywhere;
     }
     .headline span {
       display: block;
@@ -68,14 +69,33 @@
       border: 3px solid #090909;
       border-radius: 34px;
       position: relative;
-      overflow: visible;
+      overflow: hidden;
       background: #fff;
       isolation: isolate;
     }
+    .intro-group {
+      position: relative;
+      min-height: 748px;
+      overflow: visible;
+    }
+    .intro-group .about-card { position: relative; }
+    .intro-group .price-card { position: absolute; left: 0; right: 0; bottom: 0; margin-top: 0; }
+    .intro-group .price-photo {
+      position: absolute;
+      top: 0;
+      bottom: auto;
+      left: auto;
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      z-index: 3;
+    }
+    .intro-group .price-photo img { width: 82.58%; }
     .about-copy {
       position: relative;
       z-index: 2;
       width: 61%;
+      min-width: 0;
       padding: 30px 0 28px 46px;
     }
     .teacher-name {
@@ -100,6 +120,7 @@
       font-size: clamp(15px, 2.15vw, 21px);
       line-height: 1.36;
       font-weight: 500;
+      overflow-wrap: anywhere;
     }
     .facts li::before {
       content: "";
@@ -114,27 +135,32 @@
     .price-photo {
       position: absolute;
       z-index: 3;
-      right: -16%;
-      bottom: -3px;
-      width: 70%;
+      right: calc(0px + 5px);
+      top: 0;
+      width: 100%;
+      height: 100%;
+      max-height: none;
+      transform: none;
       aspect-ratio: 853 / 1280;
       pointer-events: none;
     }
     .price-photo img {
       display: block;
-      width: 100%;
+      width: 82.58%;
       height: 100%;
       object-fit: contain;
-      object-position: center bottom;
+      object-position: right bottom;
+      margin-left: auto;
     }
     .decor-star {
       position: absolute;
       z-index: 1;
-      right: 8px;
-      top: -4px;
-      width: 44%;
-      height: 200px;
+      right: -10%;
+      top: -8%;
+      width: 54.4%;
+      height: 57.6%;
       object-fit: contain;
+      object-position: top right;
       pointer-events: none;
     }
     .price-card {
@@ -145,11 +171,12 @@
       position: relative;
       display: flex;
       align-items: center;
-      padding: 24px 36px;
+      padding: 10px 36px;
       background: #fff;
       z-index: 1;
+      overflow: visible;
     }
-    .price-copy { position: relative; z-index: 2; }
+    .price-copy { position: relative; z-index: 2; min-width: 0; max-width: 58%; }
     .price-label {
       font-size: clamp(17px, 2.6vw, 24px);
       line-height: 1.35;
@@ -162,18 +189,39 @@
       line-height: 1.2;
       font-weight: 800;
       letter-spacing: -.055em;
+      display: flex;
+      align-items: center;
+      gap: 0;
+    }
+    .price-main {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .price-value .price-label {
+      color: var(--ink);
+      font-family: Manrope, Arial, sans-serif;
+      font-size: clamp(13px, 2vw, 18px);
+      line-height: 1.2;
+      letter-spacing: 0;
+      font-weight: 500;
+    }
+    .price-amount {
+      display: block;
     }
     .price-note {
       margin-top: 8px;
+      overflow-wrap: anywhere;
       font-size: clamp(13px, 2vw, 18px);
       line-height: 1.35;
+      white-space: nowrap;
+      font-size: clamp(10px, 1.65vw, 15px);
     }
     .quill {
-      position: absolute;
-      left: 330px;
-      top: 0;
-      width: 112px;
-      height: 125px;
+      position: static;
+      flex: 0 0 auto;
+      width: 72px;
+      height: 104px;
       object-fit: contain;
       transform: rotate(4deg);
       pointer-events: none;
@@ -181,13 +229,16 @@
     .trial-section {
       margin-top: 35px;
       min-height: 395px;
-      padding: 38px 48px 34px;
+      padding: 38px 0 34px;
       border-radius: 34px;
       background: var(--dark);
       color: #fff;
       position: relative;
-      overflow: hidden;
+      overflow: visible;
     }
+    .trial-heading, .trial-comment, .trial-action { position: relative; z-index: 1; }
+    .trial-heading, .trial-comment { padding-inline: clamp(24px, 4vw, 48px); }
+    .trial-action { min-height: 120px; margin-top: 28px; display: flex; align-items: center; justify-content: center; }
     .trial-section h2 {
       margin: 0 0 20px;
       font-family: Unbounded, Manrope, sans-serif;
@@ -204,6 +255,7 @@
       color: #f1f1f1;
       font-size: clamp(15px, 2.25vw, 21px);
       line-height: 1.65;
+      overflow-wrap: anywhere;
       position: relative;
       z-index: 1;
     }
@@ -211,11 +263,11 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      width: min(395px, 72%);
-      min-height: 102px;
+      width: min(395px, 100%);
+      min-height: 72px;
       margin: 35px auto 0;
-      padding: 16px 22px;
-      border-radius: 13px;
+      padding: 18px 22px;
+      border-radius: 10px;
       background: var(--red);
       color: #fff;
       text-align: center;
@@ -223,7 +275,7 @@
       font-size: clamp(18px, 2.8vw, 25px);
       line-height: 1.3;
       font-weight: 800;
-      box-shadow: 0 5px 10px rgba(0,0,0,.2);
+      box-shadow: 0 0 7px rgba(0,0,0,.28);
       position: relative;
       z-index: 2;
       transition: transform .18s ease, background .18s ease;
@@ -236,6 +288,9 @@
       object-fit: contain;
       opacity: .98;
       pointer-events: none;
+      top: 50%;
+      bottom: auto;
+      transform: translateY(-50%);
     }
     .scribble-left {
       left: 28px;
@@ -243,17 +298,21 @@
     }
     .scribble-right {
       right: 28px;
-      bottom: 20px;
-      transform: none;
+      transform: translateY(-50%);
     }
     .corner-arrow {
       position: absolute;
-      width: 145px;
-      height: 170px;
+      z-index: 4;
+      width: 155px;
+      height: 175px;
       object-fit: contain;
-      right: -2px;
-      top: -5px;
-      opacity: .95;
+      /* The source PNG has transparent margins on its top and right sides.
+         Pull the image past the corner so the actual line work peeks out
+         from behind the rounded panel instead of looking inset. */
+      right: -45px;
+      top: -38px;
+      filter: grayscale(1);
+      opacity: .45;
       pointer-events: none;
     }
     .contacts {
@@ -261,9 +320,12 @@
       grid-template-columns: 1fr 1fr;
       gap: 38px;
       margin-top: 32px;
+      height: calc(100% - 50px);
+      align-self: end;
     }
     .contact {
-      min-height: 162px;
+      min-height: 0;
+      height: 82px;
       border: 3px solid #090909;
       border-radius: 22px;
       display: flex;
@@ -271,11 +333,11 @@
       align-items: center;
       justify-content: center;
       gap: 4px;
-      padding: 14px 10px;
+      padding: 9px 10px;
       text-align: center;
       text-decoration: none;
       background: #fff;
-      font-size: clamp(20px, 3.2vw, 32px);
+      font-size: clamp(16px, 2.6vw, 25px);
       font-weight: 800;
       transition: transform .18s ease, background .18s ease;
     }
@@ -293,13 +355,13 @@
       width: 100%;
       font-size: .82em;
       line-height: 1.15;
-      white-space: nowrap;
+      overflow-wrap: anywhere;
     }
     .contact img {
       display: block;
       flex: 0 0 auto;
-      width: 76px;
-      height: 76px;
+      width: 58px;
+      height: 58px;
       object-fit: contain;
     }
     @media (max-width: 700px) {
@@ -328,21 +390,26 @@
       .facts li::before { width: 6px; height: 6px; left: 2px; }
       .price-photo {
         width: 100%;
-        right: -16%;
-        bottom: -2px;
+        right: calc(0px + 5px);
+        top: 0;
+        height: 100%;
+        max-height: none;
+        transform: none;
       }
-      .decor-star { width: 44%; height: 145px; right: 4px; top: -2px; }
+      .decor-star { width: 54.4%; height: 57.6%; right: -10%; top: -8%; }
       .price-card {
         min-height: 140px;
         margin-top: 22px;
-        padding: 17px 24px;
+        padding: 8px 24px;
         border-width: 2px;
         border-radius: 25px;
       }
       .price-value { font-size: clamp(32px, 8vw, 44px); }
       .price-label { font-size: clamp(15px, 4vw, 20px); }
-      .price-note { font-size: clamp(11px, 3vw, 15px); max-width: 80%; }
-      .quill { width: 76px; height: 88px; left: auto; right: 22%; top: 0; }
+      .price-copy { max-width: 62%; }
+      .price-note { font-size: clamp(11px, 3vw, 15px); max-width: 100%; }
+      .price-value { gap: 4px; }
+      .quill { width: 58px; height: 68px; }
       .trial-section {
         margin-top: 26px;
         min-height: 330px;
@@ -357,22 +424,23 @@
         margin-top: 28px;
         font-size: clamp(16px, 4vw, 21px);
       }
-      .scribble-left, .scribble-right { width: 112px; height: 76px; bottom: 10px; }
+      .scribble-left, .scribble-right { width: 112px; height: 76px; top: 50%; }
       .scribble-left { left: 5px; }
       .scribble-right { right: 5px; }
-      .corner-arrow { width: 100px; height: 130px; }
+      .corner-arrow { width: 125px; height: 145px; right: -35px; top: -30px; }
       .contacts { gap: 16px; margin-top: 22px; }
       .contact {
-        min-height: 118px;
+        min-height: 0;
+        height: 78px;
         border-width: 2px;
         border-radius: 17px;
         gap: 7px;
-        padding: 10px 5px;
-        font-size: clamp(15px, 3.8vw, 20px);
+        padding: 7px 5px;
+        font-size: clamp(13px, 3.2vw, 17px);
       }
       .contact-heading { gap: 8px; }
       .contact-detail { font-size: .76em; }
-      .contact img { width: clamp(38px, 10vw, 52px); height: clamp(38px, 10vw, 52px); }
+      .contact img { width: clamp(34px, 8.5vw, 46px); height: clamp(34px, 8.5vw, 46px); }
     }
     @media (max-width: 390px) {
       .page { padding-left: 18px; padding-right: 18px; }
@@ -381,17 +449,28 @@
       .facts li { font-size: 11.5px; }
       .about-card { min-height: 395px; }
       .price-card { padding-left: 18px; }
-      .quill { right: 16%; }
-      .price-photo { width: 100%; right: -16%; }
+      .quill { width: 48px; height: 56px; }
+      .price-photo {
+        width: 100%;
+        right: calc(0px + 5px);
+        height: 100%;
+        max-height: none;
+        transform: none;
+      }
       .trial-section { padding-left: 20px; padding-right: 20px; }
       .contacts { gap: 10px; }
-      .contact { min-height: 106px; font-size: 13px; }
+      .contacts {
+        height: calc(100% - 50px);
+        min-height: 0;
+        align-self: end;
+      }
+      .contact { min-height: 0; height: 66px; font-size: 12px; }
       .contact-heading { gap: 6px; }
       .contact-detail { font-size: .72em; }
-      .contact img { width: 38px; height: 38px; }
+      .contact img { width: 36px; height: 36px; }
     }
     /* На очень узких экранах используем всю ширину и укладываем баннер в один экран. */
-    @media (max-width: 400px) {
+    @media (max-width: 450px) {
       body { background: var(--paper); }
       .banner-viewport {
         align-items: stretch;
@@ -403,16 +482,16 @@
         height: 100vh;
         height: 100dvh;
         margin: 0;
-        padding: 2.5vh 5vw;
+        padding: 2.5vh 5vw calc(2.5vh + 10px);
         display: grid;
-        grid-template-rows: auto minmax(0, 2.35fr) minmax(0, .9fr) minmax(0, 1.9fr) minmax(0, .8fr);
-        gap: clamp(8px, 1.8vh, 15px);
+        grid-template-rows: auto minmax(0, 54vh) minmax(0, 23vh) minmax(0, 9vh);
+        gap: clamp(5px, 1.2vh, 10px);
         overflow: hidden;
         transform: none;
       }
       .headline {
         margin: 0;
-        font-size: clamp(23px, 7.2vw, 34px);
+        font-size: clamp(20px, 6.4vw, 30px);
         line-height: 1.1;
       }
       .headline span { margin-top: 3px; }
@@ -425,6 +504,42 @@
         height: 100%;
         margin: 0;
       }
+      .intro-group { min-height: 0; height: 100%; }
+      .intro-group {
+        display: grid;
+        grid-template-rows: minmax(0, 3fr) minmax(0, 1fr);
+        gap: clamp(8px, 1.8vh, 15px);
+        position: relative;
+        width: 100vw;
+        margin-left: calc(50% - 50vw);
+        height: 100%;
+        min-height: 0;
+        align-self: start;
+      }
+      .intro-group .about-card,
+      .intro-group .price-card {
+        position: relative;
+        inset: auto;
+        width: calc(100% - 10vw);
+        justify-self: center;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        left: auto;
+        right: auto;
+        height: auto;
+        min-height: 0;
+        margin-top: 0;
+        margin-bottom: 0;
+      }
+      .intro-group .price-photo {
+        top: 0;
+        right: calc(0px + 5px);
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        z-index: 3;
+      }
+      .intro-group .price-photo img { width: 92.01%; }
       .about-card {
         border-width: 2px;
         border-radius: 22px;
@@ -432,64 +547,82 @@
       }
       .about-copy {
         width: 67%;
-        padding: 2.4vh 0 1.5vh 4vw;
+        padding: 1.7vh 0 1vh 4vw;
       }
       .teacher-name {
-        margin-bottom: 1.8vh;
-        font-size: clamp(21px, 6vw, 30px);
+        margin-bottom: 1.1vh;
+        font-size: clamp(18px, 5.2vw, 26px);
         line-height: 1.08;
       }
-      .facts { gap: clamp(7px, 1.55vh, 12px); }
+      .facts { gap: clamp(10px, 2vh, 16px); }
       .facts li {
         padding-left: 13px;
-        font-size: clamp(9px, 2.75vw, 13px);
-        line-height: 1.25;
+        font-size: clamp(9px, 2.7vw, 13px);
+        line-height: 1.18;
       }
       .facts li::before { left: 1px; width: 5px; height: 5px; }
-      .decor-star { width: 43%; height: 36%; }
+      .decor-star { width: 54.4%; height: 57.6%; right: -10%; top: -8%; }
       .price-card {
         padding: 1.5vh 4vw;
         border-width: 2px;
         border-radius: 22px;
       }
       .price-label { font-size: clamp(12px, 3.8vw, 17px); }
-      .price-value { font-size: clamp(26px, 7.5vw, 38px); }
-      .price-note { margin-top: 2px; max-width: 69%; font-size: clamp(9px, 2.65vw, 12px); }
-      .price-photo { width: 73%; right: -18%; }
-      .quill { width: 58px; height: 65px; right: 22%; }
-      .trial-section {
-        padding: 2.5vh 5vw 2vh;
-        border-radius: 23px;
+      .price-value { font-size: clamp(22px, 6.5vw, 32px); }
+      .price-copy { max-width: 64%; }
+      .price-note { margin-top: 2px; max-width: 100%; font-size: clamp(9px, 2.65vw, 12px); }
+      .price-photo {
+        width: 92.01%;
+        right: calc(0px + 5px);
+        height: 100%;
+        max-height: none;
+        transform: none;
       }
+      .quill { width: 44px; height: 52px; }
+      .trial-section {
+        padding: 1.8vh 0 1.4vh;
+        border-radius: 23px;
+        display: flex;
+        flex-direction: column;
+      }
+      .trial-heading { flex: 0 0 auto; }
+      .trial-heading, .trial-comment { padding-inline: 16px; }
       .trial-section h2 {
-        margin-bottom: 1.2vh;
-        font-size: clamp(19px, 5.5vw, 27px);
+        margin-bottom: .8vh;
+        font-size: clamp(17px, 4.8vw, 23px);
         line-height: 1.15;
       }
-      .trial-section p { font-size: clamp(10px, 2.9vw, 13px); line-height: 1.35; }
+      .trial-comment { flex: 0 0 auto; }
+      .trial-section p { font-size: clamp(9px, 2.5vw, 11px); line-height: 1.25; }
+      .trial-action { flex: 1 1 auto; min-height: 0; margin-top: 1vh; width: 100%; }
       .primary-cta {
-        width: min(260px, 75%);
+        width: min(260px, 50%);
         min-height: 0;
-        height: clamp(39px, 6.5vh, 52px);
-        margin-top: 1.8vh;
+        height: clamp(46px, 7vh, 58px);
+        margin: 0 auto;
         padding: 7px 12px;
-        font-size: clamp(11px, 3.25vw, 15px);
+        font-size: clamp(10px, 2.8vw, 13px);
       }
-      .corner-arrow { width: 74px; height: 94px; }
-      .scribble { width: 82px; height: 54px; bottom: 2px; }
-      .scribble-left { left: 0; }
-      .scribble-right { right: 0; }
+      .corner-arrow { width: 105px; height: 125px; right: -30px; top: -25px; }
+      .scribble { width: 96px; height: 62px; top: 50%; }
+      .scribble-left { left: 5%; }
+      .scribble-right { right: 5%; }
       .contacts { gap: 10px; }
       .contact {
         border-width: 2px;
         border-radius: 15px;
         gap: 2px;
+        height: 66px;
+        min-height: 0;
         padding: 6px 2px;
         font-size: clamp(12px, 3.5vw, 17px);
       }
       .contact-heading { gap: 5px; }
       .contact-detail { font-size: .68em; }
       .contact img { width: clamp(28px, 8vw, 40px); height: clamp(28px, 8vw, 40px); }
+    }
+    @media (max-width: 379px) {
+      .facts li { font-size: clamp(10px, 3vw, 14px); }
     }
   </style>
 </head>
@@ -498,6 +631,7 @@
   <main class="page">
     <h1 class="headline">Подготовка к ЕГЭ<span>по русскому языку</span></h1>
 
+    <div class="intro-group">
     <section class="about-card" aria-label="Информация о преподавателе">
       <img class="decor-star" src="assets/star.png" alt="" aria-hidden="true">
       <div class="about-copy">
@@ -513,26 +647,25 @@
 
     <section class="price-card" aria-label="Стоимость занятий">
       <div class="price-copy">
-        <div class="price-label">Стоимость занятия</div>
-        <div class="price-value">от 600 ₽</div>
+        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽</span></div><img class="quill" src="assets/feather-inkwell.png" alt="" aria-hidden="true"></div>
         <div class="price-note">Подберу формат занятий под любой бюджет</div>
       </div>
-      <img class="quill" src="assets/feather-inkwell.png" alt="" aria-hidden="true">
-      <div class="price-photo">
-        <img src="assets/teacher-cutout.webp" alt="Алиса Дмитриевна, преподаватель русского языка">
-      </div>
     </section>
+    <div class="price-photo">
+      <img src="assets/teacher-cutout.webp" alt="Алиса Дмитриевна, преподаватель русского языка">
+    </div>
+    </div>
 
     <section class="trial-section" aria-label="Бесплатный пробный урок">
+      <div class="trial-heading"><h2>Попробуйте бесплатно</h2></div>
+      <div class="trial-comment"><p>Записывайтесь на бесплатный пробный урок! Разберём тему для ЕГЭ, покажу все организационные моменты, после чего вы примете решение о дальнейших занятиях.</p></div>
       <img class="corner-arrow" src="assets/zigzag-arrow.png" alt="" aria-hidden="true">
-      <h2>Попробуйте бесплатно</h2>
-      <p>Записывайтесь на бесплатный пробный урок! Разберём тему для ЕГЭ, покажу все организационные моменты, после чего вы примете решение о дальнейших занятиях</p>
-      <a class="primary-cta" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">Для записи на пробное<br>напишите мне</a>
-      <img class="scribble scribble-left" src="assets/loop-arrow-left.png" alt="" aria-hidden="true">
-      <img class="scribble scribble-right" src="assets/loop-arrow-right.png" alt="" aria-hidden="true">
-    </section>
-
-    <nav class="contacts" aria-label="Связаться с преподавателем">
+      <div class="trial-action">
+        <a class="primary-cta" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">Для записи на пробное<br>напишите мне</a>
+        <img class="scribble scribble-left" src="assets/loop-arrow-left.png" alt="" aria-hidden="true">
+        <img class="scribble scribble-right" src="assets/loop-arrow-right.png" alt="" aria-hidden="true">
+      </div>
+    </section>    <nav class="contacts" aria-label="Связаться с преподавателем">
       <a class="contact" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">
         <span class="contact-heading"><img src="assets/max-icon.png" alt=""><span>MAX</span></span>
         <span class="contact-detail">+7 980 490-58-72</span>
@@ -548,6 +681,7 @@
     (() => {
       const viewport = document.querySelector('.banner-viewport');
       const page = document.querySelector('.page');
+      const headline = document.querySelector('.headline');
 
       function fitBanner() {
         const styles = getComputedStyle(viewport);
@@ -560,6 +694,12 @@
           viewport.clientHeight / page.offsetHeight
         );
         page.style.setProperty('--banner-scale', scale);
+        if (window.matchMedia('(max-width: 450px)').matches) {
+          headline.style.transform = 'none';
+        } else {
+          headline.style.transform = `scale(${1 / scale})`;
+          headline.style.transformOrigin = 'center top';
+        }
       }
 
       window.addEventListener('resize', fitBanner);
