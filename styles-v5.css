@@ -5958,7 +5958,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
 }
 
 /* На узких экранах контакты идут отдельным блоком сразу под консультацией. */
-@media (max-width: 600px) and (min-width: 350px) {
+@media (max-width: 800px) and (min-width: 350px) {
   #footer .footer-inner {
     grid-template-columns: 1fr !important;
     gap: 28px !important;
@@ -5972,7 +5972,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 800px) {
   #footer .footer-inner {
     display: flex !important;
     flex-direction: row !important;
@@ -6001,7 +6001,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
 }
 
 /* Footer: consultation, menu and contacts are three compact columns. */
-@media (min-width: 651px) {
+@media (min-width: 801px) {
   #footer .footer-inner {
     display: flex !important;
     gap: 32px !important;
@@ -6037,7 +6037,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 800px) {
   #footer .footer-contacts,
   #footer .footer-contact-column {
     display: block !important;
@@ -6300,7 +6300,7 @@ body main {
   background: transparent !important;
 }
 
-@media (min-width: 651px) {
+@media (min-width: 801px) {
   #footer .footer-inner {
     display: flex !important;
     align-items: flex-start !important;
