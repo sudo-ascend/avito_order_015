@@ -6223,6 +6223,29 @@ body main {
   text-decoration: none !important;
 }
 
+/* Add 20px of breathing room above the footer at every viewport size. */
+#footer {
+  padding-top: 92px !important;
+}
+
+@media (min-width: 801px) and (max-width: 1099px) {
+  #footer {
+    padding-top: 84px !important;
+  }
+}
+
+@media (max-width: 800px) {
+  #footer {
+    padding-top: 76px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  #footer {
+    padding-top: 74px !important;
+  }
+}
+
 @media (min-width: 801px) {
   #footer .footer-inner {
     grid-template-columns: minmax(240px, 280px) minmax(0, 1fr) !important;
@@ -6274,7 +6297,7 @@ body main {
 }
 
 .chemistry-page .footer-socials .max {
-  background: #151515 !important;
+  background: transparent !important;
 }
 
 @media (min-width: 651px) {
