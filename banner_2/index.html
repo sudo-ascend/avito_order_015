@@ -358,6 +358,18 @@
       transition: transform .18s ease, background .18s ease;
     }
     .contact:hover { transform: translateY(-3px); background: #fafafa; }
+    @keyframes contact-shake {
+      0%, 100% { translate: 0 0; }
+      25% { translate: -2px 0; }
+      75% { translate: 2px 0; }
+    }
+    .contact.shake {
+      animation: contact-shake .45s ease-in-out;
+      translate: 0 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .contact.shake { animation: none; }
+    }
     .contact-heading {
       display: flex;
       align-items: center;
@@ -1004,6 +1016,23 @@
       window.addEventListener('load', updateLayout);
       document.fonts?.ready.then(updateLayout);
       updateLayout();
+
+      const contacts = [...document.querySelectorAll('.contact')];
+      if (contacts.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let contactIndex = 0;
+        const shakeContact = () => {
+          const contact = contacts[contactIndex];
+          contactIndex = (contactIndex + 1) % contacts.length;
+          contact.classList.remove('shake');
+          void contact.offsetWidth;
+          contact.classList.add('shake');
+        };
+        contacts.forEach(contact => contact.addEventListener('animationend', () => {
+          contact.classList.remove('shake');
+          window.setTimeout(shakeContact, contactIndex === 0 ? 5000 : 500);
+        }));
+        window.setTimeout(shakeContact, 5000);
+      }
     })();
   </script>
 </body>

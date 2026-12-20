@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Образовательные стандарты и требования</title>
+  <link rel="stylesheet" href="sveden.css">
+  <script src="accessibility.js" defer></script>
+</head>
+<body>
+  <header class="sveden-site-header">
+    <div class="sveden-shell sveden-header-inner">
+      <a class="sveden-home-link" href="/" aria-label="cation-school.online — главная страница">
+        <img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/favicon-v4.ico" alt="" width="32" height="32">
+        <span>cation-school.online</span><span class="sveden-home-link-arrow" aria-hidden="true">↗</span>
+      </a>
+      <button class="sveden-accessibility-toggle" type="button" data-accessibility-toggle aria-pressed="false" aria-expanded="false" aria-controls="sveden-accessibility-panel">
+        Версия для слабовидящих
+      </button>
+      <div id="sveden-accessibility-panel" class="sveden-accessibility-panel" data-accessibility-panel hidden>
+        <div class="sveden-accessibility-group">
+          <span>Размер шрифта:</span>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-action="font-decrease" aria-label="Уменьшить размер шрифта">A−</button>
+          <output class="sveden-accessibility-size" data-accessibility-font-size aria-live="polite">100%</output>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-action="font-increase" aria-label="Увеличить размер шрифта">A+</button>
+        </div>
+        <div class="sveden-accessibility-group">
+          <span>Цветовая схема:</span>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-setting="contrast" data-accessibility-value="standard" aria-pressed="true">Стандартная</button>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-setting="contrast" data-accessibility-value="dark" aria-pressed="false">Тёмная</button>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-setting="contrast" data-accessibility-value="blue" aria-pressed="false">Синяя</button>
+        </div>
+        <div class="sveden-accessibility-group">
+          <span>Изображения:</span>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-setting="images" data-accessibility-value="true" aria-pressed="true">Показывать</button>
+          <button class="sveden-accessibility-button" type="button" data-accessibility-setting="images" data-accessibility-value="false" aria-pressed="false">Отключить</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="sveden-shell sveden-page">
+<nav class="sveden-catalog" aria-label="Разделы сведений об образовательной организации">
+      <ul>
+        <li><a href="/">Главная страница</a></li>
+        <li><a href="/sveden/common">Основные сведения об образовательной организации</a></li>
+        <li><a href="/sveden/struct">Структура и органы управления образовательной организацией</a></li>
+        <li><a href="/sveden/document">Документы образовательной организации</a></li>
+        <li><a href="/sveden/education">Образование и образовательные программы</a></li>
+        <li><a href="/sveden/eduStandarts" aria-current="page">Образовательные стандарты и требования</a></li>
+        <li><a href="/sveden/managers">Руководство образовательной организации</a></li>
+        <li><a href="/sveden/employees">Педагогический состав образовательной организации</a></li>
+        <li><a href="/sveden/objects">Материально-техническое обеспечение образовательной деятельности</a></li>
+        <li><a href="/sveden/grants">Стипендии и меры поддержки обучающихся</a></li>
+        <li><a href="/sveden/paid_edu">Платные образовательные услуги</a></li>
+        <li><a href="/sveden/budget">Финансово-хозяйственная деятельность образовательной организации</a></li>
+        <li><a href="/sveden/vacant">Вакантные места для приёма и перевода обучающихся</a></li>
+        <li><a href="/sveden/inter">Международное сотрудничество образовательной организации</a></li>
+        <li><a href="/sveden/catering">Организация питания в образовательной организации</a></li>
+      </ul>
+    </nav>
+
+    <h1>Сведения об образовательной организации</h1>
+    <h2>Образовательные стандарты и требования</h2>
+
+    <div class="sveden-content">
+      <div id="sveden-eduStandarts">
+        <p><a href="/docs/fgos.pdf" itemprop="eduFedDoc">Федеральные государственные образовательные стандарты</a></p>
+        <p><a href="/docs/standarty.pdf" itemprop="eduStandartDoc">Образовательные стандарты</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="sveden-site-footer">
+    <div class="sveden-shell">
+      <p>© Все права защищены</p>
+    </div>
+  </footer>
+</body>
+</html>

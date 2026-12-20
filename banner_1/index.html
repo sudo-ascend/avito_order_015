@@ -356,6 +356,18 @@
       transition: transform .18s ease, background .18s ease;
     }
     .contact:hover { transform: translateY(-3px); background: #fafafa; }
+    @keyframes contact-shake {
+      0%, 100% { translate: 0 0; }
+      25% { translate: -2px 0; }
+      75% { translate: 2px 0; }
+    }
+    .contact.shake {
+      animation: contact-shake .45s ease-in-out;
+      translate: 0 0;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .contact.shake { animation: none; }
+    }
     .contact-heading {
       display: flex;
       align-items: center;
@@ -455,6 +467,118 @@
       .contact-detail { font-size: .76em; }
       .contact img { width: clamp(34px, 8.5vw, 46px); height: clamp(34px, 8.5vw, 46px); }
     }
+    /* Desktop: full-width title and price, then a two-column lower section. */
+    @media (min-width: 701px) {
+      body { background: var(--paper); overflow: hidden; }
+      .banner-viewport { padding: 0; align-items: stretch; justify-content: stretch; }
+      .page {
+        width: 100%; height: 100vh; height: 100dvh; min-height: 0;
+        padding: clamp(26px, 4vh, 56px) clamp(30px, 5vw, 84px) clamp(22px, 3vh, 44px);
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        grid-template-rows: auto minmax(145px, 22vh) minmax(0, 1fr);
+        gap: clamp(16px, 2.4vh, 32px) clamp(22px, 3vw, 54px);
+        overflow: hidden; transform: none;
+      }
+      .headline { grid-column: 1 / -1; grid-row: 1; margin: 0; text-align: center; font-size: clamp(34px, 4.4vw, 72px); line-height: 1.08; }
+      .headline span { display: inline; margin-top: 0; margin-left: .2em; }
+      .intro-group { display: contents; min-height: 0; }
+      .intro-group .price-card { grid-column: 1 / -1; grid-row: 2; position: relative; inset: auto; width: 100%; height: 100%; min-height: 0; margin: 0; padding: clamp(16px, 2vh, 28px) clamp(26px, 3vw, 50px); border-radius: clamp(22px, 2.2vw, 36px); }
+      .price-copy { display: flex; align-items: center; gap: clamp(24px, 3vw, 52px); width: 100%; max-width: none; }
+      .price-main { flex-direction: row; align-items: center; gap: clamp(22px, 2.6vw, 46px); width: auto; max-width: none; }
+      .price-value .price-label { padding-right: clamp(22px, 2.6vw, 46px); white-space: nowrap; }
+      .price-value { flex: 0 0 auto; }
+      .price-note { flex: 1 1 auto; white-space: normal; max-width: none; }
+      .price-label { font-size: clamp(18px, 2vw, 30px); }
+      .price-amount { font-size: clamp(38px, 4.7vw, 76px); }
+      .price-note { font-size: clamp(14px, 1.55vw, 24px); }
+      .quill { width: clamp(60px, 6vw, 100px); height: clamp(82px, 8vw, 130px); }
+      .intro-group .about-card { grid-column: 1; grid-row: 3; position: relative; inset: auto; width: 100%; height: 100%; min-height: 0; border-radius: clamp(22px, 2.2vw, 36px); }
+      .about-copy { width: 68%; padding: clamp(24px, 2.7vh, 46px) 0 clamp(20px, 2.2vh, 36px) clamp(26px, 3vw, 50px); }
+      .teacher-name { font-size: clamp(30px, 3.1vw, 54px); margin-bottom: clamp(18px, 2.5vh, 34px); }
+      .facts { gap: clamp(14px, 1.9vh, 28px); max-width: 88%; }
+      .facts li { font-size: clamp(15px, 1.45vw, 25px); line-height: 1.24; }
+      .intro-group .price-photo { grid-column: 1; grid-row: 3; position: relative; inset: auto; width: 100%; height: 100%; align-self: stretch; z-index: 3; }
+      .intro-group .price-photo img { width: auto; height: 100%; max-height: none; object-fit: contain; object-position: right bottom; margin-left: auto; }
+      .right-column { grid-column: 2; grid-row: 3; min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 3%; }
+      .trial-section { grid-column: 2; grid-row: 3; height: 100%; min-height: 0; margin: 0; padding: clamp(26px, 3vh, 48px) 0 clamp(22px, 2.5vh, 40px); border-radius: clamp(22px, 2.2vw, 36px); }
+      .trial-heading, .trial-comment { padding-inline: clamp(22px, 3vw, 48px); }
+      .trial-section h2 { font-size: clamp(26px, 2.8vw, 46px); margin-bottom: clamp(14px, 1.5vh, 24px); }
+      .trial-section p { font-size: clamp(15px, 1.5vw, 24px); line-height: 1.5; }
+      .trial-action { margin-top: clamp(20px, 3vh, 38px); }
+      .primary-cta { width: min(430px, 65%); min-height: 72px; margin-top: 0; font-size: clamp(18px, 1.8vw, 29px); }
+      .scribble { width: clamp(120px, 12vw, 190px); }
+      .contacts { display: none; }
+    }
+    @media (min-width: 1001px) {
+      body { background: var(--paper); }
+      .banner-viewport {
+        padding: 0 24px;
+        align-items: center;
+        justify-content: center;
+      }
+      .page {
+        position: relative;
+        width: min(1672px, calc(100vw - 48px));
+        height: 100vh;
+        height: 100dvh;
+        aspect-ratio: 1672 / 941;
+        grid-template-rows: 10% 17% minmax(0, 1fr);
+        row-gap: 3%;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .headline { font-size: clamp(30px, 3.1vw, 53px); }
+      .price-label { font-size: clamp(18px, 1.76vw, 30px); }
+      .price-amount { font-size: clamp(37px, 4vw, 67px); }
+      .price-note { font-size: clamp(13px, 1.32vw, 22px); }
+      .teacher-name { font-size: clamp(27px, 2.64vw, 46px); }
+      .facts li { font-size: clamp(14px, 1.28vw, 22px); }
+      .trial-section h2 { font-size: clamp(19px, 2vw, 34px); margin-bottom: 2%; }
+      .trial-section p { font-size: clamp(11px, 1vw, 17px); line-height: 1.35; }
+      .right-column { grid-column: 2; grid-row: 3; }
+      .trial-section {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: 70%;
+        flex: 0 0 70%;
+        margin: 0;
+        overflow: hidden;
+        display: grid;
+        grid-template-rows: 25% 38% 37%;
+      }
+      .trial-heading { height: 100%; }
+      .trial-comment { height: 100%; }
+      .trial-action { height: 100%; min-height: 0; margin-top: 0; }
+      .trial-action { height: 30%; min-height: 100px; margin-top: 3%; flex-shrink: 0; }
+      .scribble { z-index: 1; display: block; }
+      .primary-cta { width: 54%; height: 70%; min-height: 64px; padding: 1.5% 2%; font-size: clamp(14px, 1.24vw, 21px); }
+      .contacts {
+        display: grid;
+        position: relative;
+        left: auto;
+        top: auto;
+        bottom: auto;
+        width: 100%;
+        height: auto;
+        flex: 1 1 0;
+        margin: 0;
+        gap: 2.1%;
+        z-index: 6;
+      }
+      .contact {
+        height: 100%;
+        min-height: 0;
+        border-radius: 1.4vw;
+        gap: 1%;
+        padding: 1.5% 1%;
+        font-size: clamp(14px, 1.52vw, 26px);
+      }
+      .contact img { width: 18%; height: auto; }
+      .intro-group .price-photo { height: calc(100% + clamp(22px, 3vh, 44px)); align-self: start; }
+      .intro-group .price-photo img { height: 100%; }
+    }
     @media (max-width: 400px) {
       .page { padding-left: 18px; padding-right: 18px; }
       .about-copy { padding-left: 17px; width: 60%; }
@@ -485,6 +609,7 @@
     /* На очень узких экранах используем всю ширину и укладываем баннер в один экран. */
     @media (max-width: 450px) {
       body { background: var(--paper); }
+      .right-column { display: contents; }
       .banner-viewport {
         align-items: stretch;
         justify-content: stretch;
@@ -701,6 +826,7 @@
     </div>
     </div>
 
+    <div class="right-column">
     <section class="trial-section" aria-label="Бесплатный пробный урок">
       <div class="trial-heading"><h2>Попробуйте бесплатно</h2></div>
       <div class="trial-comment"><p>Записывайтесь на бесплатный пробный урок! Разберём тему для ЕГЭ, покажу все организационные моменты, после чего вы примете решение о дальнейших занятиях.</p></div>
@@ -710,7 +836,8 @@
         <img class="scribble scribble-left" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/loop-arrow-left.png" alt="" aria-hidden="true">
         <img class="scribble scribble-right" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/loop-arrow-right.png" alt="" aria-hidden="true">
       </div>
-    </section>    <nav class="contacts" aria-label="Связаться с преподавателем">
+    </section>
+    <nav class="contacts" aria-label="Связаться с преподавателем">
       <a class="contact" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">
         <span class="contact-heading"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/max-icon.png" alt=""><span>MAX</span></span>
         <span class="contact-detail">+7 980 490-58-72</span>
@@ -720,6 +847,7 @@
         <span class="contact-detail">@AlisaProstoTeacher</span>
       </a>
     </nav>
+    </div>
   </main>
   </div>
   <script>
@@ -734,13 +862,14 @@
           - parseFloat(styles.paddingLeft)
           - parseFloat(styles.paddingRight);
         const isMobile = window.matchMedia('(max-width: 450px)').matches;
+        const isDesktop = window.matchMedia('(min-width: 701px)').matches;
         const scale = Math.min(
           2 / 3,
           availableWidth / page.offsetWidth,
           viewport.clientHeight / page.offsetHeight
         );
-        page.style.setProperty('--banner-scale', scale);
-        if (isMobile) {
+        page.style.setProperty('--banner-scale', isDesktop ? 1 : scale);
+        if (isMobile || isDesktop) {
           headline.style.transform = 'none';
         } else {
           headline.style.transform = `scale(${1 / scale})`;
@@ -752,8 +881,7 @@
       let frame;
 
       function updateLayout() {
-        const useFrame = !isEmbedded
-          && window.matchMedia('(min-width: 451px)').matches;
+        const useFrame = false;
 
         if (useFrame) {
           if (!frame) {
@@ -779,6 +907,23 @@
       window.addEventListener('load', updateLayout);
       document.fonts?.ready.then(updateLayout);
       updateLayout();
+
+      const contacts = [...document.querySelectorAll('.contact')];
+      if (contacts.length > 1 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        let contactIndex = 0;
+        const shakeContact = () => {
+          const contact = contacts[contactIndex];
+          contactIndex = (contactIndex + 1) % contacts.length;
+          contact.classList.remove('shake');
+          void contact.offsetWidth;
+          contact.classList.add('shake');
+        };
+        contacts.forEach(contact => contact.addEventListener('animationend', () => {
+          contact.classList.remove('shake');
+          window.setTimeout(shakeContact, contactIndex === 0 ? 5000 : 500);
+        }));
+        window.setTimeout(shakeContact, 5000);
+      }
     })();
   </script>
 </body>
