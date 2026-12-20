@@ -37,6 +37,14 @@
       padding-inline: clamp(0px, calc(10vw - 45px), 160px);
       overflow: hidden;
     }
+    .page-frame {
+      display: block;
+      width: 400px;
+      height: 100vh;
+      height: 100dvh;
+      border: 0;
+      background: var(--paper);
+    }
     a { color: inherit; }
     .page {
       --banner-scale: .64;
@@ -591,7 +599,6 @@
         max-width: 100%;
         font-size: clamp(9px, 2.65vw, 12px);
       }
-      .price-note-mobile-break { display: block; }
       .price-photo {
         width: 92.01%;
         right: calc(0px + 5px);
@@ -645,7 +652,8 @@
     @media (max-width: 379px) {
       .facts li { font-size: clamp(10px, 3vw, 14px); }
     }
-    @media (max-width: 350px) {
+    @media (max-width: 379.98px) {
+      .price-note-mobile-break { display: block; }
       .intro-group .price-photo img {
         width: auto;
         height: 90vw;
@@ -727,13 +735,14 @@
         const availableWidth = viewport.clientWidth
           - parseFloat(styles.paddingLeft)
           - parseFloat(styles.paddingRight);
+        const isMobile = window.matchMedia('(max-width: 450px)').matches;
         const scale = Math.min(
           2 / 3,
           availableWidth / page.offsetWidth,
           viewport.clientHeight / page.offsetHeight
         );
         page.style.setProperty('--banner-scale', scale);
-        if (window.matchMedia('(max-width: 450px)').matches) {
+        if (isMobile) {
           headline.style.transform = 'none';
         } else {
           headline.style.transform = `scale(${1 / scale})`;
@@ -741,10 +750,37 @@
         }
       }
 
-      window.addEventListener('resize', fitBanner);
-      window.addEventListener('load', fitBanner);
-      document.fonts?.ready.then(fitBanner);
-      fitBanner();
+      const isEmbedded = new URLSearchParams(window.location.search).has('embedded');
+      let frame;
+
+      function updateLayout() {
+        const useFrame = !isEmbedded
+          && window.matchMedia('(min-width: 451px)').matches;
+
+        if (useFrame) {
+          if (!frame) {
+            const frameUrl = new URL(window.location.href);
+            frameUrl.searchParams.set('embedded', '1');
+            frame = document.createElement('iframe');
+            frame.className = 'page-frame';
+            frame.src = frameUrl.href;
+            frame.title = 'Баннер';
+            viewport.append(frame);
+          }
+          page.hidden = true;
+          return;
+        }
+
+        frame?.remove();
+        frame = undefined;
+        page.hidden = false;
+        fitBanner();
+      }
+
+      window.addEventListener('resize', updateLayout);
+      window.addEventListener('load', updateLayout);
+      document.fonts?.ready.then(updateLayout);
+      updateLayout();
     })();
   </script>
 </body>
