@@ -58,7 +58,7 @@
       transform-origin: center center;
     }
     .headline {
-      margin: 0 0 48px;
+      margin: 0 0 32px;
       text-align: center;
       font-family: Unbounded, Manrope, sans-serif;
       font-size: clamp(40px, 7.6vw, 70px);
@@ -430,7 +430,7 @@
     }
     @media (max-width: 700px) {
       .page { padding: 28px 7.2vw 42px; }
-      .headline { margin-bottom: 30px; font-size: clamp(35px, 8.8vw, 58px); }
+      .headline { margin-bottom: 30px; font-size: clamp(29px, 7.3vw, 48px); }
       .headline span { font-size: .68em; margin-top: 5px; }
       .about-card {
         min-height: clamp(400px, 116vw, 505px);
@@ -451,10 +451,10 @@
         font-size: clamp(12px, 3.15vw, 16px);
         line-height: 1.4;
       }
-      .facts li::before { width: 4px; height: 4px; left: 2px; }
+      .facts li::before { width: 6px; height: 6px; left: 2px; }
       .price-photo {
         width: 100%;
-        right: -5px;
+        right: calc(0px + 5px);
         top: 0;
         height: 100%;
         max-height: none;
@@ -472,7 +472,7 @@
       .price-label { font-size: clamp(15px, 4vw, 20px); }
       .price-copy { max-width: 62%; }
       .price-note { font-size: clamp(11px, 3vw, 15px); max-width: 100%; }
-      .quill { left: calc(100% + 4px); top: -8px; width: 116px; height: 136px; }
+      .quill { left: calc(100% + 4px); top: -8px; width: 58px; height: 68px; }
       .trial-section {
         margin-top: 26px;
         min-height: 330px;
@@ -480,7 +480,7 @@
         border-radius: 27px;
       }
       .trial-section h2 { font-size: clamp(22px, 5.5vw, 32px); margin-bottom: 15px; }
-      .trial-section p { font-size: clamp(12px, 3.15vw, 16px); line-height: 1.55; }
+      .trial-section p { font-size: clamp(13px, 3.5vw, 17px); line-height: 1.55; }
       .primary-cta {
         width: min(340px, 78%);
         min-height: 78px;
@@ -520,18 +520,25 @@
       .headline { letter-spacing: -.07em; }
       .headline span { letter-spacing: -.06em; }
       .intro-group .price-photo { transform: translateX(5px); }
+      .intro-group .about-card {
+        height: 100%;
+        align-self: start;
+      }
+      .price-main { gap: 0; }
+      .price-copy { gap: 0; }
+      .price-value .price-label { padding-right: 0; }
       .price-card .price-amount {
-        border-left: 3px solid var(--red);
-        padding-left: clamp(18px, 2vw, 34px);
+        padding-left: 0;
       }
       .banner-viewport { padding: 0; align-items: stretch; justify-content: stretch; }
       .page {
         width: 100%; height: 100vh; height: 100dvh; min-height: 0;
-        padding: clamp(26px, 4vh, 56px) clamp(30px, 5vw, 84px) clamp(22px, 3vh, 44px);
+        padding: clamp(26px, 4vh, 56px) clamp(30px, 5vw, 84px) clamp(36px, 5vh, 70px);
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         grid-template-rows: auto minmax(145px, 22vh) minmax(0, 1fr);
-        gap: clamp(16px, 2.4vh, 32px) clamp(22px, 3vw, 54px);
+        row-gap: clamp(8px, 1.2vh, 16px);
+        column-gap: clamp(22px, 3vw, 54px);
         overflow: hidden; transform: none;
       }
       .headline { grid-column: 1 / -1; grid-row: 1; margin: 0; text-align: center; font-size: clamp(38px, 4.8vw, 78px); line-height: 1.08; }
@@ -539,7 +546,7 @@
       .intro-group { display: contents; min-height: 0; }
       .intro-group .price-card { grid-column: 1 / -1; grid-row: 2; position: relative; inset: auto; width: 100%; height: 100%; min-height: 0; margin: 0; padding: clamp(16px, 2vh, 28px) clamp(26px, 3vw, 50px); border-radius: clamp(22px, 2.2vw, 36px); }
       .price-copy { display: flex; align-items: center; gap: clamp(24px, 3vw, 52px); width: 100%; max-width: none; }
-      .price-main { flex-direction: row; align-items: center; gap: clamp(22px, 2.6vw, 46px); width: auto; max-width: none; }
+      .price-main { flex-direction: row; align-items: center; width: auto; max-width: none; }
       .price-value .price-label { padding-right: clamp(22px, 2.6vw, 46px); white-space: nowrap; }
       .price-value .price-label { font-weight: 800; }
       .price-value { flex: 0 0 auto; }
@@ -549,7 +556,7 @@
       .price-note { font-size: clamp(14px, 1.55vw, 24px); }
       .quill { width: clamp(120px, 12vw, 200px); height: clamp(164px, 16vw, 260px); }
       .intro-group .about-card { grid-column: 1; grid-row: 3; position: relative; inset: auto; width: 100%; height: 100%; min-height: 0; border-radius: clamp(22px, 2.2vw, 36px); }
-      .about-copy { width: 68%; padding: clamp(24px, 2.7vh, 46px) 0 clamp(20px, 2.2vh, 36px) clamp(26px, 3vw, 50px); }
+      .about-copy { width: 60%; padding: clamp(24px, 2.7vh, 46px) 0 clamp(20px, 2.2vh, 36px) clamp(26px, 3vw, 50px); }
       .teacher-name { font-size: clamp(30px, 3.1vw, 54px); margin-bottom: clamp(18px, 2.5vh, 34px); }
       .facts { gap: clamp(14px, 1.9vh, 28px); max-width: 88%; }
       .facts li { font-size: clamp(15px, 1.45vw, 25px); line-height: 1.24; }
@@ -601,7 +608,7 @@
         margin: 0;
         overflow: hidden;
         display: grid;
-        grid-template-rows: repeat(3, minmax(0, 1fr));
+        grid-template-rows: repeat(4, minmax(0, 1fr));
       }
       .trial-heading { height: 100%; }
       .trial-comment { height: 100%; }
@@ -644,7 +651,7 @@
       .quill { width: 96px; height: 112px; }
       .price-photo {
         width: 100%;
-        right: -5px;
+        right: calc(0px + 5px);
         height: 100%;
         max-height: none;
         transform: none;
@@ -684,7 +691,7 @@
       }
       .headline {
         margin: 0;
-        font-size: clamp(27px, 8.2vw, 40px);
+        font-size: clamp(20px, 6.4vw, 30px);
         line-height: 1.1;
       }
       .headline span { margin-top: 3px; }
@@ -726,7 +733,7 @@
       }
       .intro-group .price-photo {
         top: 0;
-        right: -5px;
+        right: calc(0px + 5px);
         width: 100%;
         height: 100%;
         max-height: none;
@@ -760,7 +767,7 @@
         font-size: clamp(9px, 2.7vw, 13px);
         line-height: 1.18;
       }
-      .facts li::before { left: 1px; width: 3px; height: 3px; }
+      .facts li::before { left: 1px; width: 5px; height: 5px; }
       .decor-star { width: 54.4%; height: 57.6%; right: -10%; top: -8%; }
       .price-card {
         padding: 1.5vh 4vw;
@@ -784,7 +791,7 @@
         max-height: none;
         transform: none;
       }
-      .quill { left: calc(100% + 3px); top: -6px; width: 88px; height: 104px; }
+      .quill { left: calc(100% + 3px); top: -6px; width: 44px; height: 52px; }
       .trial-section {
         padding: 1.8vh 0 1.4vh;
         border-radius: 23px;
@@ -799,7 +806,7 @@
         line-height: 1.15;
       }
       .trial-comment { flex: 0 0 auto; }
-      .trial-section p { font-size: clamp(9px, 2.7vw, 13px); line-height: 1.25; }
+      .trial-section p { font-size: clamp(9px, 2.5vw, 11px); line-height: 1.25; }
       .trial-action { flex: 1 1 auto; min-height: 0; margin-top: 1vh; width: 100%; }
       .primary-cta {
         width: min(260px, 50%);
@@ -880,6 +887,11 @@
       display: grid !important;
       grid-template-rows: repeat(3, minmax(0, 1fr)) !important;
     }
+    @media (min-width: 701px) {
+      .trial-section {
+        grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+      }
+    }
     .trial-heading,
     .trial-comment,
     .trial-action {
@@ -888,11 +900,48 @@
       margin-top: 0 !important;
       flex: none !important;
     }
+    .trial-section > .contacts {
+      grid-row: 4;
+      grid-column: 1;
+      display: grid !important;
+      grid-template-columns: 1fr 1fr;
+      width: 100%;
+      height: auto;
+      min-height: 0;
+      margin: 0;
+      padding-inline: clamp(14px, 2.5vw, 34px);
+      box-sizing: border-box;
+      align-self: stretch;
+      visibility: visible;
+      z-index: 5;
+    }
+    .trial-section > .contacts .contact {
+      display: flex !important;
+      color: #090909 !important;
+      visibility: visible;
+    }
+    @media (min-width: 701px) {
+      .intro-group .about-card {
+        height: 100% !important;
+        align-self: start;
+      }
+      .right-column .trial-section {
+        height: 100% !important;
+        flex: 1 1 auto !important;
+      }
+      .intro-group .price-photo {
+        height: calc(100% + clamp(36px, 5vh, 70px)) !important;
+        align-self: start;
+      }
+      .intro-group .price-photo img {
+        height: 100% !important;
+      }
+    }
     .price-card .price-value { position: static; }
     .price-card .price-amount { position: static; width: auto; }
     .price-card .quill {
       left: auto;
-      right: clamp(14px, 2.5vw, 34px);
+      right: -18px;
       top: 50%;
       transform: translateY(-50%) rotate(4deg);
     }
@@ -908,6 +957,39 @@
     .contact img {
       width: clamp(30px, 4.5cqw, 64px);
       height: clamp(30px, 4.5cqw, 64px);
+    }
+    /* Preserve the compact mobile composition; desktop-only layout rules above
+       must not resize or reflow the original phone banner. */
+    @media (max-width: 700px) {
+      .trial-section { display: flex !important; flex-direction: column !important; }
+      .trial-heading, .trial-comment, .trial-action { height: auto !important; min-height: 0 !important; }
+      .trial-heading { flex: 0 0 auto !important; }
+      .trial-comment { flex: 0 0 auto !important; }
+      .trial-action { flex: 1 1 auto !important; }
+      .trial-section > .contacts { display: grid !important; grid-row: auto; }
+      .facts li { font-size: clamp(12px, 3.15vw, 16px) !important; }
+      .trial-comment p { font-size: clamp(13px, 3.5vw, 17px) !important; }
+      .price-note { font-size: clamp(11px, 3vw, 15px) !important; }
+      .primary-cta { font-size: clamp(16px, 4vw, 21px) !important; }
+      .contact { font-size: clamp(13px, 3.2vw, 17px) !important; }
+      .price-card .price-label { font-size: clamp(15px, 4vw, 20px) !important; }
+      .price-card .price-note { font-size: clamp(11px, 3vw, 15px) !important; }
+      .price-card .price-label, .price-card .price-note { font-weight: 400 !important; }
+      .price-card .price-value { position: relative; }
+      .price-card .price-amount { position: static; width: max-content; }
+      .price-card .quill { left: calc(100% + 4px); right: auto; top: -8px; width: 58px; height: 68px; transform: none; }
+    }
+    @media (max-width: 450px) {
+      .trial-section { display: flex !important; }
+      .trial-section > .contacts { display: grid !important; }
+      .price-card .quill { left: calc(100% + 3px); top: -6px; width: 44px; height: 52px; }
+      .facts li { font-size: clamp(9px, 2.7vw, 13px) !important; }
+      .trial-comment p { font-size: clamp(9px, 2.5vw, 11px) !important; }
+      .price-note { font-size: clamp(9px, 2.65vw, 12px) !important; }
+      .contact { font-size: clamp(12px, 3.5vw, 17px) !important; }
+      .price-card .price-label { font-size: clamp(10px, 3vw, 13px) !important; }
+      .price-card .price-note { font-size: clamp(9px, 2.65vw, 12px) !important; }
+      .price-card .price-label, .price-card .price-note { font-weight: 400 !important; }
     }
   </style>
 </head>
