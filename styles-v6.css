@@ -1,4 +1,4 @@
-:root {
+﻿:root {
   /* Central color palette: use these tokens instead of literal colors. */
   --color-black: #000;
   --color-accessibility-link: #0000ee;
@@ -210,7 +210,7 @@ h2 {
   margin-left: auto;
 }
 .social-links::before {
-  content: 'Напишите мне:';
+  content: 'РќР°РїРёС€РёС‚Рµ РјРЅРµ:';
   align-self: center;
   margin-bottom: 2px;
   color: var(--color-text-muted);
@@ -2699,8 +2699,8 @@ body.site-ready .site-loader {
 .choice-switch.is-switching .choice-switch__thumb {
   transition: transform 0.22s ease;
 }
-.choice-switch[data-active='ЕГЭ'] .choice-switch__thumb,
-.choice-switch[data-active='РУССКИЙ'] .choice-switch__thumb {
+.choice-switch[data-active='Р•Р“Р­'] .choice-switch__thumb,
+.choice-switch[data-active='Р РЈРЎРЎРљРР™'] .choice-switch__thumb {
   transform: translateX(39px);
 }
 .choice-switch__track:focus-visible,
@@ -2755,8 +2755,8 @@ body.exam-guide-closing .hero-copy h1::before {
     flex-basis: 68px;
     width: 68px;
   }
-  .choice-switch[data-active='ЕГЭ'] .choice-switch__thumb,
-  .choice-switch[data-active='РУССКИЙ'] .choice-switch__thumb {
+  .choice-switch[data-active='Р•Р“Р­'] .choice-switch__thumb,
+  .choice-switch[data-active='Р РЈРЎРЎРљРР™'] .choice-switch__thumb {
     transform: translateX(33px);
   }
 }
@@ -4283,7 +4283,7 @@ body.mode-transition-in > main > :nth-child(even) {
 }
 
 .exam-display span + span::before {
-  content: '·';
+  content: 'В·';
   margin-right: 7px;
 }
 
@@ -4307,7 +4307,7 @@ body.mode-transition-in > main > :nth-child(even) {
 }
 
 .exam-mode-trigger span + span::before {
-  content: '·';
+  content: 'В·';
   margin-right: 7px;
 }
 
@@ -5957,7 +5957,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
-/* На узких экранах контакты идут отдельным блоком сразу под консультацией. */
+/* РќР° СѓР·РєРёС… СЌРєСЂР°РЅР°С… РєРѕРЅС‚Р°РєС‚С‹ РёРґСѓС‚ РѕС‚РґРµР»СЊРЅС‹Рј Р±Р»РѕРєРѕРј СЃСЂР°Р·Сѓ РїРѕРґ РєРѕРЅСЃСѓР»СЊС‚Р°С†РёРµР№. */
 @media (max-width: 800px) and (min-width: 350px) {
   #footer .footer-inner {
     grid-template-columns: 1fr !important;
@@ -5975,9 +5975,9 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
 @media (max-width: 800px) {
   #footer .footer-inner {
     display: flex !important;
-    flex-direction: column !important;
-    flex-wrap: nowrap !important;
-    gap: 28px !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    gap: 24px 16px !important;
     align-items: flex-start !important;
   }
 
@@ -5990,13 +5990,12 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   #footer .footer-contacts,
   #footer .footer-social {
     order: 2 !important;
-    flex: 0 0 100% !important;
-    width: 100% !important;
+    flex: 1 1 calc(50% - 8px) !important;
     min-width: 0 !important;
   }
 }
 
-/* Центрируем подпись в шапке относительно иконок соцсетей. */
+/* Р¦РµРЅС‚СЂРёСЂСѓРµРј РїРѕРґРїРёСЃСЊ РІ С€Р°РїРєРµ РѕС‚РЅРѕСЃРёС‚РµР»СЊРЅРѕ РёРєРѕРЅРѕРє СЃРѕС†СЃРµС‚РµР№. */
 .social-links::before {
   align-self: center !important;
 }
@@ -6159,7 +6158,7 @@ body main {
 }
 
 #footer .consultation .consultation-social-block .footer-socials .max {
-  background-image: url("https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v5.webp") !important;
+  background-image: url("https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v6.webp") !important;
 }
 
 #footer .consultation .consultation-social-block .footer-socials img {

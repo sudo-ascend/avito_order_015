@@ -4,7 +4,155 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="BANNER 1 commit" />
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 8 commit">
+      <change afterPath="$PROJECT_DIR$/assets/benefit-chemistry-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/benefit-homework-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/benefit-online-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-benefit-chemistry-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-benefit-homework-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-benefit-online-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-hero-flask-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-hero-vials-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-logo-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-process-atom-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-review-artem-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-review-kirill-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-review-liya-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-review-sofiya-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-review-taisiya-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-review-yana-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-about-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-consultation-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-hero-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/favicon-v6.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/flask-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/footer-plane-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/header-logo-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/hero-vials-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icon-telegram-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icon-tiktok-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/icon-youtube-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/plane-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-atom-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-feather-v6.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-homework-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-homework-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-video-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-video-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-workbook-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/process-workbook-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/review-artem-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/review-kirill-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/review-liya-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/review-sofiya-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/review-taisiya-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/review-yana-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-hero-feather-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-logo-ege-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-logo-oge-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-aleksey-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-alisa-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-arina-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-arseniy-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-bahrom-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-georgiy-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-kirill-v6.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-nastya-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-review-vera-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-teacher-alice-about-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-teacher-alice-hero-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-teacher-victoria-about-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-teacher-victoria-hero-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/russian-teacher-victoria-hero-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/site-favicon-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/social-max-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/social-telegram-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/teacher-peace-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/teacher-v6.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/assets/telegram-v6.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/russian-overrides-v6.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/russian-v6.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/styles-v6.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/benefit-chemistry-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/benefit-homework-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/benefit-online-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-benefit-chemistry-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-benefit-homework-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-benefit-online-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-hero-flask-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-hero-vials-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-logo-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-process-atom-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-artem-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-kirill-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-liya-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-sofiya-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-taisiya-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-review-yana-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-about-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-consultation-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/chemistry-teacher-alexander-hero-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/favicon-v5.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/flask-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/footer-plane-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/header-logo-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/hero-vials-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icon-telegram-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icon-tiktok-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/icon-youtube-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/plane-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-atom-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-feather-v5.svg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-homework-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-homework-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-video-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-video-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-workbook-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/process-workbook-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/review-artem-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/review-kirill-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/review-liya-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/review-sofiya-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/review-taisiya-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/review-yana-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-hero-feather-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-logo-ege-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-logo-oge-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-aleksey-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-alisa-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-arina-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-arseniy-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-bahrom-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-georgiy-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-kirill-v5.jpg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-nastya-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-review-vera-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-alice-about-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-alice-hero-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-victoria-about-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-victoria-hero-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/russian-teacher-victoria-hero-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/site-favicon-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/social-max-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/social-telegram-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/teacher-peace-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/teacher-v5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/assets/telegram-v5.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/feather-inkwell.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/loop-arrow-left.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/loop-arrow-right.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/max-icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/star.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/teacher-cutout.webp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/telegram-icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/assets/zigzag-arrow.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_2/index.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-overrides-v5.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-v5.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles-v5.css" beforeDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -228,7 +376,87 @@
       <option name="project" value="LOCAL" />
       <updated>1797547281193</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="BANNER 2 commit">
+      <option name="closed" value="true" />
+      <created>1797764579909</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1797764579909</updated>
+    </task>
+    <task id="LOCAL-00014" summary="BANNER 3 commit">
+      <option name="closed" value="true" />
+      <created>1797770613579</created>
+      <option name="number" value="00014" />
+      <option name="presentableId" value="LOCAL-00014" />
+      <option name="project" value="LOCAL" />
+      <updated>1797770613579</updated>
+    </task>
+    <task id="LOCAL-00015" summary="BANNER 4 (1 version) commit">
+      <option name="closed" value="true" />
+      <created>1797772204167</created>
+      <option name="number" value="00015" />
+      <option name="presentableId" value="LOCAL-00015" />
+      <option name="project" value="LOCAL" />
+      <updated>1797772204167</updated>
+    </task>
+    <task id="LOCAL-00016" summary="BANNER 5 (1 version) commit">
+      <option name="closed" value="true" />
+      <created>1797775246699</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1797775246699</updated>
+    </task>
+    <task id="LOCAL-00017" summary="BANNER 6 commit">
+      <option name="closed" value="true" />
+      <created>1797777009508</created>
+      <option name="number" value="00017" />
+      <option name="presentableId" value="LOCAL-00017" />
+      <option name="project" value="LOCAL" />
+      <updated>1797777009508</updated>
+    </task>
+    <task id="LOCAL-00018" summary="BANNER 7 (comp) + restore sveden commit">
+      <option name="closed" value="true" />
+      <created>1797801231331</created>
+      <option name="number" value="00018" />
+      <option name="presentableId" value="LOCAL-00018" />
+      <option name="project" value="LOCAL" />
+      <updated>1797801231332</updated>
+    </task>
+    <task id="LOCAL-00019" summary="PRAVKI commit">
+      <option name="closed" value="true" />
+      <created>1797803930079</created>
+      <option name="number" value="00019" />
+      <option name="presentableId" value="LOCAL-00019" />
+      <option name="project" value="LOCAL" />
+      <updated>1797803930080</updated>
+    </task>
+    <task id="LOCAL-00020" summary="PRAVKI 2 commit">
+      <option name="closed" value="true" />
+      <created>1797804836040</created>
+      <option name="number" value="00020" />
+      <option name="presentableId" value="LOCAL-00020" />
+      <option name="project" value="LOCAL" />
+      <updated>1797804836040</updated>
+    </task>
+    <task id="LOCAL-00021" summary="PRAVKI 3 commit">
+      <option name="closed" value="true" />
+      <created>1797806014353</created>
+      <option name="number" value="00021" />
+      <option name="presentableId" value="LOCAL-00021" />
+      <option name="project" value="LOCAL" />
+      <updated>1797806014354</updated>
+    </task>
+    <task id="LOCAL-00022" summary="PRAVKI 4 commit">
+      <option name="closed" value="true" />
+      <created>1797806158374</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1797806158374</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -245,7 +473,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="v4-local" />
+                        <option value="origin/main" />
                       </list>
                     </value>
                   </entry>
@@ -260,8 +488,6 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="5 commit" />
     <MESSAGE value="PRAVKI 1 commit" />
-    <MESSAGE value="PRAVKI 2 commit" />
-    <MESSAGE value="PRAVKI 3 commit" />
     <MESSAGE value="PRAVKI 5 cash fix commit" />
     <MESSAGE value="PRAVKI 6 href+logo fix commit" />
     <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
@@ -270,6 +496,17 @@
     <MESSAGE value="PRAVKI 8 commit" />
     <MESSAGE value="PRAVKI 9 commit" />
     <MESSAGE value="BANNER 1 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="BANNER 1 commit" />
+    <MESSAGE value="BANNER 2 commit" />
+    <MESSAGE value="BANNER 3 commit" />
+    <MESSAGE value="BANNER 4 (1 version) commit" />
+    <MESSAGE value="BANNER 5 (1 version) commit" />
+    <MESSAGE value="BANNER 6 commit" />
+    <MESSAGE value="BANNER 7 (comp) + restore sveden commit" />
+    <MESSAGE value="PRAVKI commit" />
+    <MESSAGE value="PRAVKI 2 commit" />
+    <MESSAGE value="PRAVKI 3 commit" />
+    <MESSAGE value="PRAVKI 4 commit" />
+    <MESSAGE value="banner 8 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 8 commit" />
   </component>
 </project>
