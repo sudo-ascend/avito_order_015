@@ -1129,6 +1129,14 @@
         height: clamp(50px, 4.5vw, 72px) !important;
       }
     }
+    @media (min-width: 701px) and (max-width: 900px) {
+      .page {
+        column-gap: 22px;
+        grid-template-columns:
+          minmax(0, calc((100% - 22px) / 2 + 100px))
+          minmax(0, calc((100% - 22px) / 2 - 100px));
+      }
+    }
   </style>
 </head>
 <body>

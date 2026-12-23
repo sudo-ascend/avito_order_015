@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 15 commit">
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 16 commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
     </list>
@@ -367,7 +367,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798052091560</updated>
     </task>
-    <option name="localTasksCounter" value="30" />
+    <task id="LOCAL-00030" summary="banner 16 commit">
+      <option name="closed" value="true" />
+      <created>1798055904741</created>
+      <option name="number" value="00030" />
+      <option name="presentableId" value="LOCAL-00030" />
+      <option name="project" value="LOCAL" />
+      <updated>1798055904741</updated>
+    </task>
+    <option name="localTasksCounter" value="31" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -397,7 +405,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="PRAVKI 5 cash fix commit" />
     <MESSAGE value="PRAVKI 6 href+logo fix commit" />
     <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
     <MESSAGE value="DOCS 2 commit" />
@@ -422,6 +429,7 @@
     <MESSAGE value="banner 13 commit" />
     <MESSAGE value="banner 14 commit" />
     <MESSAGE value="banner 15 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 15 commit" />
+    <MESSAGE value="banner 16 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 16 commit" />
   </component>
 </project>
