@@ -1050,6 +1050,77 @@
       }
       .trial-section > .contacts .contact { height: clamp(72px, 12vh, 110px); }
     }
+
+    /* Desktop reference composition: clean grey card with the two contact
+       buttons anchored along its bottom edge. */
+    @media (min-width: 701px) {
+      .facts li { font-size: clamp(14px, 1.4vw, 20px) !important; }
+      .trial-section {
+        display: grid !important;
+        grid-template-rows: auto 1fr auto !important;
+        padding: clamp(28px, 3.2vh, 48px) clamp(24px, 3vw, 48px) clamp(20px, 2.4vh, 34px) !important;
+        background: #333 !important;
+        overflow: hidden !important;
+      }
+      .trial-heading,
+      .trial-comment {
+        padding-inline: 0 !important;
+      }
+      .trial-heading { align-self: start; }
+      .trial-section h2 {
+        margin: 0 0 clamp(12px, 1.4vh, 20px) !important;
+        color: #fff;
+      }
+      .trial-comment {
+        align-self: start;
+        padding: 0 0 clamp(14px, 2vh, 24px) !important;
+      }
+      .trial-comment p {
+        margin: 0 !important;
+        color: #bcbcbc !important;
+        text-align: left !important;
+        font-size: clamp(14px, 1.2vw, 20px) !important;
+        line-height: 1.45 !important;
+        white-space: normal !important;
+      }
+      .trial-section > .contacts {
+        grid-row: 3 !important;
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        grid-template-rows: 1fr 1fr !important;
+        gap: clamp(10px, 1.2vw, 18px) !important;
+        width: 100% !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        align-self: end !important;
+      }
+      .trial-section > .contacts .contact {
+        min-height: 0 !important;
+        height: clamp(92px, 12vh, 132px) !important;
+        border: 2px solid #090909 !important;
+        border-radius: clamp(14px, 1.4vw, 22px) !important;
+        flex-direction: row !important;
+        gap: clamp(7px, .8vw, 12px) !important;
+        padding: 8px 10px !important;
+        color: #090909 !important;
+        font-size: clamp(16px, 1.5vw, 24px) !important;
+      }
+      .trial-section > .contacts .contact-heading {
+        flex-direction: row !important;
+        gap: clamp(7px, .8vw, 12px) !important;
+        white-space: normal !important;
+        line-height: 1.1 !important;
+      }
+      .trial-section > .contacts .contact-heading > span {
+        white-space: normal !important;
+        text-align: left !important;
+      }
+      .trial-section > .contacts .contact img {
+        width: clamp(50px, 4.5vw, 72px) !important;
+        height: clamp(50px, 4.5vw, 72px) !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1084,6 +1155,7 @@
 
     <div class="right-column">
     <section class="trial-section" aria-label="Бесплатный пробный урок">
+      <img class="corner-arrow" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/zigzag-arrow.png" alt="" aria-hidden="true">
       <div class="trial-heading"><h2>Попробуйте бесплатно</h2></div>
       <div class="trial-comment"><p>Покажу, как проходят занятия, и разберём тему ЕГЭ!</p></div>
     <nav class="contacts" aria-label="Связаться с преподавателем">
