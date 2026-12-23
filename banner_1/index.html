@@ -69,14 +69,14 @@
     }
     .headline span {
       display: block;
-      color: var(--red);
+      color: var(--ink);
       font-size: .72em;
       letter-spacing: -.045em;
       margin-top: 7px;
     }
     .about-card {
       min-height: 525px;
-      border: 3px solid #090909;
+      border: 1px solid #090909;
       border-radius: 34px;
       position: relative;
       overflow: hidden;
@@ -189,7 +189,7 @@
     .price-card {
       min-height: 195px;
       margin-top: 28px;
-      border: 3px solid #090909;
+      border: 1px solid #090909;
       border-radius: 34px;
       position: relative;
       display: flex;
@@ -276,6 +276,12 @@
     .trial-heading, .trial-comment, .trial-action { position: relative; z-index: 1; }
     .trial-heading, .trial-comment { padding-inline: clamp(24px, 4vw, 48px); }
     .trial-comment { padding-bottom: clamp(28px, 4vh, 56px); }
+    .trial-comment { padding: 0 !important; }
+    .trial-comment p { font-size: clamp(48px, 7vw, 76px) !important; }
+    @media (max-width: 550px) {
+      .trial-comment p { font-size: clamp(40px, 10vw, 54px) !important; }
+    }
+    .trial-comment p { white-space: nowrap; color: #fff; width: 100%; max-width: none; text-align: center; }
     .trial-heading,
     .trial-comment,
     .trial-action {
@@ -374,6 +380,12 @@
       margin-top: 32px;
       height: calc(100% - 50px);
       align-self: end;
+    }
+    .trial-section > .contacts {
+      grid-row: 3;
+      margin-top: 0;
+      height: 100%;
+      align-self: stretch;
     }
     .contact {
       min-height: 0;
@@ -669,7 +681,7 @@
       .contact img { width: 36px; height: 36px; }
     }
     /* На очень узких экранах используем всю ширину и укладываем баннер в один экран. */
-    @media (max-width: 450px) {
+    @media (max-width: 550px) {
       body { background: var(--paper); }
       .right-column { display: contents; }
       .banner-viewport {
@@ -684,7 +696,7 @@
         margin: 0;
         padding: 2.5vh 5vw calc(2.5vh + 10px);
         display: grid;
-        grid-template-rows: auto minmax(0, 54vh) minmax(0, 23vh) minmax(0, 9vh);
+        grid-template-rows: auto minmax(0, 54vh) minmax(0, 1fr);
         gap: clamp(5px, 1.2vh, 10px);
         overflow: hidden;
         transform: none;
@@ -875,7 +887,7 @@
     @media (min-width: 701px) {
       :root { --banner-copy-size: clamp(8px, 1.35vw, 16px); }
     }
-    @media (max-width: 450px) {
+    @media (max-width: 550px) {
       :root { --banner-copy-size: clamp(7px, 2.2vw, 11px); }
     }
     @media (max-width: 400px) {
@@ -979,7 +991,7 @@
       .price-card .price-amount { position: static; width: max-content; }
       .price-card .quill { left: calc(100% + 4px); right: auto; top: -8px; width: 58px; height: 68px; transform: none; }
     }
-    @media (max-width: 450px) {
+    @media (max-width: 550px) {
       .trial-section { display: flex !important; }
       .trial-section > .contacts { display: grid !important; }
       .price-card .quill { left: calc(100% + 3px); top: -6px; width: 44px; height: 52px; }
@@ -990,6 +1002,53 @@
       .price-card .price-label { font-size: clamp(10px, 3vw, 13px) !important; }
       .price-card .price-note { font-size: clamp(9px, 2.65vw, 12px) !important; }
       .price-card .price-label, .price-card .price-note { font-weight: 400 !important; }
+    }
+    .trial-comment p { font-size: 22px !important; }
+    .trial-comment p { color: #fff !important; text-align: left !important; }
+    .trial-comment { padding-inline: clamp(24px, 4vw, 48px) !important; }
+    .trial-comment { padding-top: 0 !important; padding-bottom: clamp(24px, 4vh, 48px) !important; }
+    .trial-section > .contacts { padding-bottom: 0 !important; }
+    .trial-section > .contacts .contact { min-height: 100px; }
+    .trial-section > .contacts .contact { height: clamp(90px, 14vh, 150px); }
+    .trial-section > .contacts .contact img { width: clamp(36px, 5vw, 64px); height: clamp(36px, 5vw, 64px); }
+    .trial-section > .contacts .contact-heading { flex-direction: column; gap: 6px; }
+    .trial-section > .contacts .contact-heading > span { white-space: normal; overflow-wrap: anywhere; text-align: center; }
+    /* Slightly larger facts text on both desktop and mobile. */
+    .facts li { font-size: clamp(12px, 1.7vw, 20px) !important; }
+    @media (max-width: 700px) {
+      .facts li { font-size: clamp(13px, 3.5vw, 17px) !important; }
+    }
+    @media (max-width: 550px) {
+      .facts li { font-size: clamp(10px, 3vw, 14px) !important; }
+    }
+    @media (max-width: 700px) {
+      .trial-comment { padding-inline: 16px !important; }
+      .trial-comment { padding-top: 0 !important; padding-bottom: clamp(16px, 3vh, 30px) !important; }
+    }
+    @media (max-width: 700px) {
+      .trial-comment p { font-size: 18px !important; }
+    }
+    @media (max-width: 550px) {
+      .trial-comment p { font-size: 13px !important; }
+      .trial-comment p { white-space: normal !important; overflow-wrap: anywhere; }
+    }
+    /* The contact buttons now live inside the grey panel. */
+    .trial-section { grid-template-rows: repeat(3, minmax(0, 1fr)) !important; }
+    .trial-section > .contacts {
+      grid-row: 3 !important;
+      grid-column: 1 !important;
+      width: 100% !important;
+      height: 100% !important;
+      margin: 0 !important;
+      align-self: stretch;
+    }
+    @media (max-width: 700px) {
+      .trial-section > .contacts {
+        flex: 1 1 0 !important;
+        height: auto !important;
+        grid-row: auto !important;
+      }
+      .trial-section > .contacts .contact { height: clamp(72px, 12vh, 110px); }
     }
   </style>
 </head>
@@ -1007,7 +1066,6 @@
         <ul class="facts">
           <li>Высшее образование по профилю «Журналистика» РАНХиГС при Президенте РФ</li>
           <li>Сдала ЕГЭ по русскому языку на 100 баллов</li>
-          <li>Более 600 учеников прошли программы подготовки</li>
           <li>Стаж более 8 лет</li>
         </ul>
       </div>
@@ -1027,24 +1085,16 @@
     <div class="right-column">
     <section class="trial-section" aria-label="Бесплатный пробный урок">
       <div class="trial-heading"><h2>Попробуйте бесплатно</h2></div>
-      <div class="trial-comment"><p>Записывайтесь на бесплатный пробный урок! Разберём тему для ЕГЭ, покажу все организационные моменты, после чего вы примете решение о дальнейших занятиях.</p></div>
-      <img class="corner-arrow" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/zigzag-arrow.png" alt="" aria-hidden="true">
-      <div class="trial-action">
-        <div class="primary-cta">Для записи на пробное<br>напишите мне</div>
-        <img class="scribble scribble-left" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/loop-arrow-left.png" alt="" aria-hidden="true">
-        <img class="scribble scribble-right" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/loop-arrow-right.png" alt="" aria-hidden="true">
-      </div>
-    </section>
+      <div class="trial-comment"><p>Покажу, как проходят занятия, и разберём тему ЕГЭ!</p></div>
     <nav class="contacts" aria-label="Связаться с преподавателем">
       <a class="contact" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">
-        <span class="contact-heading"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/max-icon.png" alt=""><span>MAX</span></span>
-        <span class="contact-detail">+7 980 490-58-72</span>
+        <span class="contact-heading"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/max-icon.png" alt=""><span>Написать в MAX</span></span>
       </a>
       <a class="contact" href="https://t.me/AlisaProstoTeacher" target="_blank" rel="noopener">
-        <span class="contact-heading"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/telegram-icon.png" alt=""><span>Telegram</span></span>
-        <span class="contact-detail">@AlisaProstoTeacher</span>
+        <span class="contact-heading"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/telegram-icon.png" alt=""><span>Написать в Telegram</span></span>
       </a>
     </nav>
+    </section>
     </div>
   </main>
   </div>
@@ -1059,7 +1109,7 @@
         const availableWidth = viewport.clientWidth
           - parseFloat(styles.paddingLeft)
           - parseFloat(styles.paddingRight);
-        const isMobile = window.matchMedia('(max-width: 450px)').matches;
+        const isMobile = window.matchMedia('(max-width: 550px)').matches;
         const isDesktop = window.matchMedia('(min-width: 701px)').matches;
         const scale = Math.min(
           2 / 3,
@@ -1126,3 +1176,4 @@
   </script>
 </body>
 </html>
+
