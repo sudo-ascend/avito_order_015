@@ -95,6 +95,35 @@
 
   </script>
   <style id="site-overrides">
+    @media screen and (min-width: 701px) and (max-width: 999px) {
+      #course-app-fallback.page {
+        display: block;
+        width: 550px !important;
+        max-width: 550px !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+        overflow-x: hidden;
+      }
+
+      #course-app-fallback.page .shell,
+      #course-app-fallback.page .footer-inner {
+        width: calc(100% - 36px) !important;
+        max-width: none !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+
+      #course-app-fallback.page > .header {
+        left: 50% !important;
+        right: auto !important;
+        width: 550px !important;
+        max-width: 550px !important;
+        transform: translateX(-50%) !important;
+      }
+
+      #course-app-fallback.page .side-nav { display: none !important; }
+    }
+
     /* Панель доступности намеренно находится в основном документе: вложенный шаблон
        пересоздаётся при смене предмета, а настройки не должны исчезать. */
     .header-inner .hamburger {
@@ -141,13 +170,16 @@
       pointer-events: auto !important;
     }
     .mobile-menu a { color: #fff; text-decoration: none; font: 600 18px/1.25 Manrope, Arial, sans-serif; }
-    @media (min-width: 801px) and (max-width: 1100px) {
+    @media (min-width: 701px) and (max-width: 1100px) {
       .contacts, .outline-link, .header-line { display: none; }
       .header-inner { gap: 14px; }
       .social-links { margin-left: auto; }
     }
     /* В исходном Telegram-файле белые углы: обрезаем квадрат по круглому значку. */
     a.telegram img { border-radius: 50% !important; clip-path: circle(50%); }
+    html, body, #allrecords, .t-records, .t-rec, .t123, .t-container_100, .t-width_100 {
+      background: #fff !important;
+    }
   </style>
 </head>
 
@@ -1028,6 +1060,7 @@
                 (function() {
                   const root = document.createElement("div");
                   root.id = "course-app-fallback";
+                  root.className = "page";
                   document.body.appendChild(root);
                   let switching = false;
                   let hasMounted = false;
@@ -1130,7 +1163,7 @@
                     const template = document.getElementById(`${key}-page-template`);
                     if (!template) return;
                     const firstMount = !hasMounted;
-                    root.className = `course-app ${key}-page`;
+                    root.className = `page course-app ${key}-page`;
                     document.body.className = `app-page ${key}-page`;
                     root.replaceChildren(template.content.cloneNode(true));
                     document.body.classList.add(`${key}-page`);

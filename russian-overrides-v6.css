@@ -58,7 +58,7 @@
   font-size: 33px;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .russian-page .pricing {
     margin: 70px auto;
   }
@@ -140,7 +140,7 @@
   flex: 0 0 175px;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .russian-page .logo:has(.russian-wordmark) {
     width: 112px;
     flex-basis: 112px;
@@ -148,7 +148,7 @@
 }
 
 /* Match the compact tablet scale from the shared stylesheet. */
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .russian-page .hero-person {
     width: 340px;
     height: 425px;

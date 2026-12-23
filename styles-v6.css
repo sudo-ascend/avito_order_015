@@ -133,6 +133,25 @@ body {
   font-family: Manrope, Arial, sans-serif;
   background: #fff;
 }
+
+/* Keep the course page in a centered, phone-sized column on wider screens. */
+@media (min-width: 701px) and (max-width: 999px) {
+  .page {
+    display: block;
+    width: 550px;
+    max-width: 550px;
+    margin-inline: auto;
+    overflow-x: hidden;
+  }
+
+  .page .shell,
+  .page .footer-inner {
+    width: calc(100% - 36px) !important;
+    max-width: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+}
 .shell {
   width: min(1120px, calc(100% - 36px));
   margin: auto;
@@ -794,7 +813,7 @@ input {
 form .pink-btn {
   padding: 13px;
 }
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .header {
     height: 76px;
   }
@@ -892,7 +911,7 @@ form .pink-btn {
   }
 }
 /* The supplied artboard is intentionally left-aligned: x=354 on a 1920 px canvas. */
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .shell {
     width: 1080px;
     margin-left: calc(50% - 606px);
@@ -946,7 +965,7 @@ form .pink-btn {
     animation: none;
   }
 }
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .benefit {
     min-height: 300px;
     padding: 31px 34px;
@@ -1000,7 +1019,7 @@ form .pink-btn {
   }
 }
 /* Larger desktop composition, matching the visual scale of the supplied 1920 px artboard. */
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .shell {
     width: 1240px;
     margin-left: calc(50% - 680px);
@@ -1487,7 +1506,7 @@ body {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .shell {
     width: min(980px, calc(100% - 48px));
     margin-left: auto;
@@ -1912,14 +1931,14 @@ body {
     object-fit: contain !important;
   }
 
-  @media (min-width: 801px) {
+  @media (min-width: 701px) {
     .mobile-menu,
     .mobile-menu-backdrop {
       display: none !important;
     }
   }
 
-  @media (max-width: 800px) {
+  @media (max-width: 700px) {
     .mobile-menu {
       top: 74px;
       right: 12px;
@@ -2044,7 +2063,7 @@ body {
   background: var(--blue);
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .about-copy {
     top: -4px;
   }
@@ -2098,7 +2117,7 @@ body {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .about-copy {
     top: -8px;
   }
@@ -2228,7 +2247,7 @@ body {
   z-index: 0;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .consultation:before {
     clip-path: polygon(
       0 78px,
@@ -2247,7 +2266,7 @@ body {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .consultation:before {
     clip-path: polygon(
       0 86px,
@@ -2363,7 +2382,7 @@ body {
   z-index: 4;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .consultation-photo {
     right: 2px;
     top: -102px;
@@ -2390,7 +2409,7 @@ body {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .consultation-photo {
     right: -1px;
     top: -108px;
@@ -2474,7 +2493,7 @@ body {
   z-index: 4;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .hero-portrait img {
     right: 4px;
     bottom: 0;
@@ -2483,7 +2502,7 @@ body {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .hero-portrait img {
     right: 0;
     bottom: 0;
@@ -2514,7 +2533,7 @@ body {
   object-fit: contain;
 }
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .benefit-icon {
     padding: 10px;
   }
@@ -2538,7 +2557,7 @@ body {
   object-fit: contain;
 }
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .steps i {
     padding: 14px;
   }
@@ -2721,7 +2740,7 @@ body.exam-guide-active .hero-copy h1::before,
 body.exam-guide-closing .hero-copy h1::before {
   opacity: 0;
 }
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .exam-guide-tooltip {
     top: 0;
     left: calc(100% + 18px);
@@ -2735,7 +2754,7 @@ body.exam-guide-closing .hero-copy h1::before {
 .exam-guide-tooltip {
   top: calc(100% + 8px);
 }
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .hero-choice-panel {
     display: grid;
     gap: 14px;
@@ -2915,7 +2934,7 @@ body.exam-guide-closing .exam-guide-tooltip {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .exam-guide-tooltip {
     top: calc(100% + 14px);
     padding: 15px 18px;
@@ -2964,7 +2983,7 @@ body.exam-guide-closing .exam-guide-tooltip {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .site-loader__logo {
     width: min(285px, 72vw);
   }
@@ -3363,7 +3382,7 @@ body.mode-transition-in > main > :nth-child(even) {
 }
 
 /* Coordinates measured from the supplied 1920 px PDF render. */
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .shell {
     width: 1080px;
     margin-left: auto;
@@ -3739,7 +3758,7 @@ body.mode-transition-in > main > :nth-child(even) {
   border-radius: 50%;
   box-shadow: 0 0 0 56px #fff, 0 0 0 57px var(--line), 0 0 0 112px #fff, 0 0 0 113px var(--line);
 }
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .footer-inner {
     grid-template-columns: 1fr !important;
     gap: 35px !important;
@@ -3904,7 +3923,7 @@ body.mode-transition-in > main > :nth-child(even) {
   font-family: Manrope, Arial, sans-serif !important;
   font-weight: 800 !important;
 }
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .footer-social {
     transform: none;
   }
@@ -3922,7 +3941,7 @@ body.mode-transition-in > main > :nth-child(even) {
 }
 
 /* Six large FAQ cards as shown in the PDF. */
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .faq-grid {
     width: 1080px !important;
     gap: 15px 38px !important;
@@ -3956,7 +3975,7 @@ body.mode-transition-in > main > :nth-child(even) {
     padding-top: 4px;
   }
 }
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .faq details {
     min-height: 72px;
   }
@@ -4187,7 +4206,7 @@ body.mode-transition-in > main > :nth-child(even) {
   object-fit: contain !important;
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .pricing:before {
     top: 88px;
     left: 6px;
@@ -4204,7 +4223,7 @@ body.mode-transition-in > main > :nth-child(even) {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .pricing {
     margin: 65px auto;
   }
@@ -4529,7 +4548,7 @@ body.mode-transition-in > main > :nth-child(even) {
   background: #fff0fa;
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .exam-display {
     order: 4;
   }
@@ -4543,7 +4562,7 @@ body.mode-transition-in > main > :nth-child(even) {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .exam-display {
     display: none;
   }
@@ -4571,7 +4590,7 @@ img {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .shell {
     width: min(980px, calc(100% - 48px));
     margin-left: auto;
@@ -4645,7 +4664,7 @@ img {
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   body {
     overflow-x: hidden;
   }
@@ -5378,7 +5397,7 @@ img {
   left: -14px;
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .about-photo > div > img {
     left: -16px;
   }
@@ -5410,13 +5429,13 @@ body > main {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   body > main {
     padding-top: 64px;
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   body > .header {
     min-height: 72px;
   }
@@ -5556,7 +5575,7 @@ body.exam-guide-active .hero-copy h1::before,
 body.exam-guide-closing .hero-copy h1::before {
   opacity: 0;
 }
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .hero-choice-panel .choice-switch {
     min-width: 215px;
   }
@@ -5605,7 +5624,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
 }
 
 /* Compact tablet layout: the desktop artboard is too dense below 1100 px. */
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .shell {
     width: min(940px, calc(100% - 48px));
   }
@@ -5946,19 +5965,8 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
-/* Keep the price marker attached to the card on wider mobile screens. */
-@media (min-width: 571px) and (max-width: 800px) {
-  .price-bubble {
-    position: absolute;
-    z-index: 1;
-    top: -13px;
-    right: -20px;
-    margin: 0;
-  }
-}
-
 /* РќР° СѓР·РєРёС… СЌРєСЂР°РЅР°С… РєРѕРЅС‚Р°РєС‚С‹ РёРґСѓС‚ РѕС‚РґРµР»СЊРЅС‹Рј Р±Р»РѕРєРѕРј СЃСЂР°Р·Сѓ РїРѕРґ РєРѕРЅСЃСѓР»СЊС‚Р°С†РёРµР№. */
-@media (max-width: 800px) and (min-width: 350px) {
+@media (max-width: 700px) and (min-width: 350px) {
   #footer .footer-inner {
     grid-template-columns: 1fr !important;
     gap: 28px !important;
@@ -5972,7 +5980,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   #footer .footer-inner {
     display: flex !important;
     flex-direction: row !important;
@@ -6001,7 +6009,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
 }
 
 /* Footer: consultation, menu and contacts are three compact columns. */
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   #footer .footer-inner {
     display: flex !important;
     gap: 32px !important;
@@ -6037,7 +6045,7 @@ body.subject-to-chemistry .hero-choice-panel .choice-switch__option[aria-pressed
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   #footer .footer-contacts,
   #footer .footer-contact-column {
     display: block !important;
@@ -6081,13 +6089,13 @@ body main {
   padding-top: 64px;
 }
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   body main {
     padding-top: 74px;
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   body .header {
     min-height: 72px;
   }
@@ -6223,18 +6231,34 @@ body main {
   text-decoration: none !important;
 }
 
+/* On wider screens the whole page, including its fixed header, stays on one
+   centered 450px artboard. The viewport only reveals growing white margins. */
+@media (min-width: 701px) and (max-width: 999px) {
+  .page > .header {
+    left: 50% !important;
+    right: auto !important;
+    width: 550px !important;
+    max-width: 550px !important;
+    transform: translateX(-50%) !important;
+  }
+
+  .page .side-nav {
+    display: none !important;
+  }
+}
+
 /* Add 20px of breathing room above the footer at every viewport size. */
 #footer {
   padding-top: 92px !important;
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   #footer {
     padding-top: 84px !important;
   }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   #footer {
     padding-top: 76px !important;
   }
@@ -6246,7 +6270,7 @@ body main {
   }
 }
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   #footer .footer-inner {
     grid-template-columns: minmax(240px, 280px) minmax(0, 1fr) !important;
   }
@@ -6300,7 +6324,7 @@ body main {
   background: transparent !important;
 }
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   #footer .footer-inner {
     display: flex !important;
     align-items: flex-start !important;
@@ -6325,7 +6349,7 @@ body main {
 }
 
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   #footer .footer-inner {
     grid-template-columns: minmax(240px, 280px) minmax(180px, 1fr) minmax(180px, 1fr) !important;
   }
@@ -6377,7 +6401,7 @@ body main {
   filter: drop-shadow(0 12px 12px rgba(0, 0, 0, 0.16));
 }
 
-@media (min-width: 801px) {
+@media (min-width: 701px) {
   .chemistry-page .hero { height: 690px; }
   .chemistry-page .hero-person {
     right: 62px;
@@ -6408,7 +6432,7 @@ body main {
   }
 }
 
-@media (min-width: 801px) and (max-width: 1099px) {
+@media (min-width: 701px) and (max-width: 1099px) {
   .chemistry-page .hero-person { width: 340px; height: 425px; }
   .chemistry-page .pink-disc { width: 320px; height: 320px; right: 8px; }
   .chemistry-page .pink-disc .hero-portrait {
@@ -6424,7 +6448,7 @@ body main {
   .chemistry-page .pink-disc .hero-portrait { width: 345px; height: 490px; }
 }
 
-@media (max-width: 800px) {
+@media (max-width: 700px) {
   .chemistry-page .hero { height: auto; min-height: 780px; padding-top: 42px; }
   .chemistry-page .hero-copy > p:not(.eyebrow) { margin-bottom: 28px; }
   .chemistry-page .hero-person { position: relative; right: auto; margin: 35px auto 0; width: 100%; height: 330px; }
