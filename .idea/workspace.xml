@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 22 commit" />
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 23 commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -389,7 +389,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798058454319</updated>
     </task>
-    <option name="localTasksCounter" value="33" />
+    <task id="LOCAL-00033" summary="banner 23 commit">
+      <option name="closed" value="true" />
+      <created>1798060650616</created>
+      <option name="number" value="00033" />
+      <option name="presentableId" value="LOCAL-00033" />
+      <option name="project" value="LOCAL" />
+      <updated>1798060650616</updated>
+    </task>
+    <option name="localTasksCounter" value="34" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -419,7 +427,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
     <MESSAGE value="DOCS 2 commit" />
     <MESSAGE value="DOCS 3 commit" />
     <MESSAGE value="PRAVKI 8 commit" />
@@ -444,6 +451,7 @@
     <MESSAGE value="banner 15 commit" />
     <MESSAGE value="banner 16 commit" />
     <MESSAGE value="banner 22 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 22 commit" />
+    <MESSAGE value="banner 23 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 23 commit" />
   </component>
 </project>

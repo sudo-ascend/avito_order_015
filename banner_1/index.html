@@ -61,26 +61,29 @@
       --paper: #fff;
     }
     * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; min-height: 100%; }
     body {
       margin: 0;
+      min-height: 700px;
       background: #f2f2f2;
       color: var(--ink);
       font-family: Manrope, Arial, sans-serif;
       letter-spacing: -.025em;
       -webkit-font-smoothing: antialiased;
-      overflow: hidden;
+      overflow-x: hidden;
+      overflow-y: auto;
     }
     .banner-viewport {
       width: 100%;
       height: 100vh;
       height: 100dvh;
+      min-height: 700px;
       display: flex;
       align-items: center;
       justify-content: center;
       box-sizing: border-box;
       padding-inline: clamp(0px, calc(10vw - 45px), 160px);
-      overflow: hidden;
+      overflow: visible;
     }
     .page-frame {
       display: block;
@@ -96,6 +99,7 @@
       container-type: inline-size;
       width: 895px;
       margin: 0;
+      min-height: 700px;
       padding: 48px 64px 90px;
       background: var(--paper);
       overflow: hidden;
@@ -564,7 +568,7 @@
     }
     /* Desktop: full-width title and price, then a two-column lower section. */
     @media (min-width: 701px) {
-      body { background: var(--paper); overflow: hidden; }
+      body { background: var(--paper); overflow-x: hidden; overflow-y: auto; }
       .page { overflow: visible; }
       .corner-star {
         display: block;
@@ -589,14 +593,14 @@
       }
       .banner-viewport { padding: 0; align-items: stretch; justify-content: stretch; }
       .page {
-        width: 100%; height: 100vh; height: 100dvh; min-height: 0;
+        width: 100%; height: max(100vh, 700px); height: max(100dvh, 700px); min-height: 700px;
         padding: clamp(26px, 4vh, 56px) clamp(30px, 5vw, 84px) clamp(36px, 5vh, 70px);
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
         grid-template-rows: auto minmax(145px, 22vh) minmax(0, 1fr);
         row-gap: clamp(8px, 1.2vh, 16px);
         column-gap: clamp(22px, 3vw, 54px);
-        overflow: hidden; transform: none;
+        overflow: visible; transform: none;
       }
       .headline { grid-column: 1 / -1; grid-row: 1; margin: 0; text-align: center; font-size: clamp(38px, 4.8vw, 78px); line-height: 1.08; }
       .headline span { display: inline; margin-top: 0; margin-left: .3em; font-size: 1em; }
@@ -639,8 +643,9 @@
       .page {
         position: relative;
         width: min(1200px, calc(100vw - 48px));
-        height: 100vh;
-        height: 100dvh;
+        height: max(100vh, 700px);
+        height: max(100dvh, 700px);
+        min-height: 700px;
         aspect-ratio: 1672 / 941;
         grid-template-rows: 10% 17% minmax(0, 1fr);
         row-gap: 3%;
@@ -736,14 +741,15 @@
       }
       .page {
         width: 100%;
-        height: 100vh;
-        height: 100dvh;
+        height: max(100vh, 700px);
+        height: max(100dvh, 700px);
+        min-height: 700px;
         margin: 0;
         padding: 2.5vh 5vw calc(2.5vh + 10px);
         display: grid;
         grid-template-rows: auto minmax(0, 54vh) minmax(0, 1fr);
         gap: clamp(5px, 1.2vh, 10px);
-        overflow: hidden;
+        overflow: visible;
         transform: none;
       }
       .headline {
