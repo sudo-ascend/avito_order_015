@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   /* Central color palette: use these tokens instead of literal colors. */
   --color-black: #000;
   --color-accessibility-link: #0000ee;
@@ -6166,7 +6166,7 @@ body main {
 }
 
 #footer .consultation .consultation-social-block .footer-socials .max {
-  background-image: url("https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v5.webp") !important;
+  background-image: url("https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v6.webp") !important;
 }
 
 #footer .consultation .consultation-social-block .footer-socials img {
