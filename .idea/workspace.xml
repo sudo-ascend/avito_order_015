@@ -4,15 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 14 commit">
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 15 commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian-overrides-v5.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-overrides-v5.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian-overrides-v6.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-overrides-v6.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian-v5.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-v5.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/russian-v6.css" beforeDir="false" afterPath="$PROJECT_DIR$/russian-v6.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles-v5.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles-v5.css" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles-v6.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles-v6.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -365,7 +359,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798049164328</updated>
     </task>
-    <option name="localTasksCounter" value="29" />
+    <task id="LOCAL-00029" summary="banner 15 commit">
+      <option name="closed" value="true" />
+      <created>1798052091560</created>
+      <option name="number" value="00029" />
+      <option name="presentableId" value="LOCAL-00029" />
+      <option name="project" value="LOCAL" />
+      <updated>1798052091560</updated>
+    </task>
+    <option name="localTasksCounter" value="30" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -395,7 +397,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="PRAVKI 1 commit" />
     <MESSAGE value="PRAVKI 5 cash fix commit" />
     <MESSAGE value="PRAVKI 6 href+logo fix commit" />
     <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
@@ -420,6 +421,7 @@
     <MESSAGE value="banner 12 commit" />
     <MESSAGE value="banner 13 commit" />
     <MESSAGE value="banner 14 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 14 commit" />
+    <MESSAGE value="banner 15 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 15 commit" />
   </component>
 </project>

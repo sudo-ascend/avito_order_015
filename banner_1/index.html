@@ -846,6 +846,14 @@
       .contact-detail { font-size: .68em; }
       .contact img { width: clamp(28px, 8vw, 40px); height: clamp(28px, 8vw, 40px); }
     }
+    @media (min-height: 551px) and (min-width: 450px) and (max-width: 700px) {
+      .intro-group .price-photo img {
+        width: auto;
+        height: clamp(410px, calc(133.333vw), 333.33px);
+        max-height: none;
+        object-position: right bottom;
+      }
+    }
     @media (max-width: 379px) {
       .facts li { font-size: clamp(10px, 3vw, 14px); }
       .trial-section p { font-size: clamp(10px, 3vw, 14px); }
