@@ -1062,6 +1062,45 @@
       .price-card .price-note { font-size: clamp(9px, 2.65vw, 12px) !important; }
       .price-card .price-label, .price-card .price-note { font-weight: 400 !important; }
     }
+
+    /* Small screens: preserve readable block sizes instead of compressing
+       every grid row into the viewport. The page grows naturally and the
+       document itself becomes vertically scrollable below 700px viewport
+       height. */
+    @media (max-width: 700px) {
+      .banner-viewport {
+        height: auto;
+        min-height: 700px;
+        align-items: flex-start;
+      }
+      .page {
+        height: auto;
+        min-height: 700px;
+        grid-template-rows: auto auto auto;
+        align-content: start;
+      }
+      .headline { min-height: 60px; }
+      .intro-group {
+        height: auto;
+        min-height: 420px;
+        grid-template-rows: minmax(300px, auto) minmax(110px, auto);
+      }
+      .intro-group .about-card { min-height: 300px; }
+      .intro-group .price-card { min-height: 110px; }
+      .intro-group .price-photo { min-height: 300px; }
+      .trial-section {
+        min-height: 170px !important;
+        height: auto !important;
+      }
+      .trial-section > .contacts {
+        min-height: 150px !important;
+        height: auto !important;
+      }
+      .trial-section > .contacts .contact {
+        min-height: 68px !important;
+        height: 68px !important;
+      }
+    }
     .trial-comment p { font-size: 22px !important; }
     .trial-comment p { color: #fff !important; text-align: left !important; }
     .trial-comment { padding-inline: clamp(24px, 4vw, 48px) !important; }
