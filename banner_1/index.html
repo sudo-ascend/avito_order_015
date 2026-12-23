@@ -5,6 +5,51 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#970D0D">
   <title>Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна</title>
+  <!-- Preview settings: change previewImage/title/description for this banner. -->
+  <script>
+    window.PREVIEW_CONFIG = {
+      siteUrl: 'https://cation-school.online',
+      title: 'Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна',
+      description: 'Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.',
+      previewImage: 'og-preview.png',
+      imageDirectory: '/banner_1/assets/'
+    };
+  </script>
+  <link rel="canonical" href="https://cation-school.online/banner_v1">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cation-school.online/banner_v1">
+  <meta property="og:title" content="Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна">
+  <meta property="og:description" content="Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.">
+  <meta property="og:image" content="https://cation-school.online/banner_1/assets/og-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Алиса Дмитриевна — преподаватель русского языка">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна">
+  <meta name="twitter:description" content="Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.">
+  <meta name="twitter:image" content="https://cation-school.online/banner_1/assets/og-preview.png">
+  <script>
+    // Also applies settings in a browser; static tags above are crawler-safe.
+    (() => {
+      const config = window.PREVIEW_CONFIG;
+      const absoluteUrl = (value) => {
+        if (!value) value = 'og-preview.png';
+        if (/^https?:\/\//i.test(value)) return value;
+        const path = value.includes('/') ? value : `${config.imageDirectory}${value}`;
+        return new URL(path, `${config.siteUrl}/`).href;
+      };
+      const image = absoluteUrl(config.previewImage);
+      document.title = config.title;
+      const set = (selector, value) => { const node = document.querySelector(selector); if (node) node.setAttribute('content', value); };
+      set('meta[property="og:title"]', config.title);
+      set('meta[property="og:description"]', config.description);
+      set('meta[property="og:image"]', image);
+      set('meta[name="twitter:title"]', config.title);
+      set('meta[name="twitter:description"]', config.description);
+      set('meta[name="twitter:image"]', image);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
