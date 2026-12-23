@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 16 commit">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
-    </list>
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 22 commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -22,6 +19,7 @@
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RESET_MODE" value="HARD" />
   </component>
   <component name="GitHubPullRequestSearchHistory">{
   &quot;lastFilter&quot;: {
@@ -375,7 +373,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798055904741</updated>
     </task>
-    <option name="localTasksCounter" value="31" />
+    <task id="LOCAL-00031" summary="banner 22 commit">
+      <option name="closed" value="true" />
+      <created>1798058085309</created>
+      <option name="number" value="00031" />
+      <option name="presentableId" value="LOCAL-00031" />
+      <option name="project" value="LOCAL" />
+      <updated>1798058085309</updated>
+    </task>
+    <option name="localTasksCounter" value="32" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -392,7 +398,7 @@
                   <entry key="branch">
                     <value>
                       <list>
-                        <option value="main" />
+                        <option value="origin/main" />
                       </list>
                     </value>
                   </entry>
@@ -405,7 +411,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="PRAVKI 6 href+logo fix commit" />
     <MESSAGE value="DOCS 1 (slabovidyshie) commit" />
     <MESSAGE value="DOCS 2 commit" />
     <MESSAGE value="DOCS 3 commit" />
@@ -430,6 +435,7 @@
     <MESSAGE value="banner 14 commit" />
     <MESSAGE value="banner 15 commit" />
     <MESSAGE value="banner 16 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 16 commit" />
+    <MESSAGE value="banner 22 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 22 commit" />
   </component>
 </project>
