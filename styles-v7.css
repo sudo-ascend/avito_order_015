@@ -6247,6 +6247,33 @@ body main {
   }
 }
 
+/* Keep only a minimal horizontal gutter on tablet-sized screens. */
+@media (min-width: 700px) and (max-width: 1100px) {
+  .page {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0 !important;
+  }
+
+  .page .shell,
+  .page .footer-inner {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .page > .header {
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+    transform: none !important;
+  }
+}
+
 /* Add 20px of breathing room above the footer at every viewport size. */
 #footer {
   padding-top: 92px !important;
