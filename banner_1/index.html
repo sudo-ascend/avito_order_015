@@ -11,7 +11,7 @@
       siteUrl: 'https://cation-school.online',
       title: 'Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна',
       description: 'Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.',
-      previewImage: 'og-preview.png',
+      previewImage: 'https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.png',
       imageDirectory: '/banner_1/assets/'
     };
   </script>
@@ -20,7 +20,7 @@
   <meta property="og:url" content="https://cation-school.online/banner_v1">
   <meta property="og:title" content="Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна">
   <meta property="og:description" content="Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.">
-  <meta property="og:image" content="https://cation-school.online/banner_1/assets/og-preview.png">
+  <meta property="og:image" content="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
@@ -28,13 +28,13 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна">
   <meta name="twitter:description" content="Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.">
-  <meta name="twitter:image" content="https://cation-school.online/banner_1/assets/og-preview.png">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.png">
   <script>
     // Also applies settings in a browser; static tags above are crawler-safe.
     (() => {
       const config = window.PREVIEW_CONFIG;
       const absoluteUrl = (value) => {
-        if (!value) value = 'og-preview.png';
+        if (!value) value = 'teacher-preview.png';
         if (/^https?:\/\//i.test(value)) return value;
         const path = value.includes('/') ? value : `${config.imageDirectory}${value}`;
         return new URL(path, `${config.siteUrl}/`).href;
