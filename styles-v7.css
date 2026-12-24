@@ -4554,7 +4554,7 @@ body.mode-transition-in > main > :nth-child(even) {
   }
 }
 
-@media (min-width: 1101px) {
+@media (min-width: 1100px) {
   .exam-display {
     min-width: 0;
     min-height: 37px;
@@ -4578,15 +4578,26 @@ img {
   max-width: 100%;
 }
 
-@media (min-width: 1100px) and (max-width: 1359px) {
+/* Keep the desktop artboard fixed once it reaches its 1100px breakpoint.
+   A fluid 1100-1359px range made text widths (and therefore line breaks)
+   change as the viewport grew, then jump back at 1360px. */
+@media (min-width: 1100px) {
   .shell {
-    width: min(1180px, calc(100% - 48px));
+    width: 1080px;
     margin-left: auto;
     margin-right: auto;
   }
 
   .hero-person {
     right: 0;
+  }
+}
+
+/* The desktop hero title is intentionally a single line at every width
+   where the fixed desktop artboard is used. */
+@media (min-width: 1100px) {
+  .hero h1 {
+    white-space: nowrap;
   }
 }
 

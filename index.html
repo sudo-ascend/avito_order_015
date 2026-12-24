@@ -206,6 +206,20 @@
     html, body, #allrecords, .t-records, .t-rec, .t123, .t-container_100, .t-width_100 {
       background: #fff !important;
     }
+    /* Keep the hero heading on one line on the fixed desktop artboard,
+       including when an older cached stylesheet is still present. */
+    @media screen and (min-width: 1100px) {
+      .hero h1 {
+        white-space: nowrap !important;
+      }
+      .hero h1 br {
+        display: none !important;
+      }
+      .shell {
+        width: 1080px !important;
+        max-width: 1080px !important;
+      }
+    }
   </style>
 </head>
 
@@ -471,7 +485,7 @@
                         </div>
                         <div class="exam-guide-tooltip" role="status" hidden>Выберите предмет<br>ползунком</div>
                       </div>
-                      <h1>Подготовка к <span data-hero-exam>ЕГЭ</span><br>по химии 2027</h1>
+                      <h1>Подготовка к <span data-hero-exam>ЕГЭ</span> по химии 2027</h1>
                       <p>С полного нуля выстроим сильную<br>логическую базу по химии</p> <a
                         class="pink-btn" href="#exams">Смотреть цены</a> <a class="hero-video"
                         href="#process"> <img
@@ -816,7 +830,7 @@
                         </div>
                         <div class="exam-guide-tooltip" role="status" hidden>Выберите предмет<br>ползунком</div>
                       </div>
-                      <h1>Подготовка к <span data-hero-exam>ЕГЭ</span><br>по русскому 2027</h1>
+                      <h1>Подготовка к <span data-hero-exam>ЕГЭ</span> по русскому 2027</h1>
                       <p data-russian-hero-description>С нуля выстроим сильную<br>базу по русскому
                         языку</p> <a class="pink-btn" href="#exams">Смотреть цены</a> <a
                         class="hero-video" href="#process"><img
