@@ -1363,6 +1363,38 @@
         top: clamp(-86px, -5.4cqw, -50px);
       }
     }
+
+    /* Prevent the teacher photo from exceeding its image container at any size. */
+    .price-photo img {
+      max-height: 450px !important;
+    }
+
+    @media (max-width: 700px) {
+      .intro-group .price-photo {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        right: auto;
+        width: calc(100% - 10vw);
+        height: auto;
+        transform: translateX(-50%);
+      }
+    }
+
+    @media (min-width: 701px) {
+      .intro-group .price-photo {
+        align-self: end;
+        height: 100% !important;
+        display: flex;
+        align-items: flex-end;
+        justify-content: flex-end;
+      }
+      .intro-group .price-photo img {
+        margin-top: auto;
+        margin-left: auto;
+      }
+    }
   </style>
 </head>
 <body>
