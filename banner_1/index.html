@@ -237,6 +237,7 @@
     }
     .price-card {
       min-height: 195px;
+      max-height: 200px;
       margin-top: 28px;
       border: 1px solid #090909;
       border-radius: 34px;
@@ -1104,10 +1105,10 @@
       .intro-group {
         height: 100%;
         min-height: 320px;
-        grid-template-rows: minmax(95px, 400px) minmax(90px, 100px);
+        grid-template-rows: minmax(95px, 400px) minmax(90px, 1fr);
       }
       .intro-group .about-card { min-height: 95px; max-height: 400px; }
-      .intro-group .price-card { min-height: 90px; max-height: 100px; }
+      .intro-group .price-card { min-height: 90px; max-height: 200px; }
       .intro-group .price-photo { min-height: 220px; }
       .intro-group .about-card {
         height: auto !important;
@@ -1118,7 +1119,7 @@
       .trial-section {
         min-height: 60px !important;
         height: 100% !important;
-        max-height: 200px !important;
+        max-height: 300px !important;
         align-self: start;
       }
       .trial-section > .contacts {
@@ -1380,6 +1381,37 @@
         margin-left: auto;
       }
     }
+
+    /* Keep the feather in its own flex column so it never covers price text. */
+    .price-card {
+      gap: clamp(4px, .7vw, 10px);
+    }
+    .price-card .price-copy {
+      flex: 1 1 0;
+      width: auto;
+      max-width: none;
+      min-width: 0;
+    }
+    .price-card .price-decoration {
+      flex: 0 0 clamp(76px, calc(12vw + 10px), 140px);
+      align-self: stretch;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .price-card .price-decoration .quill {
+      position: static !important;
+      display: block;
+      width: calc(100% - 10px);
+      height: auto;
+      max-height: 100%;
+      object-fit: contain;
+      transform: translateX(10px) rotate(4deg) !important;
+    }
+    @media (max-width: 325px) {
+      .price-card .price-decoration { display: none; }
+    }
   </style>
 </head>
 <body>
@@ -1403,8 +1435,11 @@
 
     <section class="price-card" aria-label="Стоимость занятий">
       <div class="price-copy">
-        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽<img class="quill" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/feather-inkwell.png" alt="" aria-hidden="true"></span></div></div>
+        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽</span></div></div>
         <div class="price-note">Подберу формат занятий<br>под любой бюджет</div>
+      </div>
+      <div class="price-decoration" aria-hidden="true">
+        <img class="quill" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/feather-inkwell.png" alt="">
       </div>
     </section>
     <div class="price-photo">
