@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 25 commit">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
-    </list>
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 27 commit" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -43,18 +40,18 @@
       <entry key="S2" value="1.0" />
       <entry key="S5" value="1.0" />
       <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000865254632" />
-      <entry key="S60" value="1.0002941521088948" />
-      <entry key="M2" value="1.0171508635427882" />
-      <entry key="M5" value="1.1974583347760026" />
-      <entry key="M10" value="1.55232970321146" />
-      <entry key="M15" value="2.1430547722126607" />
-      <entry key="M30" value="4.662742943034402" />
-      <entry key="H1" value="8.467690736512246" />
-      <entry key="H2" value="11.87969837237673" />
-      <entry key="H4" value="14.18039799254497" />
-      <entry key="D1" value="16.489315603843416" />
-      <entry key="W1" value="16.925979165452503" />
+      <entry key="S30" value="1.0000005754790189" />
+      <entry key="S60" value="1.0007586033632578" />
+      <entry key="M2" value="1.027548220504618" />
+      <entry key="M5" value="1.2470261210501359" />
+      <entry key="M10" value="1.6246304178433704" />
+      <entry key="M15" value="2.044456087159709" />
+      <entry key="M30" value="3.863519528610469" />
+      <entry key="H1" value="7.53792324531343" />
+      <entry key="H2" value="11.646466852356335" />
+      <entry key="H4" value="14.787145151974444" />
+      <entry key="D1" value="18.208776913523067" />
+      <entry key="W1" value="18.88456577320114" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -76,23 +73,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.9794202975869268" />
-      <entry key="MS500" value="0.9958497530944581" />
-      <entry key="S2" value="0.998960819551523" />
-      <entry key="S5" value="0.9995841981612189" />
-      <entry key="S10" value="0.9997920774647191" />
-      <entry key="S30" value="0.9999307742036195" />
-      <entry key="S60" value="1.0002594851560676" />
-      <entry key="M2" value="1.017133237814139" />
-      <entry key="M5" value="1.19745000258156" />
-      <entry key="M10" value="1.55232214403893" />
-      <entry key="M15" value="2.1430423352225105" />
-      <entry key="M30" value="4.662718248490944" />
-      <entry key="H1" value="8.467663907710396" />
-      <entry key="H2" value="11.87967840433998" />
-      <entry key="H4" value="14.180385791903463" />
-      <entry key="D1" value="16.4893131990539" />
-      <entry key="W1" value="16.925978811870905" />
+      <entry key="MS100" value="0.9726549474122855" />
+      <entry key="MS500" value="0.9944701686732144" />
+      <entry key="S2" value="0.9986146661010289" />
+      <entry key="S5" value="0.9994456359721023" />
+      <entry key="S10" value="0.9997227795604651" />
+      <entry key="S30" value="0.999908160072323" />
+      <entry key="S60" value="1.000712359564769" />
+      <entry key="M2" value="1.0275244794053944" />
+      <entry key="M5" value="1.2470146174655836" />
+      <entry key="M10" value="1.6246228763915336" />
+      <entry key="M15" value="2.0444486317040043" />
+      <entry key="M30" value="3.863505778683503" />
+      <entry key="H1" value="7.537903888158688" />
+      <entry key="H2" value="11.646449792594499" />
+      <entry key="H4" value="14.787133745294222" />
+      <entry key="D1" value="18.20877448490074" />
+      <entry key="W1" value="18.884565411304425" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -464,7 +461,23 @@
       <option name="project" value="LOCAL" />
       <updated>1798157482965</updated>
     </task>
-    <option name="localTasksCounter" value="42" />
+    <task id="LOCAL-00042" summary="banner 26 commit">
+      <option name="closed" value="true" />
+      <created>1798158962418</created>
+      <option name="number" value="00042" />
+      <option name="presentableId" value="LOCAL-00042" />
+      <option name="project" value="LOCAL" />
+      <updated>1798158962418</updated>
+    </task>
+    <task id="LOCAL-00043" summary="banner 27 commit">
+      <option name="closed" value="true" />
+      <created>1798159583383</created>
+      <option name="number" value="00043" />
+      <option name="presentableId" value="LOCAL-00043" />
+      <option name="project" value="LOCAL" />
+      <updated>1798159583383</updated>
+    </task>
+    <option name="localTasksCounter" value="44" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -513,12 +526,12 @@
     <MESSAGE value="banner 15 commit" />
     <MESSAGE value="banner 16 commit" />
     <MESSAGE value="banner 22 commit" />
-    <MESSAGE value="banner 26 commit" />
-    <MESSAGE value="banner 27 commit" />
     <MESSAGE value="banner 28 commit" />
     <MESSAGE value="banner 23 commit" />
     <MESSAGE value="banner 24 commit" />
     <MESSAGE value="banner 25 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 25 commit" />
+    <MESSAGE value="banner 26 commit" />
+    <MESSAGE value="banner 27 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 27 commit" />
   </component>
 </project>
