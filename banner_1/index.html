@@ -1382,36 +1382,17 @@
       }
     }
 
-    /* Keep the feather in its own flex column so it never covers price text. */
-    .price-card {
-      gap: clamp(4px, .7vw, 10px);
+    @media (min-width: 1001px) {
+      .price-card .quill {
+        right: -68px;
+      }
     }
-    .price-card .price-copy {
-      flex: 1 1 0;
-      width: auto;
-      max-width: none;
-      min-width: 0;
+    @media (min-width: 1251px) {
+      .price-card .quill {
+        right: -103px;
+      }
     }
-    .price-card .price-decoration {
-      flex: 0 0 clamp(76px, calc(12vw + 10px), 140px);
-      align-self: stretch;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      pointer-events: none;
-    }
-    .price-card .price-decoration .quill {
-      position: static !important;
-      display: block;
-      width: calc(100% - 10px);
-      height: auto;
-      max-height: 100%;
-      object-fit: contain;
-      transform: translateX(10px) rotate(4deg) !important;
-    }
-    @media (max-width: 325px) {
-      .price-card .price-decoration { display: none; }
-    }
+
   </style>
 </head>
 <body>
@@ -1435,11 +1416,8 @@
 
     <section class="price-card" aria-label="Стоимость занятий">
       <div class="price-copy">
-        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽</span></div></div>
+        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽<img class="quill" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/feather-inkwell.png" alt="" aria-hidden="true"></span></div></div>
         <div class="price-note">Подберу формат занятий<br>под любой бюджет</div>
-      </div>
-      <div class="price-decoration" aria-hidden="true">
-        <img class="quill" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/feather-inkwell.png" alt="">
       </div>
     </section>
     <div class="price-photo">
