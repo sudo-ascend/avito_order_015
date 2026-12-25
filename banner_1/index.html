@@ -1100,7 +1100,7 @@
         align-content: stretch;
         overflow: hidden;
       }
-      .headline { min-height: 50px; }
+      .headline { min-height: 60px; }
       .intro-group {
         height: 100%;
         min-height: 320px;
@@ -1364,25 +1364,10 @@
       }
     }
 
-    /* Prevent the teacher photo from exceeding its image container at any size. */
-    .price-photo img {
-      max-height: 450px !important;
-    }
-
-    @media (max-width: 700px) {
-      .intro-group .price-photo {
-        position: absolute;
-        top: 0;
-        bottom: 0;
-        left: 50%;
-        right: auto;
-        width: calc(100% - 10vw);
-        height: auto;
-        transform: translateX(-50%);
-      }
-    }
-
     @media (min-width: 701px) {
+      .price-photo img {
+        max-height: 450px !important;
+      }
       .intro-group .price-photo {
         align-self: end;
         height: 100% !important;
