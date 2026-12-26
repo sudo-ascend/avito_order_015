@@ -6329,7 +6329,7 @@ body main {
 
 /* Add 20px of breathing room above the footer at every viewport size. */
 #footer {
-  padding-top: 102px !important;
+  padding-top: 112px !important;
 }
 
 @media (min-width: 701px) and (max-width: 1099px) {
