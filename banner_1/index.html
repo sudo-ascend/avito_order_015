@@ -11,7 +11,7 @@
       siteUrl: 'https://cation-school.online',
       title: 'Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна',
       description: 'Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.',
-      previewImage: 'https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.png',
+      previewImage: 'https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.webp',
       imageDirectory: '/banner_1/assets/'
     };
   </script>
@@ -20,21 +20,21 @@
   <meta property="og:url" content="https://cation-school.online/banner_v1">
   <meta property="og:title" content="Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна">
   <meta property="og:description" content="Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.">
-  <meta property="og:image" content="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.png">
+  <meta property="og:image" content="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.webp">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:type" content="image/webp">
   <meta property="og:image:alt" content="Алиса Дмитриевна — преподаватель русского языка">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Подготовка к ЕГЭ по русскому языку — Алиса Дмитриевна">
   <meta name="twitter:description" content="Индивидуальные занятия по русскому языку с Алисой Дмитриевной. Бесплатный пробный урок.">
-  <meta name="twitter:image" content="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.png">
+  <meta name="twitter:image" content="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-preview.webp">
   <script>
     // Also applies settings in a browser; static tags above are crawler-safe.
     (() => {
       const config = window.PREVIEW_CONFIG;
       const absoluteUrl = (value) => {
-        if (!value) value = 'teacher-preview.png';
+        if (!value) value = 'teacher-preview.webp';
         if (/^https?:\/\//i.test(value)) return value;
         const path = value.includes('/') ? value : `${config.imageDirectory}${value}`;
         return new URL(path, `${config.siteUrl}/`).href;
@@ -1426,20 +1426,6 @@
         padding: 1.7vh 0 1vh 4vw;
       }
     }
-    @media (max-width: 700px) and (max-height: 740px) {
-      /* Keep the teacher photo bottom-aligned with the about card row. */
-      .intro-group .price-photo {
-        top: 0;
-        bottom: auto;
-      }
-      .intro-group .price-photo img {
-        width: auto !important;
-        height: 100% !important;
-        max-height: none !important;
-        object-position: right bottom;
-        transform: translateY(clamp(16px, 4vh, 28px));
-      }
-    }
     @media (min-width: 701px) {
       .about-card {
         overflow: hidden;
@@ -1467,17 +1453,24 @@
       }
     }
 
+    /* Keep the facts list compact on short viewports. */
+    @media (max-height: 699px) {
+      .facts li { font-size: clamp(12px, 1.2vw, 16px) !important; }
+    }
+    @media (max-width: 700px) and (max-height: 699px) {
+      .facts li { font-size: clamp(10px, 2.7vw, 13px) !important; }
+    }
   </style>
 </head>
 <body>
   <div class="banner-viewport">
   <main class="page">
-    <img class="corner-star" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/star.png" alt="" aria-hidden="true">
+    <img class="corner-star" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/star.webp" alt="" aria-hidden="true">
     <h1 class="headline">Подготовка к ЕГЭ<span>по русскому языку</span></h1>
 
     <div class="intro-group">
     <section class="about-card" aria-label="Информация о преподавателе">
-      <img class="decor-star" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/star.png" alt="" aria-hidden="true">
+      <img class="decor-star" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/star.webp" alt="" aria-hidden="true">
       <div class="about-copy">
         <h2 class="teacher-name">Алиса<br>Дмитриевна</h2>
         <ul class="facts">
@@ -1488,13 +1481,13 @@
         </ul>
       </div>
       <div class="price-photo">
-        <img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-cutout-new.png" alt="Алиса Дмитриевна, преподаватель русского языка">
+        <img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-cutout.webp" alt="Алиса Дмитриевна, преподаватель русского языка">
       </div>
     </section>
 
     <section class="price-card" aria-label="Стоимость занятий">
       <div class="price-copy">
-        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽<img class="quill" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/feather-inkwell.png" alt="" aria-hidden="true"></span></div></div>
+        <div class="price-value"><div class="price-main"><span class="price-label">Стоимость занятия</span><span class="price-amount">от 600 ₽<img class="quill" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/feather-inkwell.webp" alt="" aria-hidden="true"></span></div></div>
         <div class="price-note">Подберу формат занятий<br>под любой бюджет</div>
       </div>
     </section>
@@ -1502,15 +1495,15 @@
 
     <div class="right-column">
     <section class="trial-section" aria-label="Бесплатный пробный урок">
-      <img class="corner-arrow" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/zigzag-arrow.png" alt="" aria-hidden="true">
+      <img class="corner-arrow" src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/zigzag-arrow.webp" alt="" aria-hidden="true">
       <div class="trial-heading"><h2>Попробуйте бесплатно</h2></div>
       <div class="trial-comment"><p>Покажу, как проходят занятия, и разберём тему ЕГЭ!</p></div>
     <nav class="contacts" aria-label="Связаться с преподавателем">
       <a class="contact" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener">
-        <span class="contact-heading"><span class="contact-main"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/max-icon.png" alt=""><span class="contact-title">Написать в MAX</span></span><span class="contact-detail">+7 930 301 85 00</span></span>
+        <span class="contact-heading"><span class="contact-main"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/max-icon.webp" alt=""><span class="contact-title">Написать в MAX</span></span><span class="contact-detail">+7 930 301 85 00</span></span>
       </a>
       <a class="contact" href="https://t.me/AlisaProstoTeacher" target="_blank" rel="noopener">
-        <span class="contact-heading"><span class="contact-main"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/telegram-icon.png" alt=""><span class="contact-title">Написать в Telegram</span></span><span class="contact-detail">@AlisaProstoTeacher</span></span>
+        <span class="contact-heading"><span class="contact-main"><img src="https://github.com/sudo-ascend/avito_order_015/raw/refs/heads/main/banner_1/assets/telegram-icon.webp" alt=""><span class="contact-title">Написать в Telegram</span></span><span class="contact-detail">@AlisaProstoTeacher</span></span>
       </a>
     </nav>
     </section>
@@ -1549,15 +1542,6 @@
         } else {
           page.style.removeProperty('width');
           page.style.removeProperty('flex');
-        }
-        if (aboutCard && introGroup && pricePhoto && window.matchMedia('(max-width: 700px) and (max-height: 740px)').matches) {
-          const cardRect = aboutCard.getBoundingClientRect();
-          const groupRect = introGroup.getBoundingClientRect();
-          pricePhoto.style.top = `${cardRect.top - groupRect.top}px`;
-          pricePhoto.style.height = `${cardRect.height}px`;
-        } else if (pricePhoto) {
-          pricePhoto.style.removeProperty('top');
-          pricePhoto.style.removeProperty('height');
         }
         const scale = Math.min(
           2 / 3,
