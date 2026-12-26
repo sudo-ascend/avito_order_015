@@ -6242,6 +6242,48 @@ body main {
   text-decoration: none !important;
 }
 
+/* The consultation keeps its existing visual styling in its own footer section. */
+#footer .footer-consultation-section {
+  min-width: 0;
+}
+
+#footer .footer-navigation-section {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  align-items: start !important;
+  gap: 32px !important;
+  min-height: 0 !important;
+}
+
+#footer .footer-navigation-section .footer-contacts,
+#footer .footer-navigation-section .footer-social {
+  grid-column: auto !important;
+  grid-row: auto !important;
+  order: initial !important;
+  flex: initial !important;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+
+#footer .footer-navigation-section .footer-social {
+  align-self: start !important;
+}
+
+#footer .footer-navigation-section .footer-education-link {
+  margin-top: 28px !important;
+  padding: 0 24px !important;
+}
+
+@media (max-width: 700px) {
+  #footer .footer-navigation-section {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+  }
+}
+
 /* On wider screens the whole page, including its fixed header, stays on one
    centered 450px artboard. The viewport only reveals growing white margins. */
 @media (min-width: 701px) and (max-width: 999px) {
@@ -6528,4 +6570,290 @@ body main {
   line-height: 1.8 !important;
   text-decoration: none !important;
 }
+
+/* The two footer blocks share one inner wrapper. */
+#footer .footer-inner {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: start !important;
+  gap: 32px !important;
+  min-height: 0 !important;
+}
+
+#footer .footer-consultation-section {
+  flex: 0 1 465px;
+  min-width: 0;
+}
+
+#footer .footer-consultation-section .consultation {
+  flex: 0 1 700px !important;
+  width: 700px !important;
+  max-width: 700px !important;
+}
+
+@media (max-width: 700px) {
+  #footer .footer-consultation-section .consultation {
+    width: 100% !important;
+  }
+}
+
+#footer .footer-navigation-section {
+  flex: 1 1 0;
+  min-width: 0;
+  margin-top: 0;
+}
+
+#footer .footer-navigation-section .footer-education-link {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 1099px) {
+  #footer .footer-inner {
+    display: block !important;
+    min-height: 0 !important;
+  }
+
+  #footer .footer-consultation-section,
+  #footer .footer-navigation-section {
+    width: 100%;
+  }
+
+  #footer .footer-navigation-section {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-auto-rows: min-content;
+    align-content: start;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 32px 0 0 !important;
+  }
+
+  #footer .footer-navigation-section .footer-contacts,
+  #footer .footer-navigation-section .footer-social {
+    align-self: start !important;
+    min-height: 0 !important;
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1099px) {
+  .page > main {
+    padding-inline: 15px;
+  }
+
+  .page > #footer {
+    padding-inline: 15px !important;
+  }
+
+  #faq,
+  #footer .footer-inner {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  #faq .faq-grid {
+    width: 100% !important;
+    max-width: 700px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  #faq h2,
+  #faq > .caption {
+    text-align: center;
+  }
+}
+
+@media (min-width: 801px) and (max-width: 1099px) {
+  .page > main {
+    padding-inline: 30px;
+  }
+
+  .page > #footer {
+    padding-inline: 30px !important;
+  }
+}
+
+@media (max-width: 1099px) {
+  #footer .footer-consultation-section {
+    display: flex;
+    justify-content: center;
+  }
+
+  #footer .footer-navigation-section {
+    justify-items: center;
+    text-align: center;
+  }
+
+  #footer .footer-navigation-section .footer-contacts,
+  #footer .footer-navigation-section .footer-social,
+  #footer .footer-navigation-section .footer-contact-column {
+    align-items: center !important;
+    justify-self: center;
+    text-align: center;
+  }
+
+  #footer .footer-navigation-section .footer-socials {
+    justify-content: center;
+  }
+}
+
+@media (min-width: 700px) and (max-width: 1100px) {
+  #faq {
+    width: 100% !important;
+    max-width: 700px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  #faq .faq-grid {
+    width: 100% !important;
+    max-width: 700px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  #faq h2,
+  #faq > .caption {
+    text-align: center;
+  }
+}
+
+@media (min-width: 1100px) {
+  #faq h2,
+  #faq > .caption {
+    text-align: center;
+  }
+}
+
+#faq > .caption {
+  margin-bottom: 10px;
+}
+
+/* The side navigation is an overlay and never reserves layout space. */
+body > .side-nav {
+  position: fixed !important;
+  top: 50% !important;
+  right: 4.2vw !important;
+  left: auto !important;
+  bottom: auto !important;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 30px !important;
+  min-width: 30px !important;
+  max-width: 30px !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box;
+  contain: layout;
+  transform: translateY(-50%) !important;
+  z-index: 100 !important;
+}
+
+body > .side-nav > a {
+  flex: 0 0 auto;
+}
+
+/* The education link is a dedicated, centered row at the bottom of the footer. */
+#footer .footer-inner {
+  display: grid !important;
+  grid-template-columns: minmax(0, 465px) minmax(0, 1fr) !important;
+  grid-template-rows: auto auto;
+  align-items: start !important;
+  column-gap: 32px !important;
+  row-gap: 24px !important;
+}
+
+#footer .footer-consultation-section {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+}
+
+#footer .footer-navigation-section {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+}
+
+#footer .footer-education-section {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+#footer .footer-education-link {
+  width: auto;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: center;
+}
+
+#footer {
+  margin-top: 10px;
+}
+
+@media (max-width: 1099px) {
+  #footer .footer-inner {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto auto auto;
+    row-gap: 32px !important;
+  }
+
+  #footer .footer-consultation-section,
+  #footer .footer-navigation-section,
+  #footer .footer-education-section {
+    grid-column: 1;
+    width: 100%;
+  }
+
+  #footer .footer-consultation-section .consultation {
+    width: 100% !important;
+    max-width: 700px !important;
+    box-sizing: border-box;
+  }
+
+  #footer .footer-consultation-section {
+    grid-row: 1;
+  }
+
+  #footer .footer-navigation-section {
+    grid-row: 2;
+  }
+
+  #footer .footer-education-section {
+    grid-row: 3;
+  }
+}
+
+@media (min-width: 1100px) {
+  #footer .footer-inner {
+    grid-template-columns: clamp(450px, 50vw, 700px) minmax(0, 1fr) !important;
+  }
+
+  #footer .footer-consultation-section .consultation {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 700px !important;
+    box-sizing: border-box;
+  }
+
+  #footer .footer-navigation-section {
+    display: grid !important;
+    grid-template-columns: minmax(130px, 180px) minmax(130px, 180px) !important;
+    gap: 24px !important;
+    justify-content: start;
+  }
+}
+
 

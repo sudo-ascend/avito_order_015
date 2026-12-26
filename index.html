@@ -295,11 +295,11 @@
                 href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap"
                 rel="stylesheet">
               <link rel="stylesheet"
-                href="https://cdn.jsdelivr.net/gh/sudo-ascend/avito_order_015@main/styles-v8.css">
+                href="https://cdn.jsdelivr.net/gh/sudo-ascend/avito_order_015@main/base-styles-v8.css">
               <link rel="stylesheet"
-                href="https://cdn.jsdelivr.net/gh/sudo-ascend/avito_order_015@main/russian-v8.css">
+                href="./russian-v8.css">
               <link rel="stylesheet"
-                href="https://cdn.jsdelivr.net/gh/sudo-ascend/avito_order_015@main/russian-overrides-v8.css">
+                href="./russian-overrides-v8.css">
               <script type="application/ld+json">
                 {
                   "@context": "https://schema.org",
@@ -721,6 +721,7 @@
                 </main>
                 <footer id="footer">
                   <div class="shell footer-inner">
+                  <div class="footer-consultation-section">
                     <article class="consultation" id="contact">
                       <div class="consultation-photo"> <img
                           src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/chemistry-teacher-alexander-consultation-v8.webp"
@@ -736,6 +737,8 @@
                             src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v8.webp"
                             alt=""></a></div></div>
                     </article>
+                  </div>
+                  <div class="footer-navigation-section">
                     <div class="footer-contacts">
                       <div class="footer-contact-column"><h3 class="footer-menu-title">Меню:</h3> <a href="#hero">Главная</a> <a
                         href="#format">Формат обучения</a> <a href="#about">Преподаватель</a> <a
@@ -749,8 +752,11 @@
                       <h3>Напишите мне:</h3>
                       <div class="footer-socials"><a class="telegram" href="https://t.me/AlexanderMendeleev" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/telegram-v8.webp" alt=""></a><a class="max" href="https://max.ru/u/f9LHodD0cOJkazLAnXOJ2z7JCbpvesNYrZ-Y7yCOvlRbAA2iDroYPGmcjF0" target="_blank" rel="noopener noreferrer" aria-label="MAX"><img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v8.webp" alt=""></a></div>
                     </div>
+                   </div>
+                   <div class="footer-education-section">
+                     <div class="footer-education-link"><a href="https://sudo-ascend.github.io/avito_order_015/sveden/index.html">Сведения об образовательной организации</a></div>
+                   </div>
                   </div>
-                  <div class="footer-education-link"><a href="https://sudo-ascend.github.io/avito_order_015/sveden/index.html">Сведения об образовательной организации</a></div>
                 </footer>
                 <dialog> <button class="dialog-close">×</button>
                   <h2>Оставить заявку</h2>
@@ -1063,6 +1069,7 @@
                 </main>
                 <footer id="footer">
                   <div class="shell footer-inner">
+                  <div class="footer-consultation-section">
                     <article class="consultation" id="contact">
                       <div class="consultation-photo"><img data-russian-consultation-photo
                           src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/russian-teacher-alice-about-v8.webp"
@@ -1078,6 +1085,8 @@
                             src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v8.webp"
                             alt=""></a></div></div>
                     </article>
+                  </div>
+                  <div class="footer-navigation-section">
                     <div class="footer-contacts">
                       <div class="footer-contact-column"><h3 class="footer-menu-title">Меню:</h3><a href="#hero">Главная</a><a
                         href="#format">Формат обучения</a><a href="#about">Преподаватель</a><a
@@ -1091,8 +1100,11 @@
                       <h3>Напишите мне:</h3>
                       <div class="footer-socials"><a class="telegram" href="https://t.me/AlisaProstoTeacher" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/telegram-v8.webp" alt=""></a><a class="max" href="https://max.ru/u/f9LHodD0cOJqjUDqA9xN7VDrzgEuwlzZjv0nv0AY1actf9y9pSYwMsse5fI" target="_blank" rel="noopener noreferrer" aria-label="MAX"><img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/assets/social-max-v8.webp" alt=""></a></div>
                     </div>
+                   </div>
+                   <div class="footer-education-section">
+                     <div class="footer-education-link"><a href="https://sudo-ascend.github.io/avito_order_015/sveden/index.html">Сведения об образовательной организации</a></div>
+                   </div>
                   </div>
-                  <div class="footer-education-link"><a href="https://sudo-ascend.github.io/avito_order_015/sveden/index.html">Сведения об образовательной организации</a></div>
                 </footer>
                 </main>
               </template>
@@ -1175,6 +1187,27 @@
                   function setupSideNav() {
                     const nav = root.querySelector(".side-nav");
                     if (!nav) return;
+                    [
+                      ['position', 'fixed'],
+                      ['top', '50%'],
+                      ['right', '4.2vw'],
+                      ['bottom', 'auto'],
+                      ['left', 'auto'],
+                      ['display', 'flex'],
+                      ['flex-direction', 'column'],
+                      ['align-items', 'center'],
+                      ['gap', '12px'],
+                      ['width', '30px'],
+                      ['min-width', '30px'],
+                      ['max-width', '30px'],
+                      ['height', 'auto'],
+                      ['min-height', '0'],
+                      ['margin', '0'],
+                      ['padding', '0'],
+                      ['transform', 'translateY(-50%)'],
+                      ['z-index', '100']
+                    ].forEach(([property, value]) => nav.style.setProperty(property, value, 'important'));
+                    document.body.append(nav);
                     const links = Array.from(nav.querySelectorAll("a[href^='#']"));
                     const sections = links.map(link => document.getElementById(link.hash.slice(1)))
                       .filter(Boolean);
@@ -1203,6 +1236,7 @@
                     const template = document.getElementById(`${key}-page-template`);
                     if (!template) return;
                     const firstMount = !hasMounted;
+                    document.body.querySelector('.side-nav')?.remove();
                     root.className = `page course-app ${key}-page`;
                     document.body.className = `app-page ${key}-page`;
                     root.replaceChildren(template.content.cloneNode(true));
