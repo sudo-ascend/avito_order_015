@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 31 commit">
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="PRAVKI commit">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/base-styles-v8.css" beforeDir="false" afterPath="$PROJECT_DIR$/base-styles-v8.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/styles-v8.css" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -513,7 +513,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798301706197</updated>
     </task>
-    <option name="localTasksCounter" value="48" />
+    <task id="LOCAL-00048" summary="PRAVKI commit">
+      <option name="closed" value="true" />
+      <created>1798308307422</created>
+      <option name="number" value="00048" />
+      <option name="presentableId" value="LOCAL-00048" />
+      <option name="project" value="LOCAL" />
+      <updated>1798308307422</updated>
+    </task>
+    <option name="localTasksCounter" value="49" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -546,7 +554,6 @@
     <MESSAGE value="BANNER 5 (1 version) commit" />
     <MESSAGE value="BANNER 6 commit" />
     <MESSAGE value="BANNER 7 (comp) + restore sveden commit" />
-    <MESSAGE value="PRAVKI commit" />
     <MESSAGE value="PRAVKI 2 commit" />
     <MESSAGE value="PRAVKI 3 commit" />
     <MESSAGE value="PRAVKI 4 commit" />
@@ -568,6 +575,7 @@
     <MESSAGE value="banner 29 commit" />
     <MESSAGE value="banner 30 commit" />
     <MESSAGE value="banner 31 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 31 commit" />
+    <MESSAGE value="PRAVKI commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="PRAVKI commit" />
   </component>
 </project>
