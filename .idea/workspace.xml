@@ -4,23 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 28 commit">
-      <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 29 commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/budget.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/budget.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/catering.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/catering.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/common.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/common.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/document.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/document.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/eduStandarts.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/eduStandarts.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/education.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/education.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/employees.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/employees.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/grants.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/grants.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/inter.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/inter.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/managers.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/managers.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/objects.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/objects.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/paid_edu.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/paid_edu.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/struct.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/struct.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/sveden/vacant.html" beforeDir="false" afterPath="$PROJECT_DIR$/sveden/vacant.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-overrides-v7.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/russian-v7.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles-v7.css" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -502,7 +491,15 @@
       <option name="project" value="LOCAL" />
       <updated>1798295111143</updated>
     </task>
-    <option name="localTasksCounter" value="45" />
+    <task id="LOCAL-00045" summary="banner 29 commit">
+      <option name="closed" value="true" />
+      <created>1798299620438</created>
+      <option name="number" value="00045" />
+      <option name="presentableId" value="LOCAL-00045" />
+      <option name="project" value="LOCAL" />
+      <updated>1798299620438</updated>
+    </task>
+    <option name="localTasksCounter" value="46" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -532,7 +529,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="BANNER 2 commit" />
     <MESSAGE value="BANNER 3 commit" />
     <MESSAGE value="BANNER 4 (1 version) commit" />
     <MESSAGE value="BANNER 5 (1 version) commit" />
@@ -557,6 +553,7 @@
     <MESSAGE value="banner 26 commit" />
     <MESSAGE value="banner 27 commit" />
     <MESSAGE value="banner 28 commit" />
-    <option name="LAST_COMMIT_MESSAGE" value="banner 28 commit" />
+    <MESSAGE value="banner 29 commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="banner 29 commit" />
   </component>
 </project>
