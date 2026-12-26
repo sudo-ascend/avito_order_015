@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="banner 27 commit" />
+    <list default="true" id="68b422bb-f1a9-4a92-8d57-f1ccb561de0e" name="Changes" comment="4 commit">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_1/assets/teacher-cutout-new.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_1/assets/teacher-preview.png" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/assets/teacher-preview.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/banner_1/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/banner_1/index.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />

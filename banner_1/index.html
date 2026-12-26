@@ -439,6 +439,8 @@
       align-self: stretch;
     }
     .contact {
+      container-type: inline-size;
+      container-name: contact;
       min-height: 0;
       height: 82px;
       border: 3px solid #090909;
@@ -455,6 +457,16 @@
       font-size: clamp(16px, 2.6vw, 25px);
       font-weight: 800;
       transition: transform .18s ease, background .18s ease;
+    }
+    .contact[href*="t.me"] .contact-title::after { content: none; }
+    @container contact (max-width: 200px) {
+      .contact[href*="t.me"] .contact-title { font-size: 0; }
+      .contact[href*="t.me"] .contact-title::after {
+        content: "Написать в ТГ";
+        font-size: 14px;
+        font-weight: inherit;
+        line-height: inherit;
+      }
     }
     .contact:hover { transform: translateY(-3px); background: #fafafa; }
     @keyframes contact-shake {
@@ -598,7 +610,7 @@
       }
       .headline { letter-spacing: -.07em; }
       .headline span { letter-spacing: -.06em; }
-      .intro-group .price-photo { transform: translateX(15px); }
+      .intro-group .price-photo { transform: translateX(20px); }
       .intro-group .about-card {
         height: 100%;
         align-self: start;
@@ -674,7 +686,7 @@
       .price-label { font-size: clamp(18px, 1.76vw, 30px); }
       .price-amount { font-size: clamp(37px, 4vw, 67px); }
       .price-note { font-size: clamp(13px, 1.32vw, 22px); }
-      .teacher-name { font-size: clamp(27px, 2.64vw, 46px); }
+      .teacher-name { font-size: clamp(27px, 2.64vw, 36px); }
       .facts li { font-size: clamp(14px, 1.28vw, 22px); }
       .trial-section h2 { font-size: clamp(19px, 2vw, 34px); margin-bottom: 2%; }
       .trial-section p { font-size: clamp(14px, 1.28vw, 22px); line-height: 1.35; }
@@ -834,7 +846,7 @@
         overflow: hidden;
       }
       .about-copy {
-        width: 60%;
+        width: 55%;
         padding: 1.7vh 0 1vh 4vw;
       }
       .teacher-name {
@@ -1195,7 +1207,7 @@
     /* Desktop reference composition: clean grey card with the two contact
        buttons anchored along its bottom edge. */
     @media (min-width: 701px) {
-      .facts li { font-size: clamp(14px, 1.4vw, 20px) !important; }
+      .facts li { font-size: clamp(14px, 1.4vw, 18px) !important; }
       .trial-section {
         display: grid !important;
         grid-template-rows: auto 1fr auto !important;
@@ -1218,7 +1230,7 @@
       }
       .trial-comment p {
         margin: 0 !important;
-        color: #bcbcbc !important;
+        color: #fff !important;
         text-align: left !important;
         font-size: clamp(14px, 1.2vw, 20px) !important;
         line-height: 1.45 !important;
@@ -1303,12 +1315,6 @@
        previous fluid font size exceeded the available title width above
        1400px and wrapped the second subject phrase. */
     @media (min-width: 1100px) {
-      .page {
-        /* Grow gently after 1100px; the side margins expand faster. */
-        width: max(1052px, 80vw) !important;
-        max-width: none !important;
-        flex: 0 0 auto;
-      }
       .headline {
         white-space: nowrap;
         overflow-wrap: normal;
@@ -1319,6 +1325,14 @@
         margin-top: 0;
         margin-left: .3em;
         font-size: 1em;
+      }
+    }
+    @media (min-width: 1175px) {
+      .page {
+        /* Grow gently after 1175px; the side margins expand faster. */
+        width: calc(max(1052px, 80vw) + 75px) !important;
+        max-width: none !important;
+        flex: 0 0 auto;
       }
     }
 
@@ -1393,12 +1407,63 @@
       }
     }
 
-    @media (min-width: 851px) {
+    /* Final mobile overrides for the teacher copy block. */
+    @media (max-width: 700px) {
+      .about-copy {
+        width: 60%;
+        padding: 1.7vh 0 1vh 4vw;
+      }
+    }
+    @media (max-width: 500px) {
+      .about-copy {
+        width: 60%;
+        padding: 1.7vh 0 1vh 4vw;
+      }
+    }
+    @media (max-width: 450px) and (min-height: 801px) {
+      .about-copy {
+        width: 47%;
+        padding: 1.7vh 0 1vh 4vw;
+      }
+    }
+    @media (max-width: 700px) and (max-height: 740px) {
+      /* Keep the teacher photo bottom-aligned with the about card row. */
       .intro-group .price-photo {
-        height: calc(100% + 50px) !important;
+        top: 0;
+        bottom: auto;
       }
       .intro-group .price-photo img {
-        max-height: 500px !important;
+        width: auto !important;
+        height: 100% !important;
+        max-height: none !important;
+        object-position: right bottom;
+        transform: translateY(clamp(16px, 4vh, 28px));
+      }
+    }
+    @media (min-width: 701px) {
+      .about-card {
+        overflow: hidden;
+      }
+      .intro-group .price-photo {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: 100%;
+        align-self: auto;
+        transform: translateX(20px);
+      }
+    }
+    @media (min-width: 1100px) and (min-height: 801px) {
+      .intro-group .price-photo img {
+        transform: scale(1.10);
+        transform-origin: right bottom;
+      }
+    }
+
+        @media (min-width: 1450px) and (min-height: 801px) {
+      .intro-group .price-photo img {
+        transform: scale(1.17);
+        transform-origin: right bottom;
       }
     }
 
@@ -1419,7 +1484,11 @@
           <li>Высшее образование по профилю «Журналистика» РАНХиГС при Президенте РФ</li>
           <li>Сдала ЕГЭ по русскому языку на 100 баллов</li>
           <li>Стаж более 8 лет</li>
+          <li>Более 75 положительных отзывов на Авито</li>
         </ul>
+      </div>
+      <div class="price-photo">
+        <img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-cutout-new.png" alt="Алиса Дмитриевна, преподаватель русского языка">
       </div>
     </section>
 
@@ -1429,9 +1498,6 @@
         <div class="price-note">Подберу формат занятий<br>под любой бюджет</div>
       </div>
     </section>
-    <div class="price-photo">
-      <img src="https://raw.githubusercontent.com/sudo-ascend/avito_order_015/main/banner_1/assets/teacher-cutout-new.png" alt="Алиса Дмитриевна, преподаватель русского языка">
-    </div>
     </div>
 
     <div class="right-column">
@@ -1456,6 +1522,10 @@
       const viewport = document.querySelector('.banner-viewport');
       const page = document.querySelector('.page');
       const headline = document.querySelector('.headline');
+      const aboutCard = document.querySelector('.about-card');
+      const introGroup = document.querySelector('.intro-group');
+      const priceCard = document.querySelector('.price-card');
+      const pricePhoto = document.querySelector('.price-photo');
 
       function fitBanner() {
         const styles = getComputedStyle(viewport);
@@ -1465,13 +1535,29 @@
           - parseFloat(styles.paddingRight);
         const isMobile = window.matchMedia('(max-width: 700px)').matches;
         const isDesktop = window.matchMedia('(min-width: 701px)').matches;
-        if (window.matchMedia('(min-width: 1100px)').matches) {
-          const fluidPageWidth = Math.max(1052, 832 + viewportWidth * 0.2);
+        if (aboutCard && introGroup && priceCard && pricePhoto) {
+          if (isDesktop && pricePhoto.parentElement !== introGroup) {
+            introGroup.insertBefore(pricePhoto, priceCard);
+          } else if (isMobile && pricePhoto.parentElement !== introGroup) {
+            introGroup.insertBefore(pricePhoto, priceCard);
+          }
+        }
+        if (window.matchMedia('(min-width: 1175px)').matches) {
+          const fluidPageWidth = Math.max(1052, 832 + viewportWidth * 0.2) + 75;
           page.style.width = `${fluidPageWidth}px`;
           page.style.flex = '0 0 auto';
         } else {
           page.style.removeProperty('width');
           page.style.removeProperty('flex');
+        }
+        if (aboutCard && introGroup && pricePhoto && window.matchMedia('(max-width: 700px) and (max-height: 740px)').matches) {
+          const cardRect = aboutCard.getBoundingClientRect();
+          const groupRect = introGroup.getBoundingClientRect();
+          pricePhoto.style.top = `${cardRect.top - groupRect.top}px`;
+          pricePhoto.style.height = `${cardRect.height}px`;
+        } else if (pricePhoto) {
+          pricePhoto.style.removeProperty('top');
+          pricePhoto.style.removeProperty('height');
         }
         const scale = Math.min(
           2 / 3,
